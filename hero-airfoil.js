@@ -646,6 +646,10 @@
     if (!particles || particles.length < N * 6) {
       initParticles(N);
     }
+
+    if (reducedMotion) {
+      drawStaticStreamlines(ctx);
+    }
   }
 
   function frame(now) {
