@@ -704,16 +704,16 @@
     ctx = canvas.getContext('2d', { alpha: true });
 
     // Read palette (tokens are hex, e.g. #22d3ee)
-    const root = getComputedStyle(document.documentElement);
+    const root = getComputedStyle(container);
     const readColor = (name, fallback) => {
       const val = root.getPropertyValue(name).trim();
       const m = val.match(/^#?([0-9a-fA-F]{2})([0-9a-fA-F]{2})([0-9a-fA-F]{2})$/);
       return m ? [parseInt(m[1], 16), parseInt(m[2], 16), parseInt(m[3], 16)] : fallback;
     };
 
-    palette.slate = readColor('--slate', palette.slate);
-    palette.cyan = readColor('--cyan', palette.cyan);
-    palette.text = readColor('--text', palette.text);
+    palette.slate = readColor('--flow-slate', palette.slate);
+    palette.cyan = readColor('--flow-cyan', palette.cyan);
+    palette.text = readColor('--flow-text', palette.text);
 
     buildColorLUT();
     buildBodyOutline();

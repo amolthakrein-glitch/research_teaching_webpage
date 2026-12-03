@@ -7,7 +7,7 @@
     <title>Simulation Lab & Registry | Dr. Amol Thakre</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index_elite.css" />
     <meta name="description" content="Simulation lab and multi-scale fluid dynamics overview." />
     <meta name="author" content="Amol Kumar Thakre" />
@@ -21,12 +21,18 @@
     <meta name="twitter:title" content="Simulation Lab & Registry | Dr. Amol Thakre" />
     <meta name="twitter:description" content="Simulation lab and multi-scale fluid dynamics overview." />
     <meta name="twitter:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg" />
+    <link rel="stylesheet" href="portfolio.css" />
 </head>
-<body class="elite-body">
-    <main class="elite-container">
-        <nav class="back-nav">
-            <a href="index.html" class="chip" style="text-decoration:none; color:var(--cyan); border-color:var(--cyan);">← Back to Portfolio</a>
+<body class="elite-body portfolio">
+    <header class="site-header page-width">
+        <a class="site-name" href="index.html">Dr. Amol Thakre</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html#research">Research</a>
+            <a href="index.html#teaching">Teaching</a>
+            <a class="login-link" href="portal-login.html">Student portal</a>
         </nav>
+    </header>
+    <main class="elite-container">
 
         <header class="detail-hero">
             <span class="bento-tag">Multi-Scale Fluid Dynamics</span>
@@ -35,19 +41,19 @@
         </header>
 
         <section class="video-container">
-            <div class="video-card">
-                <video controls preload="metadata">
+            <div class="video-card" id="shear">
+                <video controls playsinline preload="none" poster="assets/videos/shear-poster.webp">
                     <source src="assets/videos/Thetasheared_0.01_fixed.mp4" type="video/mp4" />
                 </video>
-                <h3>Phase Separation (Sheared)</h3>
+                <h2>Phase Separation (Sheared)</h2>
                 <p>Dynamics of liquid-liquid phase separation under shear flow conditions. This simulation captures the deformation and coalescence of droplets, critical for designing industrial subsea separators.</p>
             </div>
 
-            <div class="video-card">
-                <video controls preload="metadata">
+            <div class="video-card" id="rods">
+                <video controls playsinline preload="none" poster="assets/videos/rods-poster.webp">
                     <source src="assets/videos/Rods_0.01_fixed.mp4" type="video/mp4" />
                 </video>
-                <h3>Phase Separation (Polymers)</h3>
+                <h2>Phase Separation (Polymers)</h2>
                 <p>Molecular dynamics simulation of polymer phase separation. Capturing the evolution of domains at the molecular scale, providing insights into the synthesis of complex fluid materials.</p>
             </div>
         </section>

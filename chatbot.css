@@ -84,6 +84,15 @@
     display: flex; justify-content: space-between; align-items: center;
 }
 
+#chatbot-close {
+    min-width: 44px;
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    color: #475569;
+    cursor: pointer;
+    font-size: 24px;
+}
 .bot-info { display: flex; align-items: center; gap: 12px; }
 .bot-avatar { 
     width: 40px; height: 40px; background: #e0f2fe; 
@@ -92,7 +101,7 @@
 }
 
 #chatbot-messages {
-    flex: 1; padding: 20px; overflow-y: auto;
+    flex: 1; min-height: 0; padding: 20px; overflow-y: auto;
     display: flex; flex-direction: column; gap: 15px;
     background: linear-gradient(to bottom, #f8fafc, #ffffff);
 }

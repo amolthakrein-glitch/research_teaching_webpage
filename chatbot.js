@@ -58,8 +58,8 @@
         const container = document.createElement("div");
         container.id = "chatbot-container";
         container.innerHTML = `
-            <button id="chatbot-button" aria-label="Open chat assistant">🎓</button>
-            <div id="chatbot-window">
+            <button id="chatbot-button" type="button" aria-label="Ask about coaching" aria-controls="chatbot-window" aria-expanded="false">🎓</button>
+            <div id="chatbot-window" role="region" aria-label="Coaching assistant">
                 <div id="chatbot-header">
                     <div class="bot-info">
                         <div class="bot-avatar">🏛️</div>
@@ -68,7 +68,7 @@
                             <div style="font-size:10px; color:#10b981;">● Online Counselor</div>
                         </div>
                     </div>
-                    <span id="chatbot-close" style="cursor:pointer; font-size:24px; color:#94a3b8;">&times;</span>
+                    <button id="chatbot-close" type="button" aria-label="Close chat">&times;</button>
                 </div>
                 <div id="chatbot-messages"></div>
                 <div class="typing-indicator" id="typing">
@@ -80,7 +80,13 @@
                 </div>
             </div>
         `;
-        document.body.appendChild(container);
+        const admissionsChat = document.getElementById("admissions-chat");
+        if (admissionsChat) {
+            container.querySelector("#chatbot-button").textContent = "Ask about coaching";
+            admissionsChat.appendChild(container);
+        } else {
+            document.body.appendChild(container);
+        }
 
         const msgs = document.getElementById("chatbot-messages");
         const input = document.getElementById("chatbot-input");
@@ -325,19 +331,28 @@
             );
         }
 
-        document.getElementById("chatbot-button").onclick = () => {
-            const isVisible = win.style.display === "flex";
-            win.style.display = isVisible ? "none" : "flex";
-            if (!isVisible && msgs.children.length === 0) {
+        const launcher = document.getElementById("chatbot-button");
+        const closeChat = document.getElementById("chatbot-close");
+        function setChatOpen(open) {
+            win.style.display = open ? "flex" : "none";
+            launcher.setAttribute("aria-expanded", String(open));
+            (open ? closeChat : launcher).focus();
+        }
+
+        launcher.onclick = () => {
+            const open = launcher.getAttribute("aria-expanded") !== "true";
+            setChatOpen(open);
+            if (open && msgs.children.length === 0) {
                 setTimeout(() => {
                     processInput("hello");
                 }, 500);
             }
         };
 
-        document.getElementById("chatbot-close").onclick = () => {
-            win.style.display = "none";
-        };
+        closeChat.onclick = () => setChatOpen(false);
+        win.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") setChatOpen(false);
+        });
         send.onclick = handleIn;
         input.onkeypress = (e) => {
             if (e.key === "Enter") handleIn();

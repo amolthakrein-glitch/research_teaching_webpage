@@ -43,6 +43,17 @@
     92%  { opacity: 1; }
     100% { transform: translateY(3800%); opacity: 0; }
   }
+  @media (max-width: 720px) {
+    .dc-hero, .dc-research-grid, .dc-credentials, .dc-teaching-grid, .dc-books-grid {
+      grid-template-columns: minmax(0, 1fr) !important;
+    }
+    .dc-research-grid > div, .dc-book-card {
+      grid-column: auto !important;
+      min-width: 0;
+    }
+    .dc-book-card { grid-template-columns: minmax(0, 1fr) !important; }
+    .dc-hero { gap: 28px !important; padding-bottom: 36px !important; }
+  }
   @media (prefers-reduced-motion: reduce) {
     * { animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
   }
@@ -69,7 +80,7 @@
       </div>
     </header>
 
-    <section style="display:grid; grid-template-columns:1.32fr 0.88fr; gap:54px; align-items:center; padding:42px 0 60px;">
+    <section class="dc-hero" style="display:grid; grid-template-columns:1.32fr 0.88fr; gap:54px; align-items:center; padding:42px 0 60px;">
       <div style="animation:riseIn .9s cubic-bezier(.2,.8,.2,1) both;">
         <div style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.22em; color:#3b82f6; margin-bottom:26px;">RESEARCH &mdash; TEACHING &mdash; SIMULATION</div>
         <h1 style="font-size:clamp(44px,5.8vw,82px); line-height:1.05; font-weight:600; letter-spacing:-0.035em; margin:0 0 26px; padding-bottom:6px;">Amol Kumar<br><span style="font-style:italic; font-weight:500; line-height:1.18; display:inline-block; background:linear-gradient(100deg,#f59e0b,#d97706); -webkit-background-clip:text; background-clip:text; color:transparent;">Thakre.</span></h1>
@@ -83,13 +94,12 @@
       <div style="position:relative; animation:riseIn 1s cubic-bezier(.2,.8,.2,1) .12s both;">
         <div style="position:absolute; inset:-26px; border-radius:26px; background:radial-gradient(circle at 30% 25%, rgba(59,130,246,0.4), rgba(59,130,246,0) 62%); filter:blur(34px); z-index:0; animation:floatY 9s ease-in-out infinite;"></div>
         <div style="position:relative; z-index:1; aspect-ratio:4/5; border-radius:18px; overflow:hidden; background:repeating-linear-gradient(135deg,#16161a 0px,#16161a 9px,#121216 9px,#121216 18px); border:1px solid rgba(255,255,255,0.10); box-shadow:inset 0 1px 0 rgba(255,255,255,0.22), inset 0 0 0 1px rgba(255,255,255,0.05), 0 30px 70px rgba(0,0,0,0.55);">
+          <img src="assets/profile/amol_profile_enhanced.jpg" alt="Dr. Amol Kumar Thakre" width="900" height="900" style="width:100%; height:100%; object-fit:cover;">
           <div style="position:absolute; inset:0; background:radial-gradient(140% 120% at 28% 18%, rgba(59,130,246,0.12), transparent 55%);"></div>
           <div style="position:absolute; left:0; right:0; top:0; height:14px; background:linear-gradient(180deg, rgba(59,130,246,0.18), transparent); animation:scanline 7s linear infinite;"></div>
           <div style="position:absolute; top:12px; left:12px; width:16px; height:16px; border-top:1px solid rgba(255,255,255,0.3); border-left:1px solid rgba(255,255,255,0.3);"></div>
           <div style="position:absolute; top:12px; right:12px; width:16px; height:16px; border-top:1px solid rgba(255,255,255,0.3); border-right:1px solid rgba(255,255,255,0.3);"></div>
           <div style="position:absolute; bottom:12px; right:12px; width:16px; height:16px; border-bottom:1px solid rgba(255,255,255,0.3); border-right:1px solid rgba(255,255,255,0.3);"></div>
-          <div style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.2em; color:#55555f;">[ PORTRAIT ]</div>
-          <div style="position:absolute; left:14px; bottom:14px; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:0.14em; color:#6e6e78;">FIG.01 &mdash; A.K. THAKRE</div>
         </div>
       </div>
     </section>
@@ -101,12 +111,12 @@
 
     <sc-if value="{{ showResearch }}" hint-placeholder-val="{{ true }}">
     <section style="padding-bottom:30px; animation:sectionIn .55s cubic-bezier(.2,.8,.2,1) both;">
-      <div style="display:grid; grid-template-columns:repeat(6,1fr); gap:18px;">
+      <div class="dc-research-grid" style="display:grid; grid-template-columns:repeat(6,1fr); gap:18px;">
 
         <div style="grid-column:span 4; border-radius:20px; padding:30px; position:relative; overflow:hidden; background:linear-gradient(160deg, rgba(245,158,11,0.10), rgba(217,119,6,0.03)); border:1px solid rgba(245,158,11,0.18); box-shadow:inset 0 1px 0 rgba(255,255,255,0.10); transition:transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="transform:translateY(-3px);">
           <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#d99750; margin-bottom:8px;">/ INDUSTRY EXPERIENCE</div>
           <h3 style="font-size:22px; font-weight:600; letter-spacing:-0.02em; margin:0 0 24px;">Industrial R&amp;D Execution</h3>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:0;">
+          <div class="dc-credentials" style="display:grid; grid-template-columns:1fr 1fr; gap:0;">
             <sc-for list="{{ experience }}" as="job" hint-placeholder-count="2">
               <div style="padding:0 26px; border-left:1px solid rgba(245,158,11,0.22);">
                 <div style="font-family:'JetBrains Mono',monospace; font-size:10px; color:#d99750; letter-spacing:0.06em; margin-bottom:12px;">{{ job.period }}</div>
@@ -188,7 +198,7 @@
       <div style="text-align:center; margin-bottom:30px;">
         <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#6e6e78;">/ THE METHOD &mdash; THREE PILLARS OF RESEARCH-GRADE LEARNING</div>
       </div>
-      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:60px;">
+      <div class="dc-teaching-grid" style="display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:60px;">
         <sc-for list="{{ pillars }}" as="p" hint-placeholder-count="3">
           <div style="position:relative; border-radius:20px; padding:30px 28px; background:rgba(255,255,255,0.025); border:1px solid rgba(255,255,255,0.08); box-shadow:inset 0 1px 0 rgba(255,255,255,0.06); transition:transform .3s cubic-bezier(.2,.8,.2,1), border-color .3s ease;" style-hover="transform:translateY(-4px); border-color:rgba(245,158,11,0.4);">
             <div style="font-family:'JetBrains Mono',monospace; font-size:13px; font-weight:600; color:#09090b; width:44px; height:44px; border-radius:12px; background:linear-gradient(135deg,#f59e0b,#d97706); display:flex; align-items:center; justify-content:center; margin-bottom:20px; box-shadow:0 8px 20px rgba(217,119,6,0.3);">{{ p.num }}</div>
@@ -201,7 +211,7 @@
       <div style="text-align:center; margin-bottom:30px;">
         <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#6e6e78;">/ THREE PATHWAYS &mdash; SAME METHODOLOGY, DIFFERENT PACE</div>
       </div>
-      <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:18px; align-items:stretch; margin-bottom:64px;">
+      <div class="dc-teaching-grid" style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:18px; align-items:stretch; margin-bottom:64px;">
 
         <div style="border-radius:20px; background:rgba(255,255,255,0.025); border:1px solid rgba(255,255,255,0.08); box-shadow:inset 0 1px 0 rgba(255,255,255,0.06), inset 4px 0 0 -1px rgba(148,163,184,0.85); overflow:hidden; display:flex; flex-direction:column; transition:transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="transform:translateY(-4px);">
           <div style="padding:26px 24px 18px; border-bottom:1px solid rgba(255,255,255,0.07);">
@@ -268,14 +278,14 @@
       <div style="text-align:center; margin-bottom:30px;">
         <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#6e6e78;">/ PUBLICATIONS &mdash; EXAM PREPARATION COMPANIONS</div>
       </div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:22px; perspective:1600px;">
+      <div class="dc-books-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:22px; perspective:1600px;">
 
-        <div style="display:grid; grid-template-columns:1fr auto; gap:26px; align-items:center; border-radius:20px; padding:30px; position:relative; overflow:hidden; background:linear-gradient(160deg, rgba(245,158,11,0.10), rgba(217,119,6,0.03)); border:1px solid rgba(245,158,11,0.2); box-shadow:inset 0 1px 0 rgba(255,255,255,0.10); transition:transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="transform:translateY(-3px);">
+        <div class="dc-book-card" style="display:grid; grid-template-columns:1fr auto; gap:26px; align-items:center; border-radius:20px; padding:30px; position:relative; overflow:hidden; background:linear-gradient(160deg, rgba(245,158,11,0.10), rgba(217,119,6,0.03)); border:1px solid rgba(245,158,11,0.2); box-shadow:inset 0 1px 0 rgba(255,255,255,0.10); transition:transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="transform:translateY(-3px);">
           <div>
             <div style="display:inline-block; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:0.12em; color:#d99750; padding:4px 11px; border:1px solid rgba(245,158,11,0.35); border-radius:999px; margin-bottom:14px;">PUBLISHED 2026</div>
             <h3 style="font-size:21px; font-weight:600; letter-spacing:-0.02em; margin:0 0 10px;">NEET Preparation Companion</h3>
             <p style="font-size:13.5px; line-height:1.6; color:#a6a6b0; margin:0 0 20px;">A structured, concept-first guide distilling years of classroom insight into a powerful preparation framework for NEET aspirants.</p>
-            <a href="https://www.amazon.in/dp/B0H469W264" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; font-family:'Outfit',sans-serif; font-size:13.5px; font-weight:600; color:#09090b; padding:11px 22px; border-radius:10px; text-decoration:none; background:linear-gradient(150deg,#f59e0b,#d97706); box-shadow:inset 0 1px 0 rgba(255,255,255,0.4); transition:transform .18s ease;" style-hover="transform:translateY(-2px);" style-active="transform:scale(0.97);">View on Amazon &nearr;</a>
+            <a href="https://www.amazon.com/dp/B0H46NJ4H9?th=1" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; font-family:'Outfit',sans-serif; font-size:13.5px; font-weight:600; color:#09090b; padding:11px 22px; border-radius:10px; text-decoration:none; background:linear-gradient(150deg,#f59e0b,#d97706); box-shadow:inset 0 1px 0 rgba(255,255,255,0.4); transition:transform .18s ease;" style-hover="transform:translateY(-2px);" style-active="transform:scale(0.97);">View on Amazon &nearr;</a>
           </div>
           <div style="width:128px; height:176px; border-radius:3px 8px 8px 3px; position:relative; transform-style:preserve-3d; cursor:pointer; background:linear-gradient(150deg,#3a2a10,#1e1407); border:1px solid rgba(245,158,11,0.3); box-shadow:inset 0 1px 0 rgba(255,255,255,0.12), inset 3px 0 0 rgba(255,255,255,0.06), -10px 14px 30px rgba(0,0,0,0.5); overflow:hidden; transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease;" style-hover="transform:rotateY(-18deg) translateZ(14px); box-shadow:inset 0 1px 0 rgba(255,255,255,0.16), -22px 22px 46px rgba(0,0,0,0.6);" style-before="content:''; position:absolute; top:0; left:0; width:8px; height:100%; background:linear-gradient(90deg, rgba(0,0,0,0.5), rgba(255,255,255,0.12) 60%, rgba(0,0,0,0.3));">
             <div style="position:absolute; inset:0; padding:18px 16px; display:flex; flex-direction:column; justify-content:flex-end;">
@@ -285,12 +295,12 @@
           </div>
         </div>
 
-        <div style="display:grid; grid-template-columns:1fr auto; gap:26px; align-items:center; border-radius:20px; padding:30px; position:relative; overflow:hidden; background:rgba(255,255,255,0.025); border:1px solid rgba(59,130,246,0.25); box-shadow:inset 0 1px 0 rgba(255,255,255,0.06); transition:transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="transform:translateY(-3px);">
+        <div class="dc-book-card" style="display:grid; grid-template-columns:1fr auto; gap:26px; align-items:center; border-radius:20px; padding:30px; position:relative; overflow:hidden; background:rgba(255,255,255,0.025); border:1px solid rgba(59,130,246,0.25); box-shadow:inset 0 1px 0 rgba(255,255,255,0.06); transition:transform .3s cubic-bezier(.2,.8,.2,1);" style-hover="transform:translateY(-3px);">
           <div>
-            <div style="display:inline-block; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:0.12em; color:#3b82f6; padding:4px 11px; border:1px solid rgba(59,130,246,0.35); border-radius:999px; margin-bottom:14px;">COMING 2026</div>
+            <div style="display:inline-block; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:0.12em; color:#3b82f6; padding:4px 11px; border:1px solid rgba(59,130,246,0.35); border-radius:999px; margin-bottom:14px;">PUBLISHED 2026</div>
             <h3 style="font-size:21px; font-weight:600; letter-spacing:-0.02em; margin:0 0 10px;">JEE Preparation Companion</h3>
             <p style="font-size:13.5px; line-height:1.6; color:#a6a6b0; margin:0 0 20px;">The same proven methodology now tailored for JEE Main &amp; Advanced &mdash; building conceptual depth and exam precision in parallel.</p>
-            <button style="display:inline-flex; align-items:center; gap:8px; font-family:'Outfit',sans-serif; font-size:13.5px; font-weight:600; color:#fff; padding:11px 22px; border:none; border-radius:10px; cursor:pointer; background:linear-gradient(160deg,#3b82f6,#2563eb); box-shadow:inset 0 1px 0 rgba(255,255,255,0.4); transition:transform .18s ease;" style-hover="transform:translateY(-2px);" style-active="transform:scale(0.97);">Get Notified &rarr;</button>
+            <a href="https://www.amazon.com/dp/B0HRV2J2NQ" target="_blank" rel="noopener" style="text-decoration:none; display:inline-flex; align-items:center; gap:8px; font-family:'Outfit',sans-serif; font-size:13.5px; font-weight:600; color:#fff; padding:11px 22px; border:none; border-radius:10px; cursor:pointer; background:linear-gradient(160deg,#3b82f6,#2563eb); box-shadow:inset 0 1px 0 rgba(255,255,255,0.4); transition:transform .18s ease;" style-hover="transform:translateY(-2px);" style-active="transform:scale(0.97);">View on Amazon &nearr;</a>
           </div>
           <div style="width:128px; height:176px; border-radius:3px 8px 8px 3px; position:relative; transform-style:preserve-3d; cursor:pointer; background:linear-gradient(150deg,#15213a,#0b1120); border:1px solid rgba(59,130,246,0.3); box-shadow:inset 0 1px 0 rgba(255,255,255,0.12), inset 3px 0 0 rgba(255,255,255,0.06), -10px 14px 30px rgba(0,0,0,0.5); overflow:hidden; transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease;" style-hover="transform:rotateY(-18deg) translateZ(14px); box-shadow:inset 0 1px 0 rgba(255,255,255,0.16), -22px 22px 46px rgba(0,0,0,0.6);" style-before="content:''; position:absolute; top:0; left:0; width:8px; height:100%; background:linear-gradient(90deg, rgba(0,0,0,0.5), rgba(255,255,255,0.12) 60%, rgba(0,0,0,0.3));">
             <div style="position:absolute; inset:0; padding:18px 16px; display:flex; flex-direction:column; justify-content:flex-end;">
@@ -308,7 +318,7 @@
       <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#6e6e78; letter-spacing:0.1em;">&copy; 2026 DR. AMOL KUMAR THAKRE &mdash; WHITEFIELD, BANGALORE</span>
       <div style="display:flex; gap:22px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.1em;">
         <a href="mailto:amolthakre.in@gmail.com" style="color:#9a9aa4; text-decoration:none; transition:color .2s ease;" style-hover="color:#3b82f6;">EMAIL</a>
-        <a href="https://www.amazon.in/dp/B0H469W264" target="_blank" rel="noopener" style="color:#9a9aa4; text-decoration:none; transition:color .2s ease;" style-hover="color:#3b82f6;">PUBLICATIONS</a>
+        <a href="https://www.amazon.com/dp/B0H46NJ4H9?th=1" target="_blank" rel="noopener" style="color:#9a9aa4; text-decoration:none; transition:color .2s ease;" style-hover="color:#3b82f6;">PUBLICATIONS</a>
       </div>
     </footer>
 
