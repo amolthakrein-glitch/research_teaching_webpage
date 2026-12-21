@@ -3,7 +3,7 @@
   const host = document.getElementById('admissions-chat');
   if (!host || !window.HTMLDialogElement) return;
 
-  const email = host.parentElement.querySelector('a[href^="mailto:"]')?.textContent.trim() || 'amolthakre.in@gmail.com';
+  const email = host.parentElement.querySelector('a[href^="mailto:"]')?.textContent.trim() || 'amolthakre.no@gmail.com';
   const answers = [
     ['Fees', /fee|cost|price|charge|rate|tuition/i, 'Short courses of around three months can start at ₹15,000. The quote depends on subjects, duration and group size. Please check the current fee with Dr. Thakre.'],
     ['Subjects', /class|subject|jee|neet|board|course|teach|foundation|exam|program/i, 'Classes 9–10 cover foundations. For Classes 11–12 and repeat candidates, JEE and board coaching covers physics, chemistry and maths. NEET coaching covers physics and chemistry.'],
