@@ -3,13 +3,14 @@
   const host = document.getElementById('admissions-chat');
   if (!host || !window.HTMLDialogElement) return;
 
+  const email = host.parentElement.querySelector('a[href^="mailto:"]')?.textContent.trim() || 'amolthakre.in@gmail.com';
   const answers = [
     ['Fees', /fee|cost|price|charge|rate|tuition/i, 'Short courses of around three months can start at ₹15,000. The quote depends on subjects, duration and group size. Please check the current fee with Dr. Thakre.'],
     ['Subjects', /class|subject|jee|neet|board|course|teach|foundation|exam|program/i, 'Classes 9–10 cover foundations. For Classes 11–12 and repeat candidates, JEE and board coaching covers physics, chemistry and maths. NEET coaching covers physics and chemistry.'],
     ['Timing', /time|timing|week|batch|seat|avail|join|schedule|when|enrol|admi/i, 'Groups usually have 10–15 students. Mid-term admission depends on space and topics covered. Mention weekdays or weekends in your enquiry for the current schedule.'],
     ['Location', /address|venue|where|locat|whitefield|online|offline/i, 'Classes are held in person at Mahaveer Promenade in Whitefield, Bengaluru.'],
     ['Mentor', /mentor|who|about|experience|qualification/i, 'Dr. Amol Thakre earned a PhD at Twente and an MS at IISc Bangalore. He worked at Equinor and GE before starting academic coaching in 2021.'],
-    ['Contact', /call|phone|email|contact|whatsapp|register/i, 'Call +91 95912 33320 or email amolthakre.in@gmail.com. You can also prepare a WhatsApp enquiry below.']
+    ['Contact', /call|phone|email|contact|whatsapp|register/i, `Call +91 95912 33320 or email ${email}. You can also prepare a WhatsApp enquiry below.`]
   ];
   host.innerHTML = `
     <button type="button" class="link" aria-haspopup="dialog" id="chatbot-button">Ask about coaching ↗</button>
