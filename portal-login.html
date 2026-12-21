@@ -1,37 +1,56 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <title>Student Portal Login | Dr. Amol Thakre</title>
-    <meta name="description" content="Login to the student portal for enrolled JEE/NEET students." />
-    <meta name="robots" content="noindex" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index_elite.css" />
-    <link rel="stylesheet" href="portal.css" />
-    <link rel="stylesheet" href="portfolio.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student portal | Dr. Amol Thakre</title>
+  <meta name="description" content="Open the student resources page to access current course materials.">
+  <meta name="author" content="Amol Kumar Thakre">
+  <meta name="theme-color" content="#071925">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/portal-login.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Student portal | Dr. Amol Thakre">
+  <meta property="og:description" content="Open the student resources page to access current course materials.">
+  <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/portal-login.html">
+  <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="site.js"></script>
+  <script defer src="portal.js"></script>
+  <script defer src="login.js"></script>
 </head>
-<body class="elite-body portfolio">
-    <header class="site-header page-width">
-        <a class="site-name" href="index.html">Dr. Amol Thakre</a>
-        <nav aria-label="Main navigation">
-            <a href="index.html#research">Research</a>
-            <a href="index.html#teaching">Teaching</a>
-            <a class="login-link" href="portal-login.html">Student portal</a>
-        </nav>
-    </header>
-    <div class="portal-login-container">
-        <div class="portal-card">
-            <h1>Student Portal</h1>
-            <p class="portal-sub">Login to access your course material.</p>
-
-            <div id="portal-config-banner" class="portal-banner" hidden></div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="dark">
+    <div class="wrap mast">
+      <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+      <a class="quick-cv" href="assets/docs/CV_Amol_Thakre.pdf" aria-label="Academic CV, PDF">CV ↗</a>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#research">Research</a>
+        <a href="index.html#teaching">Teaching</a>
+        <a href="index.html#profile">Profile</a>
+        <a href="portal.html" aria-current="location">Student resources</a>
+        <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-head dark">
+      <div class="wrap">
+        <a class="tag" href="index.html#teaching">← Teaching</a>
+        <h1>Student portal</h1>
+        <p class="lead">Open the student resources page to access current course materials.</p>
+        <div class="actions"><a class="link" href="portal.html">Student resources →</a></div>
+      </div>
+    </div>
+    <div class="wrap section login" hidden>
+      <div id="portal-config-banner" class="portal-banner" hidden></div>
             <div id="login-error" class="portal-error" role="alert" aria-live="polite"></div>
 
-            <form id="login-form" novalidate>
+            <form id="login-form">
                 <div class="portal-field">
                     <label for="email">Email</label>
                     <input type="email" id="email" name="email" autocomplete="username" required />
@@ -40,61 +59,30 @@
                     <label for="password">Password</label>
                     <input type="password" id="password" name="password" autocomplete="current-password" required />
                 </div>
-                <button type="submit" class="btn-cyan" id="login-submit">Login</button>
+                <button type="submit" class="action" id="login-submit">Login</button>
             </form>
-
-            <div class="portal-footer">
-                <span>Not enrolled yet? <a href="registration.html">Register &rarr;</a></span>
-                <a href="index.html" class="portal-back">&larr; Back to home</a>
-            </div>
-        </div>
     </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="portal.js"></script>
-    <script>
-        (function () {
-            if (window.Portal && (Portal.LOCAL_MODE || Portal.OPEN_ACCESS)) {
-                window.location.replace('portal.html');
-                return;
-            }
-
-            if (!window.Portal || !Portal.isConfigured()) {
-                if (window.Portal) Portal.showUnconfiguredBanner();
-                return;
-            }
-
-            // Already logged in? Straight to the dashboard.
-            (async function () {
-                const session = await Portal.getSession();
-                if (session) window.location.href = 'portal.html';
-            })();
-
-            const form = document.getElementById('login-form');
-            const errorBox = document.getElementById('login-error');
-            const submitBtn = document.getElementById('login-submit');
-
-            form.addEventListener('submit', async function (e) {
-                e.preventDefault();
-                errorBox.textContent = '';
-                submitBtn.disabled = true;
-                submitBtn.textContent = 'Logging in…';
-
-                const email = document.getElementById('email').value.trim();
-                const password = document.getElementById('password').value;
-
-                const result = await Portal.login(email, password);
-
-                if (result.error) {
-                    errorBox.textContent = result.error;
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = 'Login';
-                    return;
-                }
-
-                window.location.href = 'portal.html';
-            });
-        })();
-    </script>
+  </main>
+  <footer class="dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+          <p>Whitefield, Bengaluru, India</p>
+        </div>
+        <div>
+          <h2>Research &amp; consulting</h2>
+          <a href="mailto:amolthakre.in@gmail.com">amolthakre.in@gmail.com</a>
+          <a href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV · PDF ↗</a>
+        </div>
+        <div>
+          <h2>For students &amp; parents</h2>
+          <a href="registration.html">Coaching enquiries →</a>
+          <a href="portal.html">Student resources →</a>
+        </div>
+      </div>
+      <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
 </body>
 </html>

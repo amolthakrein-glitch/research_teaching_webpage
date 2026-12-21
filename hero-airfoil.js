@@ -42,7 +42,7 @@
   const DRAW_MIN_Q       = 0.09;  // don't ink particles slower than this (avoids stagnation smear)
   const DT_MAX         = 1 / 30;
   const BODY_PTS       = 240;
-  const STREAMLINES_STATIC = 17;
+  const STREAMLINES_STATIC = 37;
 
   // ══════════════════════ State ══════════════════════
   let alpha    = ALPHA_MEAN;
@@ -61,7 +61,9 @@
 
   let visible      = true;
   let hidden       = false;
-  let sectionActive = true;
+  let tickId = 0;
+  let elapsed = 0;
+  let angleLabel;
   let reducedMotion = false;
   let running      = false;
   let last         = 0;
@@ -518,11 +520,11 @@
     bodyPathScreen(ctx);
 
     // Fill
-    ctx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+    ctx.fillStyle = '#092534';
     ctx.fill();
 
     // Stroke
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
+    ctx.strokeStyle = 'rgba(185, 249, 255, 0.84)';
     ctx.lineWidth = 1;
     ctx.stroke();
 
@@ -534,7 +536,7 @@
     const le_screen_x = ((z_LE ? z_LE.x : 0) - X_MIN) * scale;
 
     const gradient = ctx.createLinearGradient(le_screen_x, 0, te_screen_x, 0);
-    gradient.addColorStop(0, 'rgba(34, 211, 238, 0.10)');
+    gradient.addColorStop(0, 'rgba(34, 211, 238, 0.32)');
     gradient.addColorStop(0.6, 'rgba(34, 211, 238, 0)');
 
     ctx.fillStyle = gradient;
@@ -590,9 +592,9 @@
         pts.push({ x: (px - X_MIN) * scale, y: (Y_MAX - py) * scale });
       }
 
-      ctx.strokeStyle = colorLUT[32];  // mid-range color
-      ctx.lineWidth = 1.1;
-      ctx.globalAlpha = 0.9;
+      ctx.strokeStyle = colorLUT[39];
+      ctx.lineWidth = Wcss > 600 ? 1.4 : 1.0;
+      ctx.globalAlpha = 0.94;
 
       ctx.beginPath();
       ctx.moveTo(pts[0].x, pts[0].y);
@@ -612,9 +614,8 @@
   function resize() {
     if (!container) return;
 
-    const rect = container.getBoundingClientRect();
-    Wcss = rect.width;
-    Hcss = rect.height;
+    Wcss = container.clientWidth;
+    Hcss = container.clientHeight;
 
     // Re-evaluate tier first, then size the canvas off the resolved DPR_CAP
     if (window.matchMedia('(max-width: 900px)').matches) {
@@ -647,9 +648,13 @@
       initParticles(N);
     }
 
-    if (reducedMotion) {
-      drawStaticStreamlines(ctx);
-    }
+    // Keep the figure visible even when the browser suspends animation frames.
+    drawStaticStreamlines(ctx);
+  }
+
+  function showAngle() {
+    const value = 'α ' + (alpha * 180 / Math.PI).toFixed(1) + '°';
+    if (angleLabel.textContent !== value) angleLabel.textContent = value;
   }
 
   function frame(now) {
@@ -663,31 +668,34 @@
     const dt = Math.min((now - last) / 1000, DT_MAX);
     last = now;
 
-    const t = now / 1000;
+    elapsed += dt;
+    const t = elapsed;
     setAlpha(ALPHA_MEAN + ALPHA_AMP * Math.sin(2 * Math.PI * t / ALPHA_PERIOD));
 
+    showAngle();
     fadeTrails(ctx);
     stepParticles(dt * SPEED_SCALE, dt);
     drawParticles(ctx);
     drawBody(ctx);
 
-    requestAnimationFrame(frame);
+    tickId = requestAnimationFrame(frame);
   }
 
   function start() {
     if (running) return;
     running = true;
     last = 0;
-    requestAnimationFrame(frame);
+    tickId = requestAnimationFrame(frame);
   }
 
   function stop() {
+    cancelAnimationFrame(tickId);
     running = false;
     last = 0;
   }
 
   function shouldRun() {
-    return visible && !hidden && sectionActive && !reducedMotion;
+    return visible && !hidden && !reducedMotion;
   }
 
   function updateRunState() {
@@ -706,6 +714,14 @@
     if (!container) return;
 
     ctx = canvas.getContext('2d', { alpha: true });
+
+    if (!ctx) return;
+    angleLabel = document.getElementById('alpha');
+    const motion = document.getElementById('motion');
+    const mq = matchMedia('(prefers-reduced-motion: reduce)');
+    reducedMotion = mq.matches;
+    hidden = document.hidden;
+    showAngle();
 
     // Read palette (tokens are hex, e.g. #22d3ee)
     const root = getComputedStyle(container);
@@ -734,38 +750,22 @@
       updateRunState();
     });
 
-    const section = document.getElementById('section-research');
-    if (section) {
-      sectionActive = section.classList.contains('active');
-      new MutationObserver(() => {
-        sectionActive = section.classList.contains('active');
-        updateRunState();
-      }).observe(section, { attributes: true, attributeFilter: ['class'] });
+    new ResizeObserver(resize).observe(container);
+
+    function setMotion(paused) {
+      reducedMotion = paused;
+      motion.textContent = paused ? 'Play' : 'Pause';
+      motion.setAttribute('aria-label', motion.textContent + ' flow animation');
+      motion.classList.toggle('play', paused);
+      if (paused && running) resize();
+      updateRunState();
     }
 
-    new ResizeObserver(() => {
-      resize();
-    }).observe(container);
-
-    // Reduced motion
-    const mq = matchMedia('(prefers-reduced-motion: reduce)');
-    reducedMotion = mq.matches;
-    mq.addEventListener('change', e => {
-      reducedMotion = e.matches;
-      if (reducedMotion) {
-        stop();
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        drawStaticStreamlines(ctx);
-      } else {
-        start();
-      }
-    });
-
-    if (reducedMotion) {
-      drawStaticStreamlines(ctx);
-    } else {
-      start();
-    }
+    motion.addEventListener('click', () => setMotion(!reducedMotion));
+    mq.addEventListener('change', e => setMotion(e.matches));
+    setMotion(reducedMotion);
+    motion.hidden = false;
+    container.classList.add('ready');
   }
 
   // ══════════════════════ Entry point ══════════════════════

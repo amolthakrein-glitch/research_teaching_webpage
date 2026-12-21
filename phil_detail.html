@@ -1,76 +1,139 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <title>Philosophy of Mentorship | Dr. Amol Thakre</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index_elite.css" />
-    <meta name="description" content="Teaching philosophy: Concept-to-Competition." />
-    <meta name="author" content="Amol Kumar Thakre" />
-    <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/phil_detail.html" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Philosophy of Mentorship | Dr. Amol Thakre" />
-    <meta property="og:description" content="Teaching philosophy: Concept-to-Competition." />
-    <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/phil_detail.html" />
-    <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Philosophy of Mentorship | Dr. Amol Thakre" />
-    <meta name="twitter:description" content="Teaching philosophy: Concept-to-Competition." />
-    <meta name="twitter:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg" />
-    <link rel="stylesheet" href="portfolio.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inside a lesson | Dr. Amol Thakre</title>
+  <meta name="description" content="A student can remember a formula and still hesitate when a question looks unfamiliar. We start by working out why the formula holds.">
+  <meta name="author" content="Amol Kumar Thakre">
+  <meta name="theme-color" content="#071925">
+  <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/phil_detail.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Inside a lesson | Dr. Amol Thakre">
+  <meta property="og:description" content="A student can remember a formula and still hesitate when a question looks unfamiliar. We start by working out why the formula holds.">
+  <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/phil_detail.html">
+  <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="site.js"></script>
+  <script defer src="lesson.js"></script>
 </head>
-<body class="elite-body portfolio">
-    <header class="site-header page-width">
-        <a class="site-name" href="index.html">Dr. Amol Thakre</a>
-        <nav aria-label="Main navigation">
-            <a href="index.html#research">Research</a>
-            <a href="index.html#teaching">Teaching</a>
-            <a class="login-link" href="portal-login.html">Student portal</a>
-        </nav>
-    </header>
-    <main class="elite-container">
-
-        <header class="detail-hero">
-            <span class="bento-tag">The Pedagogy of Competition</span>
-            <h1>Teaching Philosophy</h1>
-            <p class="lede">Fusing ancient mental agility with industrial-grade R&D analytical frameworks to create the next generation of top-tier performers.</p>
-        </header>
-
-        <section class="detail-grid">
-            <div class="detail-card">
-                <h3>Vedic Speed & Agility</h3>
-                <p>Incorporating the 16 Sutras of Vedic Mathematics to enhance mental calculation speed. This 'Neural Speed' approach allows students to solve complex problems with minimal friction, a critical advantage in timed competitive environments.</p>
-            </div>
-
-            <div class="detail-card" style="padding:0; display:grid; grid-template-rows: 250px auto;">
-                <div style="padding:40px;">
-                    <h3>Concept-to-Competition</h3>
-                    <p>Our unique pipeline moves from deep visual intuition of concepts to rigorous, timed execution. We rebuild a student's analytical intuition using the same logic models employed in high-stakes industrial research.</p>
-                </div>
-            </div>
-
-            <div class="detail-card" style="padding:0; display:grid; grid-template-rows: 250px auto;">
-                <div style="padding:40px;">
-                    <h3>Scientific Error Tracking</h3>
-                    <p>Every mock test is mapped using chapter-wise analytics. We identify 'Concept Gaps' and 'Execution Errors' through scientific tracking, ensuring that remedial sessions are focused and data-driven.</p>
-                </div>
-            </div>
-
-            <div class="detail-card" style="padding:0; display:grid; grid-template-rows: 250px auto;">
-                <div style="padding:40px;">
-                    <h3>Elite Peer Mentoring</h3>
-                    <p>Small batches of 10-15 students ensure direct, personalized mentorship from a Ph.D. scientist. This is not just coaching; it's professional classroom leadership designed for students aiming for the top 1%.</p>
-                </div>
-            </div>
-        </section>
-
-        <footer class="elite-footer">
-            <p style="opacity:0.4;">Whitefield Mentorship Lab | Dr. Amol Kumar Thakre</p>
-        </footer>
-    </main>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="dark">
+    <div class="wrap mast">
+      <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+      <a class="quick-cv" href="assets/docs/CV_Amol_Thakre.pdf" aria-label="Academic CV, PDF">CV ↗</a>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#research">Research</a>
+        <a href="index.html#teaching" aria-current="location">Teaching</a>
+        <a href="index.html#profile">Profile</a>
+        <a href="portal.html">Student resources</a>
+        <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-head dark">
+      <div class="wrap">
+        <a class="tag" href="index.html#teaching">← Teaching</a>
+        <h1>Inside a lesson</h1>
+        <p class="lead">A student can remember a formula and still hesitate when a question looks unfamiliar. We start by working out why the formula holds.</p>
+        <div class="actions"><a class="action" href="#braking">Try the experiment ↓</a><a class="link" href="index.html#teaching">Compare programmes →</a></div>
+      </div>
+    </div>
+    <div class="wrap journal">
+      <article>
+        <div><p class="tag">01 · Picture the problem</p></div>
+        <div>
+          <h2>What does the graph tell us?</h2>
+          <p>Imagine a car braking at a constant rate. Sketch velocity against time. Before writing an equation, shade the area under the line. What physical quantity does that area represent?</p>
+        </div>
+      </article>
+    </div>
+    <section class="wrap experiment dark" id="braking">
+      <div>
+        <p class="tag rule">Physics · Uniform deceleration</p>
+        <h2>What if you double the speed?</h2>
+        <p>The car slows by 2.5 m/s every second. The area of the shaded triangle gives the distance travelled during braking.</p>
+        <div id="controls" hidden>
+          <label for="speed">Starting speed <span id="speed-label">10 m/s</span></label>
+          <input type="range" min="5" max="25" value="10" step="1" id="speed">
+          <div class="presets">
+            <button type="button" data-speed="10">10 m/s</button>
+            <button type="button" data-speed="20">20 m/s</button>
+          </div>
+        </div>
+      </div>
+      <figure>
+        <svg viewBox="0 0 440 286" role="img" aria-label="Velocity falls linearly to zero. The dotted triangle marks the original 10 metres per second example.">
+          <g fill="none" stroke="#325362" stroke-width="1">
+            <path d="M52 44H412M52 84H412M52 124H412M52 164H412M52 204H412"/>
+            <path d="M124 44V244M196 44V244M268 44V244M340 44V244M412 44V244"/>
+            <path d="M52 36V244H420" stroke="#d2e8f0"/>
+          </g>
+          <g fill="#cee2eb" font-size="15">
+            <text x="52" y="21">Velocity (m/s)</text>
+            <text x="237" y="282" text-anchor="middle">Time (s)</text>
+            <g text-anchor="end"><text x="40" y="249">0</text><text x="40" y="209">5</text><text x="40" y="169">10</text><text x="40" y="129">15</text><text x="40" y="89">20</text><text x="40" y="49">25</text></g>
+            <g text-anchor="middle"><text x="52" y="263">0</text><text x="124" y="263">2</text><text x="196" y="263">4</text><text x="268" y="263">6</text><text x="340" y="263">8</text><text x="412" y="263">10</text></g>
+          </g>
+          <polygon id="area" points="52,244 52,164 196,244" fill="#59e2f3" fill-opacity=".28" stroke="#59e2f3" stroke-width="2.5"/>
+          <path d="M52 164L196 244" stroke="white" stroke-width="2" stroke-dasharray="4 5"/>
+        </svg>
+        <figcaption>
+          <output id="result" for="speed">½ × 10 m/s × 4 s = 20 m</output>
+          <p>Dashed line · Original speed of 10 m/s</p>
+        </figcaption>
+      </figure>
+    </section>
+    <div class="wrap journal">
+      <article>
+        <div><p class="tag">02 · Derive the result</p></div>
+        <div>
+          <h2>Build a formula from the drawing</h2>
+          <p>The triangle’s base is the stopping time and its height is the initial speed. Multiply them and divide by two to get distance. You can check the units immediately. Metres per second times seconds gives metres.</p>
+        </div>
+      </article>
+      <article>
+        <div><p class="tag">03 · Practise under time pressure</p></div>
+        <div>
+          <h2>Change one condition</h2>
+          <p>What happens to stopping distance when the initial speed doubles and deceleration stays constant? The triangle doubles in both height and width, so the distance quadruples.</p><p>Students practise variations under time limits. For arithmetic, we use mental calculation exercises drawn from the 16 sutras of Vedic mathematics.</p>
+        </div>
+      </article>
+      <article>
+        <div><p class="tag">04 · Review</p></div>
+        <div>
+          <h2>Choose the next problem</h2>
+          <p>We review each mock exam by chapter. If the graph was wrong, we revisit the model. If the reasoning was sound but the units were wrong, we practise conversions. That distinction guides the next assignment.</p>
+        </div>
+      </article>
+    </div>
+    <div class="tint"><div class="wrap next"><a class="link" href="registration.html">Ask about coaching →</a></div></div>
+  </main>
+  <footer class="dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+          <p>Whitefield, Bengaluru, India</p>
+        </div>
+        <div>
+          <h2>Research &amp; consulting</h2>
+          <a href="mailto:amolthakre.in@gmail.com">amolthakre.in@gmail.com</a>
+          <a href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV · PDF ↗</a>
+        </div>
+        <div>
+          <h2>For students &amp; parents</h2>
+          <a href="registration.html">Coaching enquiries →</a>
+          <a href="portal.html">Student resources →</a>
+        </div>
+      </div>
+      <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
 </body>
 </html>

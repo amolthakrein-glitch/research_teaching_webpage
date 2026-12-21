@@ -1,7 +1,5 @@
 // portal.js — Student Portal (Supabase auth + track-gated course material)
-// Loaded on portal-login.html and portal.html, after the supabase-js v2 CDN
-// script (global `supabase.createClient`).
-
+// The public library needs no third-party scripts. Load the client only in hosted mode.
 // TODO: replace with your Supabase project's URL and anon (public) key.
 // Dashboard → Project Settings → API.
 const SUPABASE_URL = 'YOUR_PROJECT_URL';
@@ -118,28 +116,6 @@ async function listFiles(folder) {
     return { data: files.map((f) => ({ ...f, path: `${folder}/${f.name}` })) };
 }
 
-// Local-materials mode: reads materials/manifest.json instead of Supabase
-// storage. Returns the same {data} / {error} shape as listFiles() above so
-// the renderer in portal.html can treat local and Supabase entries alike.
-async function listLocalFiles(track) {
-    try {
-        const res = await fetch('materials/manifest.json', { cache: 'no-store' });
-        if (!res.ok) return { error: `Could not load materials manifest (${res.status}).` };
-        const manifest = await res.json();
-        const entries = manifest[track] || [];
-        const files = entries.map((entry) => ({
-            name: entry.name,
-            path: entry.file,
-            metadata: { size: entry.size },
-            created_at: entry.date,
-            local: true,
-        }));
-        return { data: files };
-    } catch (err) {
-        return { error: err.message || 'Could not load local materials.' };
-    }
-}
-
 // A track is JEE/NEET prep if it's the foundation track or ends in -jee/-neet
 // (matches the naming generate_material.py uses: class{grade}-jee, class{grade}-neet).
 // Everything else (class6-math ... class12-<subject>) is regular school material.
@@ -153,25 +129,15 @@ async function fetchManifest() {
     return res.json();
 }
 
-// Track list for the open-access "School" dropdown — grade 6-12 subject tracks only,
-// excludes common and any JEE/NEET prep tracks (those get their own dropdown/tab).
-async function listTracks() {
-    try {
-        const manifest = await fetchManifest();
-        return { data: Object.keys(manifest).filter((t) => t !== 'common' && !isJeeNeetTrack(t)) };
-    } catch (err) {
-        return { error: err.message || 'Could not load track list.' };
-    }
-}
-
-// Track list for the open-access "JEE/NEET" dropdown.
-async function listJeeNeetTracks() {
-    try {
-        const manifest = await fetchManifest();
-        return { data: Object.keys(manifest).filter(isJeeNeetTrack) };
-    } catch (err) {
-        return { error: err.message || 'Could not load track list.' };
-    }
+async function prepareClient() {
+    if (LOCAL_MODE || !isConfigured() || window.supabase) return;
+    await new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
+        script.onload = resolve;
+        script.onerror = () => reject(new Error('Could not load the student portal client.'));
+        document.head.appendChild(script);
+    });
 }
 
 async function getDownloadUrl(path) {
@@ -211,6 +177,7 @@ const TRACK_LABELS = {
 };
 
 function trackLabel(track) {
+    if (track === 'class6-math') return 'Class 6 · Mathematics';
     if (TRACK_LABELS[track]) return TRACK_LABELS[track];
     // Fallback: prettify slug — split on -/_, title-case, uppercase jee/neet
     const special = new Set(['jee', 'neet']);
@@ -230,9 +197,8 @@ window.Portal = {
     requireSession,
     loadStudent,
     listFiles,
-    listLocalFiles,
-    listTracks,
-    listJeeNeetTracks,
+    fetchManifest,
+    prepareClient,
     isJeeNeetTrack,
     getDownloadUrl,
     formatSize,

@@ -1,433 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/svg+xml" href="favicon.svg" />
-<title>Elite JEE & NEET Coaching — Dr. Amol Kumar Thakre</title>
-
-<!-- Link Preview Meta Tags -->
-<meta property="og:title" content="JEE & NEET ADMISSIONS OPEN — 2026 Batch">
-<meta property="og:description" content="Elite Coaching | Research-Led Mentorship | Whitefield, Bangalore">
-<meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/flyer_preview.png">
-<meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/whatsapp_flyer_2026.html">
-<meta property="og:type" content="website">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg:     #020617;
-    --navy:   #0a0e1a;
-    --card:   #0f172a;
-    --cyan:   #22d3ee;
-    --cyan2:  #67e8f9;
-    --gold:   #f59e0b;
-    --gold2:  #fcd34d;
-    --text:   #f8fafc;
-    --slate:  #94a3b8;
-    --green:  #25D366;
-    --border: rgba(255,255,255,0.08);
-
-    --fs-300: clamp(0.78rem, 0.72rem + 0.3vw, 0.9rem);
-    --fs-400: clamp(0.95rem, 0.88rem + 0.4vw, 1.08rem);
-    --fs-700: clamp(1.5rem, 1.1rem + 1.8vw, 2.1rem);
-    --fs-900: clamp(3.4rem, 2.2rem + 7vw, 6rem);
-
-    --space-sm: clamp(0.85rem, 0.6rem + 1vw, 1.3rem);
-    --space-md: clamp(1.4rem, 1rem + 2vw, 2.2rem);
-    --radius:   clamp(14px, 0.8rem + 1vw, 22px);
-    --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-    --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
-    --hairline-gold: linear-gradient(150deg, rgba(245,158,11,0.55), rgba(245,158,11,0.04) 45%, rgba(245,158,11,0.14));
-    --hairline-cyan: linear-gradient(150deg, rgba(34,211,238,0.5), rgba(34,211,238,0.04) 45%, rgba(34,211,238,0.12));
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    * { animation: none !important; transition-duration: 0.01ms !important; }
-  }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  body {
-    background: #000;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    color: var(--text);
-    display: flex;
-    justify-content: center;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  ::selection { background: rgba(34,211,238,0.3); color: #fff; }
-
-  .flyer {
-    width: 100%;
-    max-width: 620px;
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    border: 1px solid var(--border);
-    background:
-      radial-gradient(ellipse at 20% 8%, rgba(34,211,238,0.07) 0%, transparent 48%),
-      radial-gradient(ellipse at 82% 96%, rgba(245,158,11,0.07) 0%, transparent 48%),
-      var(--bg);
-  }
-
-  /* Drifting aurora */
-  .flyer::before {
-    content: '';
-    position: absolute;
-    inset: -15% -10% auto -10%;
-    height: 60vh;
-    z-index: 0;
-    pointer-events: none;
-    background:
-      radial-gradient(closest-side, rgba(34,211,238,0.12), transparent 70%),
-      radial-gradient(closest-side, rgba(245,158,11,0.10), transparent 70%);
-    background-position: 22% 28%, 78% 38%;
-    background-size: 55% 90%, 50% 80%;
-    background-repeat: no-repeat;
-    filter: blur(18px);
-    animation: auroraDrift 22s var(--ease-out) infinite alternate;
-  }
-  @keyframes auroraDrift {
-    from { transform: translate3d(-3%, -2%, 0) scale(1); }
-    to   { transform: translate3d(4%, 3%, 0) scale(1.08); }
-  }
-
-  .flyer > * { position: relative; z-index: 1; }
-
-  /* Top ribbon */
-  .header {
-    background: linear-gradient(90deg, #b45309 0%, var(--gold) 35%, var(--gold2) 65%, #b45309 100%);
-    padding: 11px;
-    text-align: center;
-  }
-  .header-text {
-    color: var(--bg);
-    font-weight: 800;
-    font-size: var(--fs-300);
-    letter-spacing: 0.28em;
-    text-transform: uppercase;
-  }
-
-  /* Hero */
-  .hero {
-    padding: var(--space-md) var(--space-sm) calc(var(--space-sm) + 4px);
-    text-align: center;
-  }
-  .admissions-open {
-    display: inline-block;
-    color: var(--cyan);
-    font-weight: 700;
-    font-size: var(--fs-300);
-    letter-spacing: 0.34em;
-    text-transform: uppercase;
-    margin-bottom: 16px;
-    padding: 5px 16px;
-    border: 1px solid rgba(34,211,238,0.4);
-    border-radius: 999px;
-    background: rgba(34,211,238,0.08);
-  }
-  .hero-title {
-    font-family: 'Lora', serif;
-    font-size: var(--fs-900);
-    font-weight: 700;
-    line-height: 0.88;
-    letter-spacing: -2px;
-    background: linear-gradient(110deg, #fff 8%, var(--cyan2) 50%, var(--cyan) 92%);
-    background-size: 200% auto;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: shimmer 8s linear infinite;
-  }
-  @keyframes shimmer { to { background-position: 200% center; } }
-  .hero-title span {
-    font-style: italic;
-    -webkit-text-fill-color: var(--gold);
-    color: var(--gold);
-  }
-  .hero-subtitle {
-    font-family: 'Lora', serif;
-    font-size: var(--fs-400);
-    font-style: italic;
-    color: var(--slate);
-    letter-spacing: 0.5px;
-    margin-top: 16px;
-  }
-
-  /* Location */
-  .location-bar {
-    margin: 6px var(--space-sm) 0;
-    padding: 13px;
-    text-align: center;
-    border-top: 1px solid rgba(245,158,11,0.3);
-    border-bottom: 1px solid rgba(245,158,11,0.3);
-    background: rgba(245,158,11,0.06);
-  }
-  .location-text {
-    color: var(--gold2);
-    font-weight: 800;
-    font-size: var(--fs-400);
-    letter-spacing: 0.5px;
-  }
-
-  /* Section titles */
-  .section-title {
-    font-size: var(--fs-300);
-    font-weight: 800;
-    color: var(--gold);
-    text-transform: uppercase;
-    letter-spacing: 0.28em;
-    margin: var(--space-md) var(--space-sm) var(--space-sm);
-    display: flex;
-    align-items: center;
-    gap: 14px;
-  }
-  .section-title::after {
-    content: '';
-    flex: 1;
-    height: 1px;
-    background: linear-gradient(90deg, rgba(245,158,11,0.45), transparent);
-  }
-
-  /* Glass card helper */
-  .glass {
-    position: relative;
-    isolation: isolate;
-    background: linear-gradient(180deg, rgba(255,255,255,0.03), transparent 35%), rgba(15,23,42,0.55);
-    -webkit-backdrop-filter: blur(14px);
-    backdrop-filter: blur(14px);
-    border: 1px solid transparent;
-    border-radius: var(--radius);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
-  }
-  .glass::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    border-radius: inherit;
-    padding: 1px;
-    background: var(--hairline-cyan);
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    mask-composite: exclude;
-  }
-  .glass.gold::before { background: var(--hairline-gold); }
-
-  .mentor-card {
-    margin: 0 var(--space-sm);
-    padding: var(--space-md);
-  }
-  .mentor-name {
-    font-family: 'Lora', serif;
-    font-size: var(--fs-700);
-    font-weight: 700;
-    color: #fff;
-    margin-bottom: 14px;
-  }
-  .mentor-creds { list-style: none; }
-  .mentor-creds li {
-    font-size: var(--fs-400);
-    margin-bottom: 11px;
-    color: var(--text);
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    line-height: 1.45;
-  }
-  .mentor-creds li:last-child { margin-bottom: 0; }
-  .mentor-creds li::before {
-    content: '◆';
-    color: var(--gold);
-    font-size: 0.7em;
-    margin-top: 0.35em;
-    flex-shrink: 0;
-  }
-  .mentor-creds strong { color: #fff; font-weight: 700; }
-
-  /* Grids */
-  .grid-2col {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
-    gap: 12px;
-    padding: 0 var(--space-sm);
-  }
-  .grid-item {
-    font-size: var(--fs-400);
-    font-weight: 700;
-    padding: 16px 12px;
-    text-align: center;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: var(--radius);
-    transition: transform 0.4s var(--ease-spring), box-shadow 0.4s var(--ease-out);
-  }
-  .grid-item:hover { transform: translateY(-4px); }
-  .track-item {
-    background: rgba(34,211,238,0.08);
-    border: 1px solid rgba(34,211,238,0.25);
-    color: #fff;
-  }
-  .track-item:hover { box-shadow: 0 12px 28px rgba(0,0,0,0.4), 0 0 26px rgba(34,211,238,0.18); }
-  .edge-item {
-    background: rgba(245,158,11,0.06);
-    border: 1px solid rgba(245,158,11,0.22);
-    color: var(--gold2);
-    font-weight: 600;
-  }
-  .edge-item:hover { box-shadow: 0 12px 28px rgba(0,0,0,0.4), 0 0 26px rgba(245,158,11,0.18); }
-
-  /* CTA */
-  .cta-area {
-    padding: var(--space-md) var(--space-sm);
-    text-align: center;
-    margin-top: var(--space-md);
-    background: rgba(0,0,0,0.35);
-    border-top: 1px solid var(--border);
-  }
-  .cta-title {
-    font-size: var(--fs-700);
-    font-weight: 800;
-    letter-spacing: 0.12em;
-    margin-bottom: var(--space-sm);
-    color: #fff;
-    text-transform: uppercase;
-  }
-  .btn-container { display: flex; flex-direction: column; gap: 13px; }
-  .btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 18px;
-    font-size: var(--fs-400);
-    font-weight: 800;
-    text-decoration: none;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    border-radius: 999px;
-    transition: transform 0.35s var(--ease-spring), box-shadow 0.35s var(--ease-out);
-  }
-  .btn-admission {
-    background: linear-gradient(135deg, var(--gold), #d97706);
-    color: var(--bg);
-    box-shadow: 0 10px 26px rgba(245,158,11,0.3);
-  }
-  .btn-whatsapp {
-    background: var(--green);
-    color: #fff;
-    box-shadow: 0 10px 26px rgba(37,211,102,0.28);
-  }
-  .btn-webpage {
-    background: rgba(34,211,238,0.08);
-    color: var(--cyan);
-    border: 1px solid var(--cyan);
-  }
-  .btn:hover { transform: translateY(-4px) scale(1.01); }
-  .btn:active { transform: scale(0.98); }
-
-  .footer {
-    padding: var(--space-md) var(--space-sm);
-    text-align: center;
-    border-top: 1px solid var(--border);
-    font-family: 'Lora', serif;
-    font-size: var(--fs-300);
-    letter-spacing: 0.4em;
-    text-transform: uppercase;
-    color: var(--gold);
-    opacity: 0.85;
-  }
-
-  @media screen and (min-width: 640px) {
-    body { padding: 36px 20px; background: radial-gradient(ellipse at top, #0b1120, #000); }
-    .flyer { border-radius: 28px; min-height: auto; box-shadow: 0 40px 90px rgba(0,0,0,0.6); }
-  }
-
-  @media print {
-    body { background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .flyer { border: none; max-width: 100%; border-radius: 0; }
-    .flyer::before, .hero-title { animation: none; }
-    .cta-area { margin-top: 12px; }
-  }
-</style>
-<meta name="description" content="Elite Coaching | Research-Led Mentorship | Whitefield, Bangalore" />
-<meta name="author" content="Amol Kumar Thakre" />
-<link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/whatsapp_flyer_2026.html" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Elite JEE & NEET Coaching — Dr. Amol Kumar Thakre" />
-<meta name="twitter:description" content="Elite Coaching | Research-Led Mentorship | Whitefield, Bangalore" />
-<meta name="twitter:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/flyer_preview.png" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JEE, NEET &amp; board coaching | Dr. Amol Thakre</title>
+  <meta name="description" content="Study with Dr. Amol Kumar Thakre in Whitefield, Bengaluru. Small groups, weekly practice and personal feedback on mock tests.">
+  <meta name="author" content="Amol Kumar Thakre">
+  <meta name="theme-color" content="#071925">
+  <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/whatsapp_flyer_2026.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JEE, NEET &amp; board coaching | Dr. Amol Thakre">
+  <meta property="og:description" content="Study with Dr. Amol Kumar Thakre in Whitefield, Bengaluru. Small groups, weekly practice and personal feedback on mock tests.">
+  <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/whatsapp_flyer_2026.html">
+  <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="site.js"></script>
 </head>
-<body>
-
-<div class="flyer">
-  <div class="header">
-    <div class="header-text">Admissions Open 2026</div>
-  </div>
-
-  <div class="hero">
-    <span class="admissions-open">✦ Elite Competitive Prep ✦</span>
-    <h1 class="hero-title">JEE <span>&</span> NEET</h1>
-    <p class="hero-subtitle">Research-Led Mentorship</p>
-  </div>
-
-  <div class="location-bar">
-    <div class="location-text">📍 Whitefield, Bangalore</div>
-  </div>
-
-  <h2 class="section-title">The Mentor</h2>
-  <div class="mentor-card glass gold">
-    <h3 class="mentor-name">Dr. Amol Kumar Thakre</h3>
-    <ul class="mentor-creds">
-      <li><strong>15+ Years Research &amp; Teaching Exp.</strong></li>
-      <li><strong>Ex-GE Senior Research Scientist</strong></li>
-      <li><strong>Ph.D.</strong> — University of Twente, Netherlands</li>
-      <li><strong>Masters (Chem Engg.)</strong> — IISc, Bangalore</li>
-    </ul>
-  </div>
-
-  <h2 class="section-title">Top Tracks</h2>
-  <div class="grid-2col">
-    <div class="grid-item track-item">JEE Advanced</div>
-    <div class="grid-item track-item">NEET (UG)</div>
-    <div class="grid-item track-item">Class 11–12</div>
-    <div class="grid-item track-item">Foundations</div>
-  </div>
-
-  <h2 class="section-title">The Mentorship Edge</h2>
-  <div class="grid-2col" style="grid-template-columns: 1fr;">
-    <div class="grid-item edge-item">Industrial R&amp;D Logic Flow</div>
-    <div class="grid-item edge-item">Deep Performance Analytics</div>
-    <div class="grid-item edge-item">Personal 1-on-1 Mentorship</div>
-  </div>
-
-  <div class="cta-area">
-    <h2 class="cta-title">Register Now</h2>
-    <div class="btn-container">
-      <a href="https://amolthakrein-glitch.github.io/research_teaching_webpage/registration.html" class="btn btn-admission">
-        Apply for Admission →
-      </a>
-      <a href="https://wa.me/919591233320?text=I%20want%20to%20enquire%20about%20JEE/NEET%20coaching" class="btn btn-whatsapp">
-        Chat on WhatsApp 💬
-      </a>
-      <a href="https://amolthakrein-glitch.github.io/research_teaching_webpage/index.html" class="btn btn-webpage">
-        Official Bio &amp; Webpage 🌐
-      </a>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="dark">
+    <div class="wrap mast">
+      <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+      <a class="quick-cv" href="assets/docs/CV_Amol_Thakre.pdf" aria-label="Academic CV, PDF">CV ↗</a>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#research">Research</a>
+        <a href="index.html#teaching" aria-current="location">Teaching</a>
+        <a href="index.html#profile">Profile</a>
+        <a href="portal.html">Student resources</a>
+        <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-  </div>
-
-  <div class="footer">
-    DISCIPLINE • RIGOUR • EXCELLENCE
-  </div>
-</div>
-
+  </header>
+  <main id="main">
+    <div class="page-head dark">
+      <div class="wrap">
+        <a class="tag" href="index.html#teaching">← Teaching</a>
+        <h1>JEE, NEET &amp; board coaching</h1>
+        <p class="lead">Study with Dr. Amol Kumar Thakre in Whitefield, Bengaluru. Small groups, weekly practice and personal feedback on mock tests.</p>
+        <div class="actions"><a class="action" href="registration.html">Enquire about coaching →</a><a class="link" href="https://wa.me/919591233320?text=I%20would%20like%20to%20ask%20about%20coaching.">WhatsApp ↗</a></div>
+      </div>
+    </div>
+    <section class="wrap section profile">
+      <img src="assets/profile/amol_profile_enhanced.jpg" alt="Dr. Amol Kumar Thakre" width="900" height="900">
+      <div><p class="tag rule">Your teacher</p><h2>Dr. Amol Kumar Thakre</h2>
+        <p>PhD in statistical physics from the University of Twente and MS in chemical engineering from IISc Bangalore. Former Senior Staff Analytics Engineer at GE and Senior Research Scientist at Equinor.</p>
+        <p>Foundation for Classes 9–10, a two-year course for Classes 11–12 and a one-year course for repeat candidates.</p>
+      </div>
+      <div class="directory"><a href="campaign.html">Admissions &amp; fees</a><a href="phil_detail.html">How I teach</a><a href="index.html#books">Practice books</a></div>
+    </section>
+    <div class="tint"><div class="wrap next"><a class="link" href="index.html#profile">View research profile →</a></div></div>
+  </main>
+  <footer class="dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+          <p>Whitefield, Bengaluru, India</p>
+        </div>
+        <div>
+          <h2>Research &amp; consulting</h2>
+          <a href="mailto:amolthakre.in@gmail.com">amolthakre.in@gmail.com</a>
+          <a href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV · PDF ↗</a>
+        </div>
+        <div>
+          <h2>For students &amp; parents</h2>
+          <a href="registration.html">Coaching enquiries →</a>
+          <a href="portal.html">Student resources →</a>
+        </div>
+      </div>
+      <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
 </body>
 </html>

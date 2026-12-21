@@ -1,5 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#020617"/>
-  <text x="32" y="43" font-family="'Source Serif 4', Georgia, serif" font-size="30" font-weight="700"
-        text-anchor="middle" fill="#22d3ee">AT</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#53deef" stroke-width="2.6" stroke-linecap="round">
+  <path d="M3 17C21 17 16 1 44 14M3 24C21 24 16 8 44 21M3 31C21 31 16 15 44 28M3 38C21 38 16 22 44 35"/>
 </svg>

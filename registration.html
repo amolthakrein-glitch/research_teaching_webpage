@@ -1,196 +1,126 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <title>Registration | Science, Math, JEE/NEET</title>
-  <meta name="description" content="Registration options for Science, Math and JEE/NEET coaching." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="index_elite.css" />
-  <link rel="stylesheet" href="chatbot.css" />
-  <style>
-    .reg-container { max-width: 1000px; margin: 0 auto; padding: var(--space-lg) var(--space-sm); }
-    .reg-hero { text-align: center; padding: var(--space-md) 0 var(--space-lg); }
-    .reg-hero h1 {
-        font-family: var(--font-display);
-        letter-spacing: -0.02em;
-        font-size: clamp(2rem, 5vw, 3.2rem);
-        font-weight: 700;
-        margin: 0 0 12px;
-        background: linear-gradient(to right, #fff, var(--cyan));
-        -webkit-background-clip: text;
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-    }
-    .reg-hero p { color: var(--slate); font-size: var(--fs-400); max-width: 60ch; margin: 0 auto; }
-
-    .reg-topnav { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-bottom: var(--space-lg); }
-    .reg-topnav a { color: var(--slate); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; text-decoration: none; }
-    .reg-topnav a:hover { color: var(--cyan); }
-
-    .form-section {
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: var(--radius);
-        padding: var(--space-md);
-    }
-    .form-section h2 { margin: 0 0 24px; font-family: var(--font-display); font-size: var(--fs-600); color: #fff; }
-    form { display: grid; gap: 15px; }
-    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
-    label { display: grid; gap: 6px; font-size: 0.9rem; font-weight: 700; color: var(--text); }
-    input, select, textarea {
-        width: 100%;
-        border: 1px solid var(--border);
-        border-radius: var(--radius-sm);
-        padding: 12px;
-        font: inherit;
-        background: rgba(255,255,255,0.04);
-        color: var(--text);
-    }
-    input:focus, select:focus, textarea:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
-    textarea { min-height: 100px; resize: vertical; }
-    .status { font-size: 0.9rem; font-weight: 600; color: var(--slate); margin-top: 10px; }
-    .footer-note { text-align: center; padding: var(--space-lg) 0; color: var(--slate); opacity: 0.6; font-size: 0.9rem; border-top: 1px solid var(--border); margin-top: var(--space-lg); }
-
-    @media (max-width: 850px) {
-      .row { grid-template-columns: 1fr; }
-    }
-  </style>
-  <meta name="author" content="Amol Kumar Thakre" />
-  <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/registration.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Registration | Science, Math, JEE/NEET" />
-  <meta property="og:description" content="Registration options for Science, Math and JEE/NEET coaching." />
-  <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/registration.html" />
-  <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/flyer_preview.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Registration | Science, Math, JEE/NEET" />
-  <meta name="twitter:description" content="Registration options for Science, Math and JEE/NEET coaching." />
-  <meta name="twitter:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/flyer_preview.png" />
-    <link rel="stylesheet" href="portfolio.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coaching enquiries | Dr. Amol Thakre</title>
+  <meta name="description" content="Choose a programme and preview your message. You decide when to send it in WhatsApp. A place is confirmed only after we agree on the details.">
+  <meta name="author" content="Amol Kumar Thakre">
+  <meta name="theme-color" content="#071925">
+  <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/registration.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coaching enquiries | Dr. Amol Thakre">
+  <meta property="og:description" content="Choose a programme and preview your message. You decide when to send it in WhatsApp. A place is confirmed only after we agree on the details.">
+  <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/registration.html">
+  <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="site.js"></script>
+  <script defer src="enquiry.js"></script>
+  <script defer src="chatbot.js"></script>
 </head>
-<body class="elite-body portfolio">
-    <header class="site-header page-width">
-        <a class="site-name" href="index.html">Dr. Amol Thakre</a>
-        <nav aria-label="Main navigation">
-            <a href="index.html#research">Research</a>
-            <a href="index.html#teaching">Teaching</a>
-            <a class="login-link" href="portal-login.html">Student portal</a>
-        </nav>
-    </header>
-  <main class="reg-container">
-
-    <header class="reg-hero">
-      <h1>Register for coaching</h1>
-      <p>Fill in the student’s details, then send your registration request in WhatsApp.</p>
-    </header>
-
-    <nav class="reg-topnav">
-      <a href="whatsapp_flyer_2026.html">Web Flyer</a>
-      <a href="assets/docs/Clickable_Flyer_JEE_NEET.pdf" target="_blank" rel="noopener noreferrer">Download Clickable PDF</a>
-    </nav>
-
-    <section class="content">
-      <div class="form-section">
-        <h2>Online Registration Form</h2>
-        <form id="registrationForm">
-          <div class="row">
-            <label>Student Name <input type="text" name="student_name" required /></label>
-            <label>Parent Name <input type="text" name="parent_name" /></label>
-          </div>
-          <div class="row">
-            <label>Mobile Number <input type="tel" name="mobile" required /></label>
-            <label>Email Address <input type="email" name="email" /></label>
-          </div>
-          <div class="row">
-            <label>Class/Exam Target
-              <select name="class_mix" required>
-                <option value="">Select Target</option>
-                <option>JEE Main & Advanced</option>
-                <option>NEET (Physics/Chemistry)</option>
-                <option>Class 11-12 Boards (PC/PCM)</option>
-                <option>Class 8-10 Foundation</option>
-              </select>
-            </label>
-            <label>Preferred Batch
-              <select name="timing" required>
-                <option value="">Select Timing</option>
-                <option>Weekday Batches</option>
-                <option>Weekend Intensive</option>
-              </select>
-            </label>
-          </div>
-          <label>Additional Notes <textarea name="notes" placeholder="Current grade, board, specific topics of interest, etc."></textarea></label>
-          <button class="btn-gold" type="submit">Continue to WhatsApp</button>
-          <p id="status" class="status" role="status"></p>
-        </form>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="dark">
+    <div class="wrap mast">
+      <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+      <a class="quick-cv" href="assets/docs/CV_Amol_Thakre.pdf" aria-label="Academic CV, PDF">CV ↗</a>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#research">Research</a>
+        <a href="index.html#teaching" aria-current="location">Teaching</a>
+        <a href="index.html#profile">Profile</a>
+        <a href="portal.html">Student resources</a>
+        <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-head dark">
+      <div class="wrap">
+        <a class="tag" href="index.html#teaching">← Teaching</a>
+        <h1>Coaching enquiries</h1>
+        <p class="lead">Choose a programme and preview your message. You decide when to send it in WhatsApp. A place is confirmed only after we agree on the details.</p>
       </div>
-      <aside class="registration-contact" aria-labelledby="registration-contact">
-        <h2 id="registration-contact">Questions about coaching?</h2>
-        <div class="portfolio-actions">
-          <a id="wa-card-link" target="_blank" rel="noopener">WhatsApp</a>
-          <a id="call-card-link"><span id="call-text">Call</span></a>
-          <a id="eml-card-link">Email</a>
+    </div>
+    <div class="wrap section contact">
+      <div>
+        <form id="registrationForm" hidden>
+          <h2>Plan your classes</h2>
+          <label>Programme
+            <select name="programme" required>
+              <option value="">Select a programme</option>
+              <option value="foundation">Foundation · Classes 9–10</option>
+              <option value="two-year">Two years · Classes 11–12</option>
+              <option value="one-year">One year · Repeat candidates</option>
+              <option value="summer">Future summer school</option>
+              <option value="unsure">Help me choose</option>
+            </select>
+          </label>
+          <div class="fields">
+            <label>Goal
+              <select name="goal">
+                <option>To be decided</option>
+                <option>JEE Main &amp; Advanced</option>
+                <option>NEET UG</option>
+                <option>Board exams</option>
+                <option>School foundations</option>
+              </select>
+            </label>
+            <label>Timing
+              <select name="timing"><option>Flexible</option><option>Weekdays</option><option>Weekends</option></select>
+            </label>
+          </div>
+          <label>First name (optional)<input name="firstName" autocomplete="given-name" maxlength="60"></label>
+          <label>Your question (optional)<textarea rows="3" maxlength="500" name="notes" placeholder="For example, are there weekend physics classes?"></textarea></label>
+          <button class="action" type="submit">Preview message →</button>
+        </form>
+        <noscript><p>Please contact me directly by WhatsApp, phone or email. Include the programme and timing you prefer.</p></noscript>
+        <div id="preview" class="tint" hidden>
+          <h2 tabindex="-1">Your message</h2>
+          <p id="draft"></p>
+          <p>Opening WhatsApp shares the draft with WhatsApp. Tap Send there to contact me.</p>
+          <a class="action" id="continue" target="_blank" rel="noopener noreferrer">Continue to WhatsApp ↗</a>
+        </div>
+      </div>
+      <aside class="tint">
+        <p class="tag rule">Direct contact</p>
+        <h2>Dr. Amol Thakre</h2>
+        <p>Mahaveer Promenade<br>Whitefield, Bengaluru</p>
+        <a class="link" href="tel:+919591233320">+91 95912 33320</a>
+        <a class="link" href="mailto:amolthakre.in@gmail.com">amolthakre.in@gmail.com</a>
+        <a class="link" href="https://wa.me/919591233320">WhatsApp ↗</a>
+        <div id="admissions-chat"></div>
+        <div class="directory">
+          <a href="campaign.html">Admissions &amp; fees</a>
+          <a href="whatsapp_flyer_2026.html">Course flyer</a>
+          <a href="assets/docs/Clickable_Flyer_JEE_NEET.pdf">Printable flyer · PDF</a>
         </div>
       </aside>
-    </section>
-
-    <footer class="footer-note">
-      Mahaveer Promenade, Whitefield, Bangalore | &copy; 2026 Dr. Amol Kumar Thakre
-    </footer>
+    </div>
+    <div class="tint"><div class="wrap next"><a class="link" href="index.html#teaching">Compare programmes →</a></div></div>
   </main>
-
-  <script>
-    // Contact details: intentionally public (call/WhatsApp/email are the point of this page).
-    const e_user = "amolthakre.in";
-    const e_domain = "gmail.com";
-    const p_full = "919591233320";
-    const p_disp = "+91-9591233320";
-
-    const waLink = document.getElementById('wa-card-link');
-    const callLink = document.getElementById('call-card-link');
-    const callText = document.getElementById('call-text');
-    const emlLink = document.getElementById('eml-card-link');
-
-    if (waLink) {
-      const waMsg = encodeURIComponent("Hello Dr. Amol, I want to register for JEE/NEET/Coaching classes.");
-      waLink.href = `https://wa.me/${p_full}?text=${waMsg}`;
-    }
-    if (callLink) callLink.href = `tel:+${p_full}`;
-    if (callText) callText.textContent = `Call ${p_disp} →`;
-    if (emlLink) emlLink.href = `mailto:${e_user}@${e_domain}?subject=Registration Enquiry JEE/NEET`;
-
-    const form = document.getElementById("registrationForm");
-    const statusEl = document.getElementById("status");
-
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      statusEl.textContent = "Opening WhatsApp... Please wait.";
-
-      const formData = new FormData(form);
-      const payload = Object.fromEntries(formData.entries());
-
-      const notifyMessage =
-          "*New JEE/NEET Registration*%0A" +
-          "*Student:* " + encodeURIComponent(payload.student_name || "N/A") + "%0A" +
-          "*Parent:* " + encodeURIComponent(payload.parent_name || "N/A") + "%0A" +
-          "*Mobile:* " + encodeURIComponent(payload.mobile || "N/A") + "%0A" +
-          "*Target:* " + encodeURIComponent(payload.class_mix || "N/A") + "%0A" +
-          "*Batch:* " + encodeURIComponent(payload.timing || "N/A") + "%0A" +
-          "*Notes:* " + encodeURIComponent(payload.notes || "None");
-      const waUrl = "https://wa.me/919591233320?text=" + notifyMessage;
-
-      // Trigger WhatsApp synchronously within the submit user gesture to reduce popup blocking.
-      const opened = window.open(waUrl, "_blank", "noopener");
-      if (!opened) window.location.href = waUrl;
-
-      statusEl.textContent = "Send the prepared message in WhatsApp to complete your request.";
-      form.reset();
-    });
-  </script>
-  <script src="chatbot.js"></script>
+  <footer class="dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+          <p>Whitefield, Bengaluru, India</p>
+        </div>
+        <div>
+          <h2>Research &amp; consulting</h2>
+          <a href="mailto:amolthakre.in@gmail.com">amolthakre.in@gmail.com</a>
+          <a href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV · PDF ↗</a>
+        </div>
+        <div>
+          <h2>For students &amp; parents</h2>
+          <a href="registration.html">Coaching enquiries →</a>
+          <a href="portal.html">Student resources →</a>
+        </div>
+      </div>
+      <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
 </body>
 </html>

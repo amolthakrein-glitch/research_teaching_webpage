@@ -1,88 +1,64 @@
-\documentclass[11pt,a4paper]{article}
-\usepackage[utf8]{inputenc}
-\usepackage[paper=a4paper,top=0.5in,bottom=0.5in,left=0.5in,right=0.5in]{geometry}
-\usepackage{xcolor}
-\usepackage{tcolorbox}
-\usepackage{graphicx}
-\usepackage{enumitem}
-\usepackage{fontawesome5}
+% Compile with pdfLaTeX in the site root. Copy the PDF into assets/docs/.
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage[default]{lato}
+\usepackage[margin=16mm]{geometry}
+\usepackage{xcolor,graphicx}
 \usepackage[hidelinks]{hyperref}
-
-% Define Professional Color Palette
-\definecolor{brandblue}{RGB}{30, 58, 138}
-\definecolor{accentorange}{RGB}{255, 87, 34}
-\definecolor{softblue}{RGB}{239, 246, 255}
-
+\hypersetup{pdftitle={JEE, NEET and board coaching in Whitefield},pdfauthor={Amol Kumar Thakre}}
+\input{glyphtounicode}
+\pdfglyphtounicode{uniFB01}{0066 0069}
+\pdfglyphtounicode{uniFB02}{0066 006C}
+\pdfgentounicode=1
+\definecolor{ink}{HTML}{071925}
+\definecolor{cyan}{HTML}{59E2F3}
+\definecolor{teal}{HTML}{006C81}
+\definecolor{mist}{HTML}{EDF4F6}
 \pagestyle{empty}
-
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{0pt}
+\newcommand{\serif}[2]{{\fontfamily{bch}\selectfont\fontsize{#1}{#1}\selectfont #2\par}}
+\newcommand{\sectionline}[1]{\textcolor{teal}{\bfseries #1}\par\vspace{8pt}}
+\newcommand{\course}[3]{\par\textcolor{teal!30}{\rule{\linewidth}{.65pt}}\par\vspace{9pt}
+\begin{minipage}[c]{.39\linewidth}\serif{19}{#1}\vspace{4pt}\textcolor{teal}{\bfseries #2}\end{minipage}\hfill
+\begin{minipage}[c]{.58\linewidth}\raggedright #3\end{minipage}\par\vspace{8pt}}
+\newcommand{\site}{https://amolthakrein-glitch.github.io/research_teaching_webpage/}
 \begin{document}
-
-\begin{tcolorbox}[colback=brandblue, colframe=brandblue, arc=20pt, left=30pt, right=30pt, top=40pt, bottom=40pt]
-    \centering
-    \textcolor{white}{\large\textbf{\faBell \quad ADMISSIONS OPEN 2026}}\\[1em]
-    \textcolor{white}{\Huge\textbf{JEE \& NEET}}\\[0.2em]
-    \textcolor{white}{\Huge\textbf{ELITE COACHING}}\\[1.5em]
-    \textcolor{white}{\large Research-Led Mentorship by Dr. Amol Kumar Thakre}
-\end{tcolorbox}
-
-\vspace{-20pt}
-\begin{center}
-    \begin{tcolorbox}[colback=accentorange, colframe=accentorange, width=0.8\textwidth, arc=10pt, center]
-        \centering \textcolor{white}{\textbf{\faMapMarker* \quad Mahaveer Promenade, Whitefield, Bangalore}}
-    \end{tcolorbox}
-\end{center}
-
+\raggedright\color{ink}
+\colorbox{ink}{\hspace{24pt}\begin{minipage}{\dimexpr\linewidth-48pt\relax}
+\vspace{24pt}\color{white}
+\textcolor{cyan}{\bfseries WHITEFIELD, BENGALURU \quad / \quad SMALL-GROUP COACHING}\par
+\vspace{16pt}
+\serif{38}{JEE, NEET \& board exams}
 \vspace{10pt}
-
-\begin{minipage}[t]{0.45\textwidth}
-    \section*{\textcolor{brandblue}{\faGraduationCap \quad THE MENTOR}}
-    \textbf{Dr. Amol Kumar Thakre}\\
-    \textit{Ex-GE Senior Research Scientist}\\
-    \textbf{Ph.D.} (Twente, Netherlands)\\
-    \textbf{Masters} (IISc Bangalore)\\[1em]
-    \textcolor{gray}{Mentoring since 2020. Providing industrial-grade precision to competitive prep.}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.45\textwidth}
-    \section*{\textcolor{brandblue}{\faRocket \quad TOP TRACKS}}
-    \begin{itemize}[leftmargin=*, label=\textcolor{accentorange}{\faCheck}]
-        \item \textbf{JEE Main \& Advanced}
-        \item \textbf{NEET (Physics \& Chem)}
-        \item \textbf{Class 11--12 Boards}
-        \item \textbf{Class 8--10 Foundation}
-    \end{itemize}
-\end{minipage}
-
-\vspace{20pt}
-
-\begin{tcolorbox}[colback=softblue, colframe=brandblue, arc=15pt, title=\textbf{\faGem \quad THE MENTORSHIP EDGE}]
-    \centering
-    \textbf{Industrial R\&D Logic Flow} $\bullet$ \textbf{In-depth Performance Analysis}\\
-    \textbf{Hard-Mode Weekly Tests} $\bullet$ \textbf{Scientific Error Correction}\\
-    \textbf{Personal Mentorship} $\bullet$ \textbf{Strictly Limited Batch Size}
-\end{tcolorbox}
-
+{\large Physics, chemistry and mathematics with Dr. Amol Kumar Thakre\par}
+\vspace{24pt}
+\end{minipage}\hspace{24pt}}
 \vfill
-
-\begin{center}
-    \Huge \textbf{REGISTER NOW}\\[0.5em]
-    
-    \begin{tcolorbox}[colback=brandblue, colframe=brandblue, width=0.7\textwidth, arc=15pt, center]
-        \centering \href{https://amolthakrein-glitch.github.io/research_teaching_webpage/registration.html}{\textcolor{white}{\Large\textbf{\faEdit \quad Click to Apply for Admission}}}
-    \end{tcolorbox}
-    
-    \begin{tcolorbox}[colback=green!60!black, colframe=green!60!black, width=0.7\textwidth, arc=15pt, center]
-        \centering \href{https://wa.me/919591233320?text=I%20saw%20your%20flyer%20and%20want%20to%20enquire%20about%20JEE%2FNEET%20coaching.}{\textcolor{white}{\Large\textbf{\faWhatsapp \quad Message on WhatsApp}}}
-    \end{tcolorbox}
-    
-    \vspace{1em}
-    \href{https://amolthakrein-glitch.github.io/research_teaching_webpage/index.html}{\textcolor{brandblue}{\faGlobe \quad Visit Official Bio \& Webpage}}
-\end{center}
-
-\vspace{10pt}
-\hrule
-\begin{center}
-    \textcolor{gray}{\small DISCIPLINE \quad $\bullet$ \quad RIGOUR \quad $\bullet$ \quad EXCELLENCE}
-\end{center}
-
+\sectionline{HOW WE WORK}
+\serif{24}{Start with a question. Then derive the formula.}
+\vspace{9pt}
+In groups of 10--15, we draw the problem, reason from physical laws and practise under time limits. After each mock test, we separate errors in understanding from errors in calculation and choose what to practise next.\par
+\vfill
+\sectionline{CHOOSE YOUR PROGRAMME}
+\course{Foundation}{Classes 9--10}{Strengthen algebra, scientific reasoning and diagram skills for school and board exams.}
+\course{Two years}{Classes 11--12}{Prepare for boards alongside JEE Main and Advanced or NEET UG. NEET coaching covers physics and chemistry.}
+\course{One year}{Repeat candidates}{Identify weak chapters with a diagnostic test and improve timing through weekly mock exams.}
+\vfill
+\sectionline{YOUR TEACHER}
+\serif{22}{Dr. Amol Kumar Thakre}
+\vspace{7pt}
+PhD in statistical physics, University of Twente. MS in chemical engineering, IISc Bangalore. Former Senior Staff Analytics Engineer at GE and Senior Research Scientist at Equinor. Author of the JEE Mains 2027 and NEET UG 2027 mock test books.\par
+\vfill
+\colorbox{mist}{\hspace{18pt}\begin{minipage}{.74\linewidth}
+\vspace{17pt}
+\href{\site registration.html}{\textcolor{teal}{\Large\bfseries Ask about fees and availability}}\par\vspace{7pt}
+Mahaveer Promenade, Whitefield, Bengaluru\par
+\href{tel:+919591233320}{+91 95912 33320}\quad\href{mailto:amolthakre.in@gmail.com}{amolthakre.in@gmail.com}\par\vspace{8pt}
+\textcolor{teal}{\bfseries\href{https://wa.me/919591233320}{Message on WhatsApp}\quad / \quad\href{\site index.html}{View profile}}\par
+\vspace{17pt}
+\end{minipage}\hspace{\dimexpr.06\linewidth-30pt\relax}\begin{minipage}{.20\linewidth}\centering
+\href{\site registration.html}{\includegraphics[width=76pt]{assets/docs/enquiry-qr.png}}\par{\footnotesize Scan to enquire}
+\end{minipage}\hspace{12pt}}
 \end{document}

@@ -1,66 +1,96 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <title>Simulation Lab & Registry | Dr. Amol Thakre</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index_elite.css" />
-    <meta name="description" content="Simulation lab and multi-scale fluid dynamics overview." />
-    <meta name="author" content="Amol Kumar Thakre" />
-    <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/lab_detail.html" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Simulation Lab & Registry | Dr. Amol Thakre" />
-    <meta property="og:description" content="Simulation lab and multi-scale fluid dynamics overview." />
-    <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/lab_detail.html" />
-    <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Simulation Lab & Registry | Dr. Amol Thakre" />
-    <meta name="twitter:description" content="Simulation lab and multi-scale fluid dynamics overview." />
-    <meta name="twitter:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg" />
-    <link rel="stylesheet" href="portfolio.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulation lab | Dr. Amol Thakre</title>
+  <meta name="description" content="Watch two liquids separate at the particle scale. Follow a single patch of colour and notice when it stretches, joins a neighbour or breaks apart.">
+  <meta name="author" content="Amol Kumar Thakre">
+  <meta name="theme-color" content="#071925">
+  <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/lab_detail.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Simulation lab | Dr. Amol Thakre">
+  <meta property="og:description" content="Watch two liquids separate at the particle scale. Follow a single patch of colour and notice when it stretches, joins a neighbour or breaks apart.">
+  <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/lab_detail.html">
+  <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="site.js"></script>
 </head>
-<body class="elite-body portfolio">
-    <header class="site-header page-width">
-        <a class="site-name" href="index.html">Dr. Amol Thakre</a>
-        <nav aria-label="Main navigation">
-            <a href="index.html#research">Research</a>
-            <a href="index.html#teaching">Teaching</a>
-            <a class="login-link" href="portal-login.html">Student portal</a>
-        </nav>
-    </header>
-    <main class="elite-container">
-
-        <header class="detail-hero">
-            <span class="bento-tag">Multi-Scale Fluid Dynamics</span>
-            <h1>Simulation Lab</h1>
-            <p class="lede">Visualizing the invisible: High-fidelity molecular and continuum simulations capturing the complex behavior of multiphase systems.</p>
-        </header>
-
-        <section class="video-container">
-            <div class="video-card" id="shear">
-                <video controls playsinline preload="none" poster="assets/videos/shear-poster.webp">
-                    <source src="assets/videos/Thetasheared_0.01_fixed.mp4" type="video/mp4" />
-                </video>
-                <h2>Phase Separation (Sheared)</h2>
-                <p>Dynamics of liquid-liquid phase separation under shear flow conditions. This simulation captures the deformation and coalescence of droplets, critical for designing industrial subsea separators.</p>
-            </div>
-
-            <div class="video-card" id="rods">
-                <video controls playsinline preload="none" poster="assets/videos/rods-poster.webp">
-                    <source src="assets/videos/Rods_0.01_fixed.mp4" type="video/mp4" />
-                </video>
-                <h2>Phase Separation (Polymers)</h2>
-                <p>Molecular dynamics simulation of polymer phase separation. Capturing the evolution of domains at the molecular scale, providing insights into the synthesis of complex fluid materials.</p>
-            </div>
-        </section>
-
-        <footer class="elite-footer">
-            <p style="opacity:0.4;">Whitefield Mentorship Lab | Dr. Amol Kumar Thakre</p>
-        </footer>
-    </main>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="dark">
+    <div class="wrap mast">
+      <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+      <a class="quick-cv" href="assets/docs/CV_Amol_Thakre.pdf" aria-label="Academic CV, PDF">CV ↗</a>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#research" aria-current="location">Research</a>
+        <a href="index.html#teaching">Teaching</a>
+        <a href="index.html#profile">Profile</a>
+        <a href="portal.html">Student resources</a>
+        <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-head dark">
+      <div class="wrap">
+        <a class="tag" href="index.html#research">← Research</a>
+        <h1>Simulation lab</h1>
+        <p class="lead">Watch two liquids separate at the particle scale. Follow a single patch of colour and notice when it stretches, joins a neighbour or breaks apart.</p>
+        <div class="actions"><a class="link" href="#papers">First-author papers ↓</a><a class="link" href="https://ris.utwente.nl/ws/files/6069426/thesis_Thakre.pdf">Doctoral thesis ↗</a></div>
+      </div>
+    </div>
+    <div class="wrap section films">
+      <article id="shear">
+        <video controls playsinline preload="none" poster="assets/videos/shear-poster.webp" aria-label="Phase separation under shear" aria-describedby="shear-desc" src="assets/videos/Thetasheared_0.01_fixed.mp4"></video>
+        <p class="tag">01 · Shear flow</p><h2>Phase separation under shear</h2>
+        <p id="shear-desc">The red and white particles represent two liquids. As the fluid shears, patches of each liquid stretch into curved bands along the direction of motion.</p>
+        <a class="link" href="assets/videos/Thetasheared_0.01_fixed.mp4">Open MP4 · 9 MB ↗</a>
+      </article>
+      <article id="rods">
+        <video controls playsinline preload="none" poster="assets/videos/rods-poster.webp" aria-label="Polymer phase separation" aria-describedby="rods-desc" src="assets/videos/Rods_0.01_fixed.mp4"></video>
+        <p class="tag">02 · Polymer dynamics</p><h2>Polymer phase separation</h2>
+        <p id="rods-desc">Small regions rich in one component grow and join together. Watch how the boundaries between neighbouring regions change as the molecules rearrange.</p>
+        <a class="link" href="assets/videos/Rods_0.01_fixed.mp4">Open MP4 · 8 MB ↗</a>
+      </article>
+    </div>
+    <section class="tint" id="papers">
+      <div class="wrap section">
+        <p class="tag rule">University of Twente · 2008</p>
+        <h2>First-author papers</h2>
+        <ol class="papers">
+          <li><a href="https://doi.org/10.1103/PhysRevE.77.011503">Domain formation and growth in spinodal decomposition of a binary fluid by molecular dynamics simulations&nbsp;↗</a><p>Physical Review E 77, 011503 (2008)</p></li>
+          <li><a href="https://doi.org/10.1063/1.2872941">Molecular dynamics simulation of phase separating binary liquids in cylindrical Couette flow&nbsp;↗</a><p>The Journal of Chemical Physics 128, 154707 (2008)</p></li>
+          <li><a href="https://doi.org/10.1063/1.2953440">Finite system size effects in the interfacial dynamics of binary liquid films&nbsp;↗</a><p>The Journal of Chemical Physics 129, 044701 (2008)</p></li>
+          <li><a href="https://doi.org/10.1063/1.2965881">Spinodal decomposition of asymmetric binary fluids in a micro-Couette geometry simulated with molecular dynamics&nbsp;↗</a><p>The Journal of Chemical Physics 129, 074505 (2008)</p></li>
+        </ol>
+      </div>
+    </section>
+    <div class="tint"><div class="wrap next"><a class="link" href="exp_detail.html">Explore industrial research →</a></div></div>
+  </main>
+  <footer class="dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+          <p>Whitefield, Bengaluru, India</p>
+        </div>
+        <div>
+          <h2>Research &amp; consulting</h2>
+          <a href="mailto:amolthakre.in@gmail.com">amolthakre.in@gmail.com</a>
+          <a href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV · PDF ↗</a>
+        </div>
+        <div>
+          <h2>For students &amp; parents</h2>
+          <a href="registration.html">Coaching enquiries →</a>
+          <a href="portal.html">Student resources →</a>
+        </div>
+      </div>
+      <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
 </body>
 </html>
