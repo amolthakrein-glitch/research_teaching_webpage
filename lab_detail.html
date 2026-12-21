@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Simulation lab | Dr. Amol Thakre</title>
-  <meta name="description" content="Watch two liquids separate at the particle scale. Follow a single patch of colour and notice when it stretches, joins a neighbour or breaks apart.">
+  <meta name="description" content="Watch droplets merge under shear, then follow liquid through a gas pipeline as a mist settles into a layer and waves grow along its surface.">
   <meta name="author" content="Amol Kumar Thakre">
   <meta name="theme-color" content="#071925">
   <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/lab_detail.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Simulation lab | Dr. Amol Thakre">
-  <meta property="og:description" content="Watch two liquids separate at the particle scale. Follow a single patch of colour and notice when it stretches, joins a neighbour or breaks apart.">
+  <meta property="og:description" content="Watch droplets merge under shear, then follow liquid through a gas pipeline as a mist settles into a layer and waves grow along its surface.">
   <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/lab_detail.html">
   <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
   <meta name="twitter:card" content="summary">
@@ -39,8 +39,8 @@
       <div class="wrap">
         <a class="tag" href="index.html#research">← Research</a>
         <h1>Simulation lab</h1>
-        <p class="lead">Watch two liquids separate at the particle scale. Follow a single patch of colour and notice when it stretches, joins a neighbour or breaks apart.</p>
-        <div class="actions"><a class="link" href="#papers">First-author papers ↓</a><a class="link" href="https://ris.utwente.nl/ws/files/6069426/thesis_Thakre.pdf">Doctoral thesis ↗</a></div>
+        <p class="lead">Watch droplets merge under shear, then follow liquid through a gas pipeline as a mist settles into a layer and waves grow along its surface.</p>
+        <div class="actions"><a class="link" href="#flow-regimes">Flow regime transitions ↓</a><a class="link" href="#papers">First-author papers ↓</a><a class="link" href="https://ris.utwente.nl/ws/files/6069426/thesis_Thakre.pdf">Doctoral thesis ↗</a></div>
       </div>
     </div>
     <div class="wrap section films">
@@ -57,6 +57,28 @@
         <a class="link" href="assets/videos/Rods_0.01_fixed.mp4">Open MP4 · 8 MB ↗</a>
       </article>
     </div>
+    <section class="wrap section" id="flow-regimes" aria-labelledby="flow-title">
+      <p class="tag rule">Flow regime transitions · Amol</p>
+      <h2 id="flow-title">When does a wave become a liquid slug?</h2>
+      <p>Gas can carry liquid as a mist or sweep over a film along the pipe wall. If a wave grows tall enough to fill the pipe, a plug of liquid can travel downstream. These slugs can cause sudden pressure changes and send surges of liquid into equipment designed for a steadier flow.</p>
+      <p>Predicting that transition means tracking two things at once. Turbulence tears droplets from the film, while settling droplets feed it. I used a volume-of-fluid model to follow the moving surface and tracked individual droplets to study how this exchange changes the film thickness.</p>
+      <div class="films">
+        <article>
+          <p class="tag">03 · Mist to stratified flow</p>
+          <h3>Droplets collect along the bottom</h3>
+          <video controls playsinline preload="none" poster="assets/videos/mist-to-layer.jpg" aria-label="Mist settling into a liquid layer" aria-describedby="mist-desc" src="assets/videos/mist-to-layer.mp4"></video>
+          <p id="mist-desc">Follow the droplets in the enlarged view at the top. The three cross-sections below show where a red liquid layer builds up beneath the blue gas at different distances along the pipe.</p>
+          <a class="link" href="assets/videos/mist-to-layer.mp4">Open mist simulation · 16 s ↗</a>
+        </article>
+        <article>
+          <p class="tag">04 · Approaching slug flow</p>
+          <h3>A wave narrows the gas passage</h3>
+          <video controls playsinline preload="none" poster="assets/videos/pipe-wave.jpg" aria-label="Wave growth in an inclined pipe" aria-describedby="wave-desc" src="assets/videos/pipe-wave.mp4"></video>
+          <p id="wave-desc">Watch the thin red water layer about seven seconds in. A crest rises into the blue gas and travels to the right. The narrowing gap above the crest shows how a wave can approach slugging.</p>
+          <a class="link" href="assets/videos/pipe-wave.mp4">Open wave simulation · 38 s ↗</a>
+        </article>
+      </div>
+    </section>
     <section class="tint" id="papers">
       <div class="wrap section">
         <p class="tag rule">University of Twente · 2008</p>

@@ -337,3 +337,8 @@ dialog .action:hover, .dark dialog .action:hover { background: var(--ink) }
   .section { padding-block: 24px }
   article, .feature, .industry,.books a { break-inside: avoid }
 }
+
+#flow-regimes { border-top: 1px solid var(--edge) }
+#flow-regimes > p:not(.tag) { max-width: 76ch; margin-top: 1em }
+#flow-regimes .films { margin-top: 1.5rem }
+#flow-regimes video { height: auto; aspect-ratio: 12 / 7; background: white; border: 1px solid var(--edge); margin-block: 1rem }
