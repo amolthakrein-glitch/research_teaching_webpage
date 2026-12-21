@@ -17,6 +17,12 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="portfolio.css">
   <script defer src="site.js"></script>
+  <style>
+    .polymer-study { display: grid; grid-template-columns: 1.13fr 1fr; gap: 12px; margin-top: 20px }
+    .journal .polymer-study img { width: 100%; height: auto; aspect-ratio: auto; margin: 0 }
+    .polymer-study figcaption { grid-column: 1 / -1; color: var(--muted); font-size: 14px }
+    @media (max-width: 560px) { .polymer-study { grid-template-columns: 1fr } }
+  </style>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -64,11 +70,13 @@
         <div>
           <h2 id="polymer-flooding">Equinor (Statoil)</h2>
           <p><strong>Senior Research Scientist.</strong> I directed heavy-oil rig experiments to test how effectively water separated from oil. The results informed recommendations for separators and electrostatic coalescers on the Peregrino and Bressay projects.</p>
-          <h3>When polymer returns with the oil</h3>
-          <p>I led a team that combined polymer chemistry, rig experiments and process modelling to investigate a trade-off in enhanced oil recovery. Thickening the water injected into a reservoir helps it push heavy oil towards production wells. When that polymer returns to the platform, it can slow the separation of oil and water.</p>
-          <p>In the test cell, we followed two moving boundaries. Clear oil appeared at the top as water droplets settled. Clear water collected at the bottom as the droplets merged. We used these measurements to model how mixing and chemical treatment affected separation.</p>
-          <p>That connected droplet behaviour to two decisions offshore. Could the separator handle the extra flow? Would the plant still be able to clean the water left behind?</p>
-          <p><a class="link" href="https://jpt.spe.org/challenges-water-treating-chemical-enhanced-oil-recovery">Background reading from the Society of Petroleum Engineers ↗</a></p>
+          <h3 style="margin-top: 24px">When polymer returns with the oil</h3>
+          <p>Adding polymer to injection water can help push heavy oil towards a production well. I led a team that combined chemistry, rig experiments and modelling to study the trade-off offshore. We tracked how water droplets settled and merged to assess whether the platform could separate the returning fluids and treat the water.</p>
+          <figure class="polymer-study">
+            <img src="assets/water-injection.jpg" alt="Two injection wells displace oil towards a central production well." width="1318" height="872" loading="lazy">
+            <img src="assets/offshore-platform.jpg" alt="An offshore production platform illuminated at dusk." width="1920" height="1440" loading="lazy">
+            <figcaption>Water helps move oil through the reservoir. The platform must then separate the two fluids.</figcaption>
+          </figure>
           <a class="link" href="https://www.youtube.com/watch?v=YFNOw70k3UU">Watch Technology Showcase ↗</a>
         </div>
       </article>
