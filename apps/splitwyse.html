@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#071925">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Splitwyse · Shared expenses | Amol Thakre</title>
+<meta name="description" content="Compare different ways to divide rent, keep a shared expense history and see what each partner owes.">
+<link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/apps/splitwyse.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/apps/splitwyse.html">
+<meta property="og:title" content="Splitwyse · Shared expenses | Amol Thakre">
+<meta property="og:description" content="Compare different ways to divide rent, keep a shared expense history and see what each partner owes.">
+<meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/apps/media/split-share.jpg">
+<meta property="og:image:alt" content="Splitwyse · iPhone previews">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6780370284">
+<link rel="stylesheet" href="../portfolio.css">
+<link rel="stylesheet" href="apps.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Splitwyse",
+  "url": "https://amolthakrein-glitch.github.io/research_teaching_webpage/apps/splitwyse.html",
+  "description": "Compare different ways to divide rent, keep a shared expense history and see what each partner owes.",
+  "operatingSystem": "iOS, iPadOS",
+  "installUrl": "https://apps.apple.com/app/id6780370284",
+  "author": {
+    "@type": "Person",
+    "name": "Amol Thakre"
+  },
+  "screenshot": "https://amolthakrein-glitch.github.io/research_teaching_webpage/apps/media/split0.webp"
+}</script>
+<script defer src="split.js"></script>
+</head>
+<body class="split" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="dark">
+  <div class="wrap byline">
+    <a class="brand" href="../index.html"><img src="../favicon.svg" alt="" width="39" height="39">Dr. Amol Thakre</a>
+    <a href="index.html">← All apps</a>
+  </div>
+</header>
+<main id="main">
+<section class="show dark" aria-labelledby="title">
+<div class="wrap spread">
+  <div class="copy">
+    <div class="identity"><img class="icon" src="media/split.png" alt="" width="80" height="80"><div><strong>Splitwyse</strong><p class="tag">Shared expenses</p></div></div>
+    <h1 id="title">One bill. <em>Two incomes.</em></h1>
+    <p class="lead">Compare different ways to divide rent, keep a shared expense history and see what each partner owes.</p>
+    <div class="buttons"><a class="pill" href="https://apps.apple.com/app/id6780370284">View on the App Store ↗</a><a class="under" href="#free">Compare two splits ↓</a></div>
+    <p class="fine">Paid app · Offers in-app purchases · iPhone &amp; iPad</p>
+  </div>
+  <div class="stage">
+    <div class="rings" aria-hidden="true"><i></i><i></i></div>
+    <img class="phone" width="660" height="1434" src="media/split1.webp" alt="A list of transactions filtered by shared or personal expenses"><img class="phone" width="660" height="1434" src="media/split0.webp" alt="A couple’s example balance and household totals">
+  </div>
+</div>
+</section>
+<section class="wrap block">
+<p class="tag rule">Using Splitwyse</p>
+<div class="trio"><div class="step"><span aria-hidden="true">01</span><h2>Record the expense</h2><p>Keep a shared grocery run separate from a personal purchase.</p></div>
+<div class="step"><span aria-hidden="true">02</span><h2>Choose a split</h2><p>Use equal shares, an income ratio or a custom arrangement that suits this bill.</p></div>
+<div class="step"><span aria-hidden="true">03</span><h2>Review the balance</h2><p>Check what each partner paid and see the difference before settling up.</p></div></div>
+</section>
+<section id="free" class="tint"><div class="wrap block">
+<p class="tag rule">Free resource</p><h2>Rent split calculator</h2><p>Use the example or enter your expense and two incomes for the same pay period. This free web calculator is separate from the paid app.</p>
+<noscript>Enable JavaScript for the calculator or use the worked example below.</noscript>
+<div class="columns">
+<form class="panel" id="calculator" autocomplete="off">
+<fieldset>
+<div><label for="currency">Currency</label><select id="currency"><option value="USD">USD · US dollar</option><option value="INR">INR · Indian rupee</option><option value="GBP">GBP · British pound</option><option value="EUR">EUR · Euro</option><option value="CAD">CAD · Canadian dollar</option><option value="AUD">AUD · Australian dollar</option></select></div>
+<div><label for="bill">Shared expense</label><input id="bill" inputmode="decimal" value="1000" aria-describedby="hint"></div>
+<div><label for="first">Income A</label><input id="first" inputmode="decimal" value="3000" aria-describedby="hint"></div>
+<div><label for="second">Income B</label><input id="second" inputmode="decimal" value="2000" aria-describedby="hint"></div>
+<small id="hint">Use one currency and a decimal point, e.g. 1500.50. Changing currency only changes the label.</small>
+</fieldset>
+<div class="row"><button type="submit">Compare splits</button><button type="button" class="ghost" id="empty">Clear</button><button type="button" class="ghost" id="example">Example</button></div>
+</form>
+<section class="panel output" aria-label="Comparison">
+<h2>Each person pays</h2>
+<p id="message" role="status" aria-live="polite"></p>
+<div id="results" hidden>
+<table aria-label="Amount per person"><thead><tr><th scope="col">Split</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+<tbody><tr><th scope="row">Equal</th><td id="even0"></td><td id="even1"></td></tr>
+<tr><th scope="row">By income</th><td id="share0"></td><td id="share1"></td></tr></tbody></table>
+</div>
+<p id="method"><strong>How it works</strong><br>Divide A’s income by both incomes combined. Multiply by the bill and round to the nearest cent. B covers the remainder.</p>
+<p>For example, 3,000 out of 5,000 is 60%. On a 1,000 bill, that’s 600 for A and 400 for B, compared with 500 each.</p>
+<p class="note">This calculator runs in your browser. It sends and saves no amounts. Clear the fields when you’re done on a shared device.</p>
+</section></div>
+
+</div></section>
+<div class="wrap switch"><a class="under" href="index.html">← All apps</a><a class="under" href="visitlatch.html">Next · VisitLatch →</a></div>
+</main>
+<footer class="dark"><div class="wrap switch"><span>© 2026 Amol Kumar Thakre</span><a href="../index.html">Research &amp; teaching ↗</a></div></footer>
+</body></html>
