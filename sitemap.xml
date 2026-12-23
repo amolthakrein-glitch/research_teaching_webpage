@@ -40,4 +40,9 @@
     <loc>https://amolthakrein-glitch.github.io/research_teaching_webpage/summer_school.html</loc>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://amolthakrein-glitch.github.io/research_teaching_webpage/books/index.html</loc></url>
+  <url><loc>https://amolthakrein-glitch.github.io/research_teaching_webpage/books/study.html</loc></url>
+  <url><loc>https://amolthakrein-glitch.github.io/research_teaching_webpage/books/family.html</loc></url>
+  <url><loc>https://amolthakrein-glitch.github.io/research_teaching_webpage/books/travel.html</loc></url>
+  <url><loc>https://amolthakrein-glitch.github.io/research_teaching_webpage/books/activities.html</loc></url>
 </urlset>
