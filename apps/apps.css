@@ -69,6 +69,18 @@ input[aria-invalid] {border:2px solid #a52b1c}
 table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:1rem}
 th,td {text-align:right;border-bottom:1px solid #102c3a36;padding:.6rem .12rem;overflow-wrap:anywhere}
 th:first-child {text-align:left}
+/* Give each amount its own line when the comparison panel is narrow. */
+#results {container-type:inline-size}
+@container (max-width:26rem) {
+  #results table,#results tbody {display:block}
+  #results thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #results tbody tr {display:grid;grid-template-columns:minmax(0,1fr)}
+  #results th {border:0;padding:.75rem 0 .25rem}
+  #results td {padding:.3rem 0}
+  #results td::before {content:"A";float:left;font-weight:600}
+  #results td:last-child::before {content:"B"}
+}
+.panel .field-error {display:block;color:#872511;font-weight:600;margin-top:.3rem}
 @media(prefers-reduced-motion:no-preference) {
   .product {transition:transform .23s,box-shadow .23s}
   .product:hover {transform:translateY(-.35rem);box-shadow:0 1rem 1.4rem #1233430d}

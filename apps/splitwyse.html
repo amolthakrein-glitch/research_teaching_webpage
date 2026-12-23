@@ -84,9 +84,9 @@
 <h2>Each person pays</h2>
 <p id="message" role="status" aria-live="polite"></p>
 <div id="results" hidden>
-<table aria-label="Amount per person"><thead><tr><th scope="col">Split</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
-<tbody><tr><th scope="row">Equal</th><td id="even0"></td><td id="even1"></td></tr>
-<tr><th scope="row">By income</th><td id="share0"></td><td id="share1"></td></tr></tbody></table>
+<table role="table" aria-label="Amount per person"><thead role="rowgroup"><tr role="row"><th scope="col">Split</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+<tbody role="rowgroup"><tr role="row"><th scope="row">Equal</th><td data-person="A" id="even0"></td><td data-person="B" id="even1"></td></tr>
+<tr role="row"><th scope="row">By income</th><td data-person="A" id="share0"></td><td data-person="B" id="share1"></td></tr></tbody></table>
 </div>
 <p id="method"><strong>How it works</strong><br>Divide A’s income by both incomes combined. Multiply by the bill and round to the nearest cent. B covers the remainder.</p>
 <p>For example, 3,000 out of 5,000 is 60%. On a 1,000 bill, that’s 600 for A and 400 for B, compared with 500 each.</p>

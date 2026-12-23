@@ -28,11 +28,19 @@ if (typeof document !== 'undefined') {
   const form = byId('calculator');
   const message = byId('message');
   const results = byId('results');
+  const errorNote = document.createElement('small');
+  errorNote.id = 'field-error';
+  errorNote.className = 'field-error';
+  errorNote.setAttribute('role', 'alert');
 
   function clear() {
     results.hidden = true;
     message.textContent = '';
-    for (const field of fields) field.removeAttribute('aria-invalid');
+    errorNote.remove();
+    for (const field of fields) {
+      field.removeAttribute('aria-invalid');
+      field.setAttribute('aria-describedby', 'hint');
+    }
     for (const cell of results.querySelectorAll('td')) cell.textContent = '';
   }
 
@@ -61,8 +69,15 @@ if (typeof document !== 'undefined') {
       message.textContent = 'By income, A pays ' + money(shares[0]) + ' and B pays ' + money(shares[1]) + '.';
     } catch (error) {
       current.setAttribute('aria-invalid', 'true');
-      message.textContent = current.labels[0].textContent.trim() + ' — ' + error.message;
+      current.after(errorNote);
+      errorNote.textContent = error.message;
+      current.setAttribute('aria-describedby', 'field-error hint');
       current.focus();
+      current.scrollIntoView({block:'center'});
+      return;
+    }
+    if (event && matchMedia('(max-width: 800px)').matches) {
+      message.scrollIntoView({block:'start'});
     }
   }
 
