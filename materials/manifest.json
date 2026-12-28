@@ -3,14 +3,128 @@
     "class11-neet": [],
     "class12-jee": [],
     "class12-neet": [],
-    "class6-math": [
-        {
-            "name": "Class6 Math Fractions Addition And Subtrac Worksheet 20260718 2143 Questions",
-            "file": "materials/class6-math/class6-math_fractions-addition-and-subtrac_worksheet_20260718-2143_questions.pdf",
-            "size": 50107,
-            "date": "2026-07-19"
-        }
-    ],
     "common": [],
-    "foundation-10": []
+    "foundation-10": [],
+    "class10-math": [
+        {
+            "name": "01 · Real numbers",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/01_Real_Numbers.pdf",
+            "size": 400270
+        },
+        {
+            "name": "02 · Polynomials",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/02_Polynomials.pdf",
+            "size": 558147
+        },
+        {
+            "name": "03 · Pair of linear equations in two variables",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/03_Linear_Equations.pdf",
+            "size": 394361
+        },
+        {
+            "name": "04 · Quadratic equations",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/04_Quadratic_Equations.pdf",
+            "size": 496174
+        },
+        {
+            "name": "05 · Arithmetic progressions",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/05_Arithmetic_Progressions.pdf",
+            "size": 472163
+        },
+        {
+            "name": "06 · Triangles",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/06_Triangles.pdf",
+            "size": 435275
+        },
+        {
+            "name": "07 · Coordinate geometry",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/07_Coordinate_Geometry.pdf",
+            "size": 433121
+        },
+        {
+            "name": "08 · Introduction to trigonometry",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/08_Trigonometry.pdf",
+            "size": 437397
+        },
+        {
+            "name": "09 · Applications of trigonometry",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/09_Applications_of_Trigonometry.pdf",
+            "size": 464351
+        },
+        {
+            "name": "10 · Circles",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/10_Circles.pdf",
+            "size": 425213
+        },
+        {
+            "name": "11 · Areas related to circles",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/11_Areas_of_Circles.pdf",
+            "size": 429583
+        },
+        {
+            "name": "12 · Surface areas and volumes",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/12_Surface_Areas_Volumes.pdf",
+            "size": 433307
+        },
+        {
+            "name": "13 · Statistics",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/13_Statistics.pdf",
+            "size": 573636
+        },
+        {
+            "name": "14 · Probability",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/14_Probability.pdf",
+            "size": 433118
+        },
+        {
+            "name": "Appendix · Proving shapes using coordinates",
+            "category": "Chapter notes",
+            "file": "materials/class10-math/Appendix_Co_geo.pdf",
+            "size": 188903
+        },
+        {
+            "name": "Set 1 · 50 marks · 2 hours",
+            "category": "Full-syllabus tests",
+            "file": "materials/class10-math/Centum_Full_Syllabus_Grand_Quiz_Test.pdf",
+            "size": 461720
+        },
+        {
+            "name": "Set 2 · 50 marks · 2 hours",
+            "category": "Full-syllabus tests",
+            "file": "materials/class10-math/Centum_Full_Syllabus_Set2_Test.pdf",
+            "size": 469904
+        },
+        {
+            "name": "Polynomials and quadratic equations · 30 marks · 75 min",
+            "category": "Topic tests",
+            "file": "materials/class10-math/Quiz1_Polynomials_Quadratic_Equations_Test.pdf",
+            "size": 400145
+        },
+        {
+            "name": "Triangles and circles · 30 marks · 75 min",
+            "category": "Topic tests",
+            "file": "materials/class10-math/Quiz1_Triangles_Circles_Test.pdf",
+            "size": 366459
+        },
+        {
+            "name": "Statistics and probability · 30 marks · 75 min",
+            "category": "Topic tests",
+            "file": "materials/class10-math/Quiz1_Statistics_Probability_Test.pdf",
+            "size": 413243
+        }
+    ]
 }

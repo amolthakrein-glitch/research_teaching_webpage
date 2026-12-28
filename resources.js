@@ -1,16 +1,16 @@
 (async () => {
   const files = document.getElementById('files');
   const status = document.getElementById('file-status');
-  const worksheet = 'materials/class6-math/class6-math_fractions-addition-and-subtrac_worksheet_20260718-2143_questions.pdf';
 
   function addFile(section, name, bytes, path, local) {
     const row = document.createElement('div');
     row.className = 'resource';
     const text = document.createElement('strong');
-    text.textContent = path === worksheet ? 'Adding and subtracting fractions' : name;
+    text.textContent = name;
     const download = document.createElement(local ? 'a' : 'button');
     download.className = 'link';
     download.textContent = ['Download', Portal.formatSize(bytes)].filter(Boolean).join(' · ');
+    download.setAttribute('aria-label', `Download ${name} PDF`);
     if (local) {
       download.href = path.split('/').map(encodeURIComponent).join('/');
       download.download = path.split('/').pop();
@@ -38,7 +38,20 @@
     const title = document.createElement('h3');
     title.textContent = track === 'common' ? 'Shared resources' : Portal.trackLabel(track);
     section.append(title);
+    const categories = new Map();
     for (const entry of entries) {
+      let container = section;
+      if (entry.category) {
+        if (!categories.has(entry.category)) {
+          const details = document.createElement('details');
+          const summary = document.createElement('summary');
+          summary.textContent = entry.category;
+          details.append(summary);
+          section.append(details);
+          categories.set(entry.category, details);
+        }
+        container = categories.get(entry.category);
+      }
       if (local) {
         // Match publish_materials.py's folder structure and keep Unicode filenames.
         const [root, folder, filename, extra] = entry.file.split('/');
@@ -47,7 +60,7 @@
           throw new Error('Invalid material path.');
         }
       }
-      addFile(section, entry.name, local ? entry.size : entry.metadata?.size,
+      addFile(container, entry.name, local ? entry.size : entry.metadata?.size,
         local ? entry.file : entry.path, local);
     }
     files.append(section);
@@ -57,8 +70,10 @@
     if (Portal.LOCAL_MODE) {
       if (location.protocol === 'file:') {
         // Local browsers generally block fetch from file URLs.
-        group('class6-math', [{file: worksheet, size: 50107}], true);
-        status.textContent = 'Offline preview. The published site loads the full library.';
+        const live = document.createElement('a');
+        live.href = 'https://amolthakrein-glitch.github.io/research_teaching_webpage/portal.html';
+        live.textContent = 'Open the online library';
+        status.replaceChildren(live);
         return;
       }
       const manifest = await Portal.fetchManifest();
@@ -90,7 +105,7 @@
         group(track, result.data, false);
       }
     }
-    status.textContent = files.childElementCount ? '' : 'No worksheets published yet.';
+    status.textContent = files.childElementCount ? '' : 'No materials published yet.';
   } catch {
     status.textContent = 'Could not load all materials. ';
     const retry = document.createElement('button');

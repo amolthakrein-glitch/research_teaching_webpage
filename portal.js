@@ -118,7 +118,7 @@ async function listFiles(folder) {
 
 // A track is JEE/NEET prep if it's the foundation track or ends in -jee/-neet
 // (matches the naming generate_material.py uses: class{grade}-jee, class{grade}-neet).
-// Everything else (class6-math ... class12-<subject>) is regular school material.
+// Everything else (class{grade}-<subject>) is regular school material.
 function isJeeNeetTrack(track) {
     return track === 'foundation-10' || /-(jee|neet)$/.test(track);
 }
@@ -177,7 +177,11 @@ const TRACK_LABELS = {
 };
 
 function trackLabel(track) {
-    if (track === 'class6-math') return 'Class 6 · Mathematics';
+    const school = /^class([0-9]+)-([a-z-]+)$/.exec(track);
+    if (school && !isJeeNeetTrack(track)) {
+        const subject = school[2] === 'math' ? 'Mathematics' : trackLabel(school[2]);
+        return `Grade ${school[1]} · ${subject}`;
+    }
     if (TRACK_LABELS[track]) return TRACK_LABELS[track];
     // Fallback: prettify slug — split on -/_, title-case, uppercase jee/neet
     const special = new Set(['jee', 'neet']);
