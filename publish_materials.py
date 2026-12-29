@@ -14,6 +14,16 @@ REPO = Path(__file__).resolve().parent
 MATERIALS = REPO / "materials"
 MANIFEST = MATERIALS / "manifest.json"
 
+# Only these Grade 10 PDFs are linked from the public portal, in study order.
+GRADE_10_SAMPLES = {
+    "02_Polynomials.pdf": "Notes · Polynomials",
+    "04_Quadratic_Equations.pdf": "Notes · Quadratic equations",
+    "Quiz1_Polynomials_Quadratic_Equations_Test.pdf":
+        "Algebra quiz · Polynomials and quadratic equations · 30 marks · 75 min",
+    "Centum_Full_Syllabus_Grand_Quiz_Test.pdf": "Full-syllabus test · 50 marks · 2 hours",
+}
+
+
 def prettify_stem(stem):
     """Replace -_ with spaces, title-case, uppercase special tokens."""
     special = {"jee", "neet", "pdf", "cbse", "ncert"}
@@ -94,6 +104,14 @@ def rebuild_manifest():
     manifest = {}
     for track in sorted(tracks):
         track_dir = MATERIALS / track
+        if track == "class10-math":
+            manifest[track] = [
+                {"name": label, "file": f"materials/{track}/{name}",
+                 "size": (track_dir / name).stat().st_size}
+                for name, label in GRADE_10_SAMPLES.items()
+                if (track_dir / name).is_file()
+            ]
+            continue
         entries = []
         if track_dir.exists():
             for file in sorted(track_dir.iterdir()):
