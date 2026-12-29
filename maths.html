@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can a tangent cut the curve again? · Maths | Dr. Amol Thakre</title>
+  <meta name="description" content="Slide a tangent along a cubic. Find its second intersection, calculate the enclosed area and count tangents through an external point.">
+  <meta name="author" content="Amol Kumar Thakre">
+  <meta name="theme-color" content="#071925">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/maths.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Can a tangent cut the curve again? · Maths">
+  <meta property="og:description" content="Slide a tangent along a cubic. Find its second intersection, calculate the enclosed area and count tangents through an external point.">
+  <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/maths.html">
+  <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="teaching.css?v=paths1">
+  <link rel="stylesheet" href="explore.css">
+  <script defer src="site.js"></script>
+  <script defer src="explore.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="dark">
+    <div class="wrap mast">
+      <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+      <a class="quick-cv" href="assets/docs/CV_Amol_Thakre.pdf" aria-label="Academic CV, PDF">CV ↗</a>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#research">Research</a>
+        <a href="index.html#teaching" aria-current="location">Teaching</a>
+        <a href="index.html#profile">Profile</a>
+        <a href="books/index.html">Books</a>
+        <a href="portal.html#materials">Resources</a>
+        <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="teaching-nav dark" aria-label="Teaching">
+      <div class="wrap">
+        <a class="overview" href="index.html#teaching">Overview</a>
+        <a href="#lesson" aria-current="location">Lessons</a>
+        <a href="portal.html#materials"><span>Grade 10 </span>Samples</a>
+        <a href="portal.html#progress"><span>For </span>Parents</a>
+        <a href="campaign.html">Classes<span> &amp; fees</span></a>
+        <a class="ask" href="registration.html">Enquire<span aria-hidden="true"> →</span></a>
+      </div>
+    </nav>
+    <section class="dark" id="teaching" aria-labelledby="class-title">
+      <div class="wrap classroom lab-hero">
+        <div class="class-intro">
+          <p class="tag rule">Maths · Inside a class</p>
+          <h1 id="class-title">Can a tangent cut the curve again?</h1>
+          <p class="lead">“A tangent only touches once.” Would you bet a mark on it?</p>
+          <p>On a circle, that rule works. Try it on a cubic. We’ll use the picture to guess a factor, then use the factor to discover an area law.</p>
+          <div class="actions"><a class="action gold" href="#lesson">Test your prediction ↓</a><a class="link" href="#practice">Exam questions ↓</a></div>
+        </div>
+        <section id="lesson" aria-labelledby="question" data-lab="maths">
+          <nav class="subjects" aria-label="Interactive lessons"><a href="portal.html#lesson">Physics</a><a href="chemistry.html#lesson">Chemistry</a><a href="#lesson" aria-current="page">Maths</a></nav>
+          <p class="tag">01 · Predict · Tangents</p>
+          <h2 id="question">Where do they meet?</h2>
+          <p id="scenario">Draw the tangent to <strong>y = x³ − 3x</strong> at the gold point A, where <i>x</i> = 1. How many distinct points does it share with the curve, including A?</p>
+          <figure class="plot">
+            <svg viewBox="0 0 560 306" role="img" aria-labelledby="cubic-desc">
+              <title id="cubic-desc">The cubic has a local maximum at (−1, 2) and a local minimum A at (1, −2).</title>
+              <defs>
+                <pattern id="grid" x="72" y="39" width="104" height="38" patternUnits="userSpaceOnUse"><path d="M0 38V0H104" fill="none" stroke="#c4ecfa" stroke-opacity=".2" stroke-width="2"/></pattern>
+                <linearGradient id="ink-fill" x2="0" y2="1"><stop stop-color="#a885ff" stop-opacity=".68"/><stop offset="1" stop-color="#8c8cff" stop-opacity=".1"/></linearGradient>
+              </defs>
+              <path fill="url(#grid)" d="M0 0H560V306H0Z"/>
+              <path stroke="#7aa4b9" fill="none" stroke-width="1.6" d="M14 153H545l-8-5m8 5-8 5M280 296V10l-5 8m5-8 5 8"/>
+              <g class="ticks"><text x="529" y="181">x</text><text x="299" y="25">y</text><text x="72" y="177">−2</text><text x="176" y="177">−1</text><text x="264" y="177">0</text><text x="384" y="177">1</text><text x="488" y="177">2</text><text x="263" y="84">2</text><text x="258" y="236">−2</text></g>
+              <path id="region" fill="url(#ink-fill)"/>
+              <path id="curve" stroke="#67f1ff" stroke-width="4" fill="none" d="M72 229C141.333 1 210.667 77 280 153S418.667 305 488 77"/>
+              <path id="tangent" stroke="#ffd47a" stroke-width="3.5"/>
+              <g id="point-b" visibility="hidden"><circle r="8" fill="#fdadff" stroke="#101c37" stroke-width="3"/><text x="0" y="-15" fill="#fdadff">B</text></g>
+              <g id="point-a" transform="translate(384 229)"><circle r="8" fill="#ffd47a" stroke="#101c37" stroke-width="3"/><text y="30" fill="#ffd47a">A</text></g>
+            </svg>
+          </figure>
+          <div class="loop-controls" hidden>
+            <div class="predict loop-buttons" role="group" aria-label="Predict the number of distinct points">
+              <button data-answer="1">One</button><button data-answer="2">Two</button><button data-answer="3">Three</button>
+            </div>
+            <div class="explore" hidden>
+              <div class="readings"><span>Other x <b id="other"></b></span><span>Area <b id="area"></b></span></div>
+              <div class="height-control"><label for="touch">A at x = t</label><input id="touch" type="range" min="-1.05" max="1.05" step=".01" value="1"><output for="touch" id="touch-value"></output></div>
+              <div class="loop-buttons"><button data-value="1">t = 1</button><button data-value="0.5">t = ½</button><button data-value="0">Inflection</button></div>
+              <p class="prediction" role="status"></p>
+              <p class="explain"></p>
+              <button class="link reset-lab">Reset prediction</button>
+            </div>
+          </div>
+          <div class="lesson-jumps"><a class="link" href="#method">Worked solution ↓</a><a class="link" href="#practice">Exam questions ↓</a></div>
+          <noscript><p>Enable JavaScript to explore the diagram or read the worked solution below.</p></noscript>
+        </section>
+      </div>
+    </section>
+    <section class="wrap section class-work" id="method" aria-labelledby="method-title">
+      <div>
+        <p class="tag rule">02 · Explain · Repeated roots</p>
+        <h2 id="method-title">Count the roots you can’t see</h2>
+        <p class="lead">The tangent uses two of the cubic’s three roots at A. Both have the same address.</p>
+        <h3>1. Start at the valley</h3>
+        <p>For <i>f</i>(<i>x</i>) = <i>x</i>³ − 3<i>x</i>, the slope at 1 is 3(1)² − 3 = 0. The tangent is the horizontal line <i>y</i> = −2. Subtract its height from the curve.</p>
+        <div class="working"><p class="equation">x³ − 3x + 2 = (x − 1)²(x + 2)</p><p>The squared factor preserves the sign at A. The factor <i>x</i> + 2 flips the sign at B. The curve touches at 1 and crosses at −2.</p></div>
+        <h3>2. Slide A without starting over</h3>
+        <p>At <i>x</i> = <i>t</i>, the tangent has slope 3<i>t</i>² − 3. Pass it through (<i>t</i>, <i>t</i>³ − 3<i>t</i>) to get <i>L</i>(<i>x</i>) = (3<i>t</i>² − 3)<i>x</i> − 2<i>t</i>³.</p>
+        <p>The gap and its first derivative both vanish at <i>t</i>. That guarantees a factor (<i>x</i> − <i>t</i>)². The coefficient of <i>x</i>² is zero, so the three roots sum to zero.</p>
+        <div class="working"><p class="equation">f(x) − L(x) = (x − t)²(x + 2t)</p><p>B moves twice as far as A in the opposite horizontal direction. At <i>t</i> = 0 the two points merge. The gap becomes <i>x</i>³, which changes sign even though the slopes match.</p></div>
+        <p><strong>Try this next time.</strong> Subtract the two functions. Factor out every equality of value and slope before solving for other intersections.</p>
+      </div>
+      <div class="exam-practice tint" id="practice">
+        <p class="tag rule">03 · Practise</p>
+        <h2>From slope to area</h2>
+        <p>Try the next question with the graph covered. Use the slider to check your prediction.</p>
+        <details><summary><span>Boards · Geometry</span>Can both turning points share one tangent?</summary><p>Both slopes are zero, so both tangents are horizontal. They pass through different heights, +2 and −2. Parallel tangents needn’t coincide.</p></details>
+        <details><summary><span>JEE Main · Inverse problem</span>B has x-coordinate 1. Find the tangent.</summary><p>Since −2<i>t</i> = 1, A is at <i>t</i> = −½. Substitute into the line to get <strong>y = −9x/4 + 1/4</strong>. At 1 its height is −2, as required.</p><a class="link run-case" href="#lesson" data-value="-0.5" hidden>Locate B ↑</a></details>
+        <details><summary><span>JEE Advanced · Scaling</span>If t is halved, what fraction of the shaded area survives?</summary><p>For <i>t</i> &gt; 0 the gap is positive between −2<i>t</i> and <i>t</i>. Measure distance <i>u</i> from the left end, so the width is 3<i>t</i> and the gap becomes <i>u</i>(3<i>t</i> − <i>u</i>)².</p><p>Integrate from 0 to 3<i>t</i>. With <i>w</i> = 3<i>t</i> the three terms give <i>w</i>⁴(½ − ⅔ + ¼) = <strong>27t⁴/4</strong>. A half turn handles negative <i>t</i>. Half the width and one eighth the height leave <strong>1/16</strong> of the original area for nonzero <i>t</i>.</p><a class="link run-case" href="#lesson" data-value="0.5" hidden>Check the smaller region ↑</a></details>
+        <details><summary><span>University bridge · Count solutions</span>How many different tangents pass through (1, b)?</summary><p>The variable is the contact coordinate. Plot <i>b</i>(<i>t</i>) = −2<i>t</i>³ + 3<i>t</i>² − 3. Its derivative 6<i>t</i>(1 − <i>t</i>) changes sign at 0 and 1. The local minimum is −3 and the local maximum is −2.</p><p>Since the cubic runs from +∞ to −∞, a horizontal level cuts it three times for <strong>−3 &lt; b &lt; −2</strong>, twice at either boundary and once outside. Each value of <i>t</i> gives a different line because the intercept −2<i>t</i>³ is one-to-one.</p></details>
+        <div class="lesson-jumps"><a class="link" href="#lesson">↑ Experiment</a><a class="link" href="campaign.html#finder">Find my class →</a></div>
+      </div>
+    </section>
+    <div class="dark"><div class="wrap next"><a class="link" href="portal.html#lesson">Physics · The loop →</a><a class="link" href="chemistry.html#lesson">Chemistry · The piston →</a></div></div>
+  </main>
+  <footer class="dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="favicon.svg" width="39" height="39" alt="">Dr. Amol Thakre</a>
+          <p>Whitefield, Bengaluru, India</p>
+        </div>
+        <div>
+          <h2>Research &amp; consulting</h2>
+          <a href="mailto:amolthakre.no@gmail.com">amolthakre.no@gmail.com</a>
+          <a href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV · PDF ↗</a>
+        </div>
+        <div>
+          <h2>For students &amp; parents</h2>
+          <a href="index.html#teaching">Teaching overview →</a>
+          <a href="registration.html">Coaching enquiries →</a>
+          <a href="portal.html#materials">Grade 10 samples →</a>
+        </div>
+      </div>
+      <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+</body>
+</html>

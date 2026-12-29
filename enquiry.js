@@ -13,6 +13,9 @@
     goal.value = programme.value === 'foundation' ? 'School foundations' : 'To be decided';
   }
   suggestGoal();
+  const goals = new Map([['jee', 'JEE Main & Advanced'], ['neet', 'NEET UG'], ['boards', 'Board exams']]);
+  const target = new URLSearchParams(location.search).get('goal');
+  if (goals.has(target)) goal.value = goals.get(target);
   programme.addEventListener('change', suggestGoal);
   goal.addEventListener('change', () => programme.removeEventListener('change', suggestGoal), { once: true });
 

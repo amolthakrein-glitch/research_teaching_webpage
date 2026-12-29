@@ -17,7 +17,9 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="portfolio.css">
   <link rel="stylesheet" href="teaching.css?v=paths1">
+  <link rel="stylesheet" href="explore.css">
   <script defer src="site.js"></script>
+  <script defer src="finder.js"></script>
   <script defer src="chatbot.js"></script>
 </head>
 <body id="top">
@@ -41,7 +43,7 @@
     <nav class="teaching-nav dark" aria-label="Teaching">
       <div class="wrap">
         <a class="overview" href="index.html#teaching">Overview</a>
-        <a href="portal.html#lesson"><span>Loop </span>Lesson</a>
+        <a href="portal.html#lesson">Lessons</a>
         <a href="portal.html#materials"><span>Grade 10 </span>Samples</a>
         <a href="portal.html#progress"><span>For </span>Parents</a>
         <a href="#programmes" aria-current="location">Classes<span> &amp; fees</span></a>
@@ -53,9 +55,33 @@
         <p class="tag rule">Admissions · Whitefield, Bengaluru</p>
         <h1>Classes &amp; fees</h1>
         <p class="lead">In-person groups of 10–15 at Mahaveer Promenade. I teach physics, chemistry and maths for JEE and boards, and physics and chemistry for NEET.</p>
-        <div class="actions"><a class="action" href="#programmes">Compare programmes ↓</a><a class="link" href="#fees">Fees &amp; joining ↓</a></div>
+        <div class="actions"><a class="action" id="find-link" href="#finder" hidden>Find my class ↓</a><a class="link" href="#programmes">Compare programmes ↓</a><a class="link" href="#fees">Fees &amp; joining ↓</a></div>
       </div>
     </div>
+    <section class="tint" id="finder" hidden aria-labelledby="finder-title">
+      <div class="wrap section find-grid">
+        <div>
+          <p class="tag rule">Class finder · About two minutes</p>
+          <h2 id="finder-title">Where should I start?</h2>
+          <p>Choose your school year and goal, then try two short problems. Your year helps us suggest a class. Your reasoning tells you what to practise first.</p>
+          <p class="local-note">No sign-in. Your answers stay on this page. Use this for guidance before you enquire.</p>
+        </div>
+        <div id="finder-panel">
+          <div class="finder-step"><span id="number"></span><progress id="step-meter" max="4" value="1" aria-label="Questions reached"></progress></div>
+          <h3 tabindex="-1" id="prompt"></h3>
+          <div id="responses" role="group" aria-labelledby="prompt"></div>
+          <div id="recommendation" hidden>
+            <p id="fit"></p>
+            <p id="first"></p>
+            <a class="link" id="start-lesson"></a>
+            <details><summary>Review both solutions</summary><div id="review-answers"></div></details>
+            <div class="actions"><a class="action" id="choose-class">Enquire about this class →</a><a class="link" href="#programmes">Compare classes ↓</a></div>
+          </div>
+          <div class="lesson-jumps"><button class="link" id="previous-step">← Back</button><button class="link" id="clear-answers">Start again</button></div>
+        </div>
+      </div>
+    </section>
+    <noscript><p class="wrap">Compare the three options below. Enable JavaScript to try the class finder.</p></noscript>
     <section class="wrap section courses" id="programmes">
       <p class="tag rule">Rolling admissions</p>
       <h2>Which class fits?</h2>
