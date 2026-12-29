@@ -17,7 +17,8 @@
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="portfolio.css">
-  <link rel="stylesheet" href="teaching.css">
+  <link rel="stylesheet" href="teaching.css?v=loop1">
+  <script defer src="loop.js"></script>
   <script defer src="site.js"></script>
   <script defer src="portal.js?v=10"></script>
   <script defer src="resources.js?v=10"></script>
@@ -44,96 +45,139 @@
         <div class="class-intro">
           <p class="tag rule">Inside a class · Whitefield, Bengaluru</p>
           <h1 id="class-title">JEE, NEET &amp; <em>board exams</em></h1>
-          <p class="lead">When a student asks, “Which formula do I use?” I ask, “Can you draw what you think will happen?”</p>
-          <p>In groups of 10–15, we compare those sketches on the board and test our predictions together. Then I change one condition and each student tries the next problem independently.</p>
+          <p class="lead">“It starts higher than the loop. Surely it can get all the way round?”</p>
+          <p>In groups of 10–15, we sketch a prediction, test it and find the assumption that matters. Then I change one condition. Can you make the next prediction on your own?</p>
           <div class="actions">
             <a class="action gold" href="#materials">Grade 10 samples <span aria-hidden="true">↓</span></a>
             <a class="link" href="#progress">For parents ↓</a>
           </div>
         </div>
-        <form id="lesson" autocomplete="off" aria-labelledby="question">
-          <p class="tag">Try it · Physics</p>
-          <h2 id="question">Which ball lands first?</h2>
-          <p id="scenario">I drop A just as I throw B horizontally from the same height. Assume level ground, no air resistance and <i>g</i> = 10 m/s².</p>
-          <figure>
-            <img src="assets/ball-flight.svg" width="560" height="280" alt="Both balls start 20 metres above the ground. A drops vertically. B starts at 15 metres per second to the right.">
-            <svg viewBox="0 0 560 280" aria-hidden="true">
-              <g class="snapshots">
-                <path d="M117 101H367M117 236H502" stroke="#b7d2de" stroke-width="1.5" stroke-dasharray="5 5"/>
-                <circle cx="117" cy="101" r="6" fill="#ffda89"/>
-                <circle cx="367" cy="101" r="6" fill="#59e2f3"/>
-                <g text-anchor="middle" font-size="19" fill="#fff">
-                  <rect x="212" y="87" width="41" height="27" rx="5" fill="#0c3243"/>
-                  <text x="232" y="107">1 s</text>
-                  <rect x="289" y="222" width="41" height="27" rx="5" fill="#0c3243"/>
-                  <text x="309" y="242">2 s</text>
-                </g>
-              </g>
-              <g class="fall" text-anchor="middle" font-weight="700" font-size="18" fill="#071925">
-                <circle cx="117" cy="56" r="14" fill="#ffda89"/>
-                <text x="117" y="62">A</text>
-                <g class="across">
-                  <circle cx="232" cy="56" r="14" fill="#59e2f3"/>
-                  <text x="232" y="62">B</text>
-                </g>
-              </g>
-            </svg>
+        <section id="lesson" aria-labelledby="question">
+          <p class="tag">JEE physics · Energy &amp; circular motion</p>
+          <h2 id="question">Will it make the loop?</h2>
+          <p id="scenario">A tiny bead starts from rest at <strong id="launch-value">11 m</strong>. It slides without friction on the inside of a loop <strong>10 m</strong> tall. The track can push, but it can’t pull. What happens on the way up?</p>
+          <figure class="loop-stage">
+            <img src="assets/loop-track.svg" width="720" height="406" alt="A steep ramp leads to the bottom of a vertical circular loop of radius 5 metres. Both heights are measured from the bottom.">
           </figure>
-          <fieldset aria-describedby="question scenario">
-            <legend>Make your prediction</legend>
-            <div class="predictions">
-              <label><input type="radio" name="first" id="drop" value="A">A first</label>
-              <label><input type="radio" name="first" id="throw" value="B">B first</label>
-              <label><input type="radio" name="first" id="together" value="both">Together</label>
+          <div class="loop-controls" hidden>
+            <div id="choices" role="group" aria-label="Choose a prediction to run the experiment" aria-describedby="scenario">
+              <p>Predict, then watch</p>
+              <div class="loop-buttons">
+                <button type="button" data-guess="around">Stays on</button>
+                <button type="button" data-guess="detach">Falls away</button>
+                <button type="button" data-guess="stop">Stops first</button>
+              </div>
             </div>
-          </fieldset>
-          <div class="flight-feedback">
-            <p role="status" aria-atomic="true">
-              <span class="prompt">Choose an answer to see the flight.</span>
-              <span class="drop">A takes the shorter path, but both land together. Sideways motion adds no extra falling time.</span>
-              <span class="throw">B starts faster, but all that speed is sideways. Both land together.</span>
-              <span class="together">Exactly. After 1 second both have fallen 5 m. After 2 seconds both reach the ground.</span>
-            </p>
-            <button type="reset" class="link">Reset</button>
+            <div id="lab" hidden>
+              <span id="snapshot" role="status" class="sr-snapshot"></span>
+              <div class="readings">
+                <span>Speed <b id="speed-reading"></b></span>
+                <span>Push ÷ weight <b id="force-reading"></b></span>
+              </div>
+              <div class="playback">
+                <button type="button" id="play">Play</button>
+                <input type="range" id="time" min="0" max="1" step="any" value="0" aria-label="Time in the experiment">
+                <span id="time-reading"></span>
+                <button type="button" id="inspect">Key moment</button>
+              </div>
+              <div class="height-control">
+                <label for="height">Start height</label>
+                <input type="range" id="height" min="7.5" max="14" step="any" value="11">
+                <span id="height-reading">11 m</span>
+              </div>
+              <div class="loop-buttons presets-loop" role="group" aria-label="Compare release heights">
+                <button type="button" data-case="original">11 m</button>
+                <button type="button" data-case="limit">Just enough</button>
+                <button type="button" data-case="centre">Through centre</button>
+              </div>
+              <div class="feedback">
+                <p id="verdict" role="status"></p>
+                <button type="button" id="restart" class="link">Reset</button>
+              </div>
+            </div>
           </div>
-        </form>
+          <noscript><p>Predict what happens, then follow the calculation below. Enable JavaScript to run the animation.</p></noscript>
+        </section>
       </div>
     </section>
     <section class="wrap section class-work" id="method" aria-labelledby="method-title">
       <div>
-        <p class="tag rule">At the board</p>
-        <h2 id="method-title">Where would you start?</h2>
-        <p class="lead">Imagine a wall beyond the landing spot. If parallel rays of light shine horizontally from left to right, will you see one shadow or two?</p>
-        <p>The shadows overlap. Both balls start with zero downward speed. Gravity adds 10 m/s of downward speed every second to each ball.</p>
+        <p class="tag rule">At the board · Force and energy</p>
+        <h2 id="method-title">Can the track pull?</h2>
+        <p class="lead">The bead has enough energy to reach a height of 10 m. But does it have enough speed to follow the curve?</p>
+        <h3>1. Try the top first</h3>
+        <p>Start at the original 11 m and take <i>g</i> = 10 m/s². Suppose the bead stays on. At the top it would be 1 m below the start. Its lost potential energy would become kinetic energy.</p>
         <div class="working">
-          <p>After <i>t</i> seconds, the downward speed is 10<i>t</i> m/s. It rises steadily from zero, so its average is half that. Multiply by the time to get the drop.</p>
-          <p class="equation">½ × 10<i>t</i> × <i>t</i> = 5<i>t</i>² metres</p>
-          <p>In 1 second each ball falls 5 m. In 2 seconds each falls 5 × 2² = 20 m. How far does B move sideways in those same 2 seconds?</p>
-          <p class="equation">15 m/s × 2 s = 30 m</p>
+          <p class="equation"><i>v</i>² = 2 × 10 × 1 = 20 m²/s²</p>
+          <p>To follow a circle of radius 5 m, it would need a downward acceleration of <i>v</i>² / <i>R</i> = <strong>4 m/s²</strong>. Gravity alone gives <strong>10 m/s²</strong>.</p>
         </div>
-        <p><strong>What to remember.</strong> The fall sets the clock. Separate the two directions, find the time from the vertical motion and use that same time for the horizontal journey.</p>
+        <p>The track would have to pull the bead upwards to cancel the extra 6 m/s². It can only push inwards. <strong>The bead must have left the track earlier.</strong></p>
+        <h3>2. Find the instant it leaves</h3>
+        <p>Let <i>z</i> be the height above the loop’s centre. At separation the track’s push is zero. How much of gravity points towards the centre?</p>
+        <figure class="loop-sketch">
+          <svg viewBox="0 0 460 225" role="img" aria-label="Upper right quarter of the loop. The radius to the bead makes angle theta with the upward vertical. Weight points down and velocity is tangent, upwards to the left. The vertical leg of the triangle has length z.">
+            <defs>
+              <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#006c81"/></marker>
+              <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#b5442c"/></marker>
+            </defs>
+            <g fill="none">
+              <path d="M32 188A155 155 0 0 1 342 188" stroke="#bbd6de" stroke-width="6"/>
+              <path d="M187 188V64H280Z" fill="#d7f0f7" stroke="#326c82" stroke-width="1.7" stroke-dasharray="5 5"/>
+              <path d="M187 77h13V64M187 150a38 38 0 0 1 22.8 7.6" stroke="#326c82" stroke-width="2"/>
+              <path d="M187 188 280 64" stroke="#183747" stroke-width="3"/>
+              <path d="m280 64-60-45" stroke="#006c81" stroke-width="4" marker-end="url(#arrow-blue)"/>
+              <path d="M280 64v91" stroke="#b5442c" stroke-width="4" marker-end="url(#arrow-red)"/>
+              <circle cx="280" cy="64" r="9" fill="#ffcb62" stroke="#855315" stroke-width="2"/>
+              <circle cx="187" cy="188" r="5" fill="#183747"/>
+            </g>
+            <g font-size="18" fill="#183747">
+              <text x="167" y="130" font-style="italic">z</text><text x="198" y="143">θ</text>
+              <text x="233" y="145" font-style="italic">R</text>
+              <text x="187" y="215" text-anchor="middle">Centre</text>
+              <text x="207" y="22" text-anchor="end" fill="#006c81">Velocity</text>
+              <path d="M289 110H340" stroke="#b5442c" stroke-dasharray="3 4" aria-hidden="true"/>
+              <text x="346" y="114" fill="#b5442c">Weight</text>
+              <text x="328" y="209">cos θ = z/R</text>
+            </g>
+          </svg>
+          <figcaption>At lift-off the bead is already moving along the tangent. Its weight is the only force left.</figcaption>
+        </figure>
+        <p>The inward radius makes the same angle <i>θ</i> with the downward vertical. Gravity supplies <i>g</i> cos <i>θ</i> = <i>gz</i> / <i>R</i> inwards. Set this equal to <i>v</i>² / <i>R</i>, then use the drop from the starting height to find <i>v</i>² a second way.</p>
+        <div class="working">
+          <p class="equation"><i>v</i>² = <i>gz</i> = 2<i>g</i>(6 m − <i>z</i>)</p>
+          <p>Solve to get <i>z</i> = 4 m. Add the centre’s 5 m. The bead leaves at <strong>9 m</strong>, still moving at √40 ≈ 6.32 m/s. It then follows a parabola until it meets the track again.</p>
+        </div>
+        <p><strong>Use this on the next problem.</strong> Assume contact, calculate the required push and check its sign. If the push would turn negative, find where it first reaches zero and reconsider the motion from there.</p>
       </div>
       <div class="exam-practice tint">
         <p class="tag rule">Your turn</p>
-        <h2>One idea, three exams</h2>
-        <p>In class we compare questions from different years. Try these original variations on paper, then open each one to check your thinking.</p>
+        <h2>One loop, three exams</h2>
+        <p>In class we compare questions from different years. Try these original variations before opening each solution. Use the height controls to test your reasoning.</p>
         <details>
-          <summary><span>Board exams · Explain</span>B follows a longer path. Why do both balls land together?</summary>
-          <p>Draw the two paths. Mark both starting heights as 20 m and draw B’s initial velocity arrow horizontally. Both balls have zero initial vertical velocity and the same acceleration due to gravity. So the time to fall 20 m is the same for both.</p>
-          <p><strong>Check your explanation.</strong> “Gravity is the same” leaves out a crucial detail. A ball thrown downwards would land sooner under that same gravity.</p>
+          <summary><span>Board exams · Explain</span>When the track stops pushing, does the bead lose its speed? Draw the next part of its path.</summary>
+          <p>The bead still has kinetic energy. At release its velocity points along the tangent, upwards and to the left. Gravity bends that path downwards. Draw a parabola starting along the tangent, with a downward arrow for the weight.</p>
+          <p><strong>Check your sketch.</strong> The bead is already moving upwards at release. Its highest point comes later.</p>
         </details>
         <details>
-          <summary><span>NEET UG · Eliminate options</span>B now leaves at 30 m/s horizontally. What doubles — flight time, horizontal distance, both or neither?</summary>
-          <p><strong>Only the distance.</strong> The vertical motion has not changed, so the flight still takes 2 s. B travels 30 m/s × 2 s = 60 m horizontally.</p>
-          <p><strong>Save time.</strong> Cross out every option that changes the flight time before doing any arithmetic.</p>
+          <summary><span>NEET UG · Compare forces</span>From the original 11 m, is the push just inside the bottom of the loop 1, 4.4 or 5.4 times the bead’s weight?</summary>
+          <p>At the bottom the inward direction is up. The push <i>N</i> has to overcome weight <i>mg</i> and provide the net inward force. So <i>N</i> − <i>mg</i> = <i>mv</i>² / <i>R</i>.</p>
+          <p>Since <i>v</i>² = 2<i>g</i> × 11 m, the ratio <i>N</i> / <i>mg</i> is 1 + 22/5 = <strong>5.4</strong>. The tempting 4.4 is the net force divided by weight.</p>
+          <a class="link run-case" href="#lesson" data-case="bottom" hidden>Check the force at the bottom ↑</a>
         </details>
         <details>
-          <summary><span>JEE Main · Work backwards</span>From 80&nbsp;m up, what horizontal speed lands B on the same mark 30&nbsp;m away?</summary>
-          <p>Four times the height gives twice the time because the distance fallen grows as time squared. The flight now takes 4 s, so the speed must be 30 m ÷ 4 s = <strong>7.5 m/s</strong>.</p>
+          <summary><span>JEE Main · Find the limit</span>What is the lowest release height that keeps the bead on the loop all the way round?</summary>
+          <p>The top is the hardest point. Speed is lowest there, and the whole weight points inwards. At the limit the track exerts zero force for just an instant, so <i>v</i>² = <i>gR</i>.</p>
+          <p>The bead needs an extra drop of <i>v</i>² / (2<i>g</i>) = <i>R</i>/2 above the top. Start at 2<i>R</i> + <i>R</i>/2 = <strong>12.5 m</strong>. Here the push touches zero and becomes positive again. The bead stays on.</p>
+          <a class="link run-case" href="#lesson" data-case="limit" hidden>Watch the limiting run ↑</a>
         </details>
         <details>
-          <summary><span>JEE Advanced · Add a constraint</span>On that flight from 80&nbsp;m, B passes through the centre of a ring halfway across. How high is the centre?</summary>
-          <p>Constant horizontal speed means halfway across takes half the time, 2 s. In that time the ball drops 5 × 2² = 20 m. Place the centre <strong>60 m above the ground</strong>. Half the time means only a quarter of the drop.</p>
+          <summary><span>JEE Advanced · Aim through the centre</span>Can you choose a height so the bead leaves the loop and passes through its exact centre?</summary>
+          <p><strong>First move.</strong> Work backwards from the target. Measure the release angle <i>θ</i> from the upward vertical radius. Write <i>c</i> = cos <i>θ</i> and <i>s</i> = sin <i>θ</i>. At separation <i>v</i>² = <i>gRc</i>.</p>
+          <p>Relative to the centre, the bead starts at (<i>Rs</i>, <i>Rc</i>). Its velocity is tangent to the loop, with components (−<i>vc</i>, <i>vs</i>). To reach the vertical centreline it takes <i>t</i> = <i>Rs</i> / (<i>vc</i>).</p>
+          <p>For a direct hit, the height at that very instant must be zero. Substitute this time into 0 = <i>Rc</i> + <i>vst</i> − ½<i>gt</i>². Divide by <i>R</i> to get 0 = <i>c</i> + <i>s</i>²/<i>c</i> − <i>s</i>²/(2<i>c</i>³).</p>
+          <p>Multiply by 2<i>c</i>³ and use <i>c</i>² + <i>s</i>² = 1. This gives 3<i>c</i>² = 1. Only the positive root fits an upper-half release.</p>
+          <p>Energy now gives the launch height <i>R</i> + <i>Rc</i> + <i>v</i>²/(2<i>g</i>) = <i>R</i>(1 + √3/2) ≈ <strong>9.33 m</strong>. The animation uses the exact value.</p>
+          <a class="link run-case" href="#lesson" data-case="centre" hidden>Watch the centre crossing ↑</a>
         </details>
         <p class="scope">I teach physics, chemistry and mathematics for JEE and boards, and physics and chemistry for NEET UG.</p>
       </div>

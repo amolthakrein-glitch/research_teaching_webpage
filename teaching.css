@@ -16,54 +16,89 @@
 .class-preview b, .class-preview:hover { color: var(--cyan) }
 #programmes { scroll-margin-top: 20px }
 
-/* The scale drawing is shared with the homepage. The markers use its viewBox. */
-#lesson { width: 100%; max-width: 600px; margin-inline: auto; scroll-margin-top: 24px }
+/* The SVG overlay and landscape share a 720 × 406 coordinate system. */
+#lesson { width: 100%; min-width: 0; margin-inline: auto; scroll-margin-top: 16px }
 #lesson .tag { color: var(--gold); margin-bottom: 10px }
 #lesson h2, .class-work h2 { font-size: clamp(32px, 3.1vw, 46px) }
-#scenario { margin-top: 10px; line-height: 1.5 }
-#lesson figure { position: relative; margin: 10px auto 0; max-width: 540px }
-#lesson svg { position: absolute; inset: 0; width: 100%; height: 100% }
-#lesson fieldset { padding: 0; margin: 0; border: 0; min-width: 0 }
-#lesson legend { padding: 0; font-weight: 600; font-size: 15px; margin-bottom: 10px }
-.predictions { display: grid; grid-template-columns: 1fr 1fr 1.25fr; gap: 10px }
-.predictions label {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  min-height: 46px;
-  margin: 0;
-  color: var(--ink);
-  border: 1px solid #688897;
+#scenario { margin: 10px 0 18px; line-height: 1.5 }
+#scenario strong { color: var(--ink) }
+.loop-stage { position: relative; border-radius: 14px; overflow: hidden; isolation: isolate; outline: 1px solid #ace6ff40; outline-offset: -1px }
+.loop-stage img { width: 100% }
+.sr-snapshot { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap }
+.loop-sketch { margin-block: 18px; padding: 14px; background: var(--mist); border-radius: 12px }
+.loop-sketch svg { display: block; margin: 0 auto 12px; width: min(100%,460px) }
+.loop-sketch figcaption { color: var(--muted); font-size: 15px; text-align: center; line-height: 1.45 }
+.loop-stage svg { position: absolute; inset: 0; width: 100%; height: 100% }
+.loop-stage svg text { font: 600 25px system-ui, sans-serif; stroke: #061824; stroke-width: 5; paint-order: stroke }
+.class-preview .loop-stage { margin-bottom: 20px }
+.class-work h3 { font-size: clamp(24px,2.1vw,32px); margin-top: 32px }
+.class-work .run-case { text-decoration: underline }
+.loop-controls { margin-top: 14px }
+#choices p { font-weight: 600; color: var(--ink); font-size: 15px; margin-bottom: 9px }
+.loop-buttons { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px }
+.loop-buttons button, .playback button {
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px;
+  min-height: 44px;
+  line-height: 1.25;
   border-radius: 7px;
+  border: 1px solid #668392;
+}
+.loop-buttons button:hover, .playback button:hover { color: var(--cyan); border-color: var(--cyan) }
+#play, .loop-buttons button[aria-pressed=true] { color: var(--navy); background: var(--cyan); border-color: var(--cyan) }
+#play:hover { background: white }
+.readings, .height-control, .playback, .feedback { display: flex; align-items: center; gap: 14px; font-size: 15px; font-variant-numeric: tabular-nums }
+.readings { justify-content: space-between; color: var(--muted); border-bottom: 1px solid var(--edge); padding: 0 0 12px }
+.readings b { color: var(--gold); padding-left: 6px }
+.playback { margin-top: 12px }
+#play { min-width: 74px }
+#inspect { border: 0; color: var(--cyan); padding-inline: 0; text-decoration: underline; text-underline-offset: .22em }
+#time-reading, #height-reading { min-width: 55px; text-align: right }
+#height-reading { color: var(--gold) }
+.loop-controls input[type=range] {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
   cursor: pointer;
+  accent-color: var(--cyan);
 }
-.predictions input { accent-color: #006479; width: 16px; height: 16px; margin: 0; padding: 0; cursor: pointer }
-.predictions label:hover { border-color: var(--cyan) }
-.predictions label:has(:checked) { color: var(--navy); background: var(--cyan); border-color: var(--cyan); color-scheme: light }
-.predictions label:has(:focus-visible) { outline: 3px solid var(--gold); outline-offset: 3px }
-.predictions input:focus-visible { outline: 0 }
-.flight-feedback { display: flex; align-items: baseline; gap: 14px; min-height: 3.7em; font-size: 15px; line-height: 1.45 }
-.flight-feedback p { margin-top: 11px }
-.flight-feedback button { margin-left: auto; text-decoration: underline }
-.flight-feedback span:not(.prompt), .flight-feedback button, .snapshots,
-#lesson:has(:checked) .prompt { display: none }
-#lesson:has(#drop:checked) .drop, #lesson:has(#throw:checked) .throw,
-#lesson:has(#together:checked) .together, #lesson:has(:checked) button,
-#lesson:has(:checked) .snapshots { display: block }
-#lesson:has(:checked) .flight-feedback p { color: var(--ink) }
-#lesson:has(:checked) .fall { transform: translateY(180px) }
-#lesson:has(:checked) .across { transform: translateX(270px) }
-/* Shared time, independent axes. The vertical curve gives y(t) = t². */
-@media (prefers-reduced-motion: no-preference) {
-  #lesson:has(:checked) .fall { animation: fall 2s cubic-bezier(.333333, 0, .666667, .333333) }
-  #lesson:has(:checked) .across { animation: across 2s linear }
-  #lesson:has(:checked) .snapshots { animation: mark-flight 2s ease-out }
+.loop-controls #height { accent-color: var(--gold) }
+.height-control label { margin: 0 }
+.presets-loop { margin-top: 6px; grid-template-columns: .7fr 1fr 1.3fr }
+.feedback { align-items: baseline; margin-top: 6px }
+#verdict { color: var(--ink); line-height: 1.5; margin-top: 8px }
+#restart { margin-left: auto; text-decoration: underline }
+@media (min-width: 821px) {
+  #teaching > .classroom { grid-template-columns: .89fr 1.15fr; align-items: start }
+  .class-intro { padding-block: clamp(25px,4vw,56px) }
 }
-@keyframes fall { from { transform: translateY(0) } }
-@keyframes across { from { transform: translateX(0) } }
-@keyframes mark-flight { 0%, 48% { opacity: 0 } 60% { opacity: 1 } }
-
+@media (max-width: 960px) and (min-width: 821px) {
+  .mast nav { gap: 16px; font-size: 14px }
+  .mast .cv { padding: 8px 10px }
+  .mast .brand { font-size: 18px }
+}
+@media (max-width: 540px) {
+  .loop-buttons { gap: 6px }
+  .loop-buttons button, .playback button { padding-inline: 3px; font-size: 14px }
+  .readings, .height-control, .playback, .feedback { gap: 8px; font-size: 14px }
+  .readings b { padding-left: 2px }
+  #play { min-width: 54px }
+  #verdict { font-size: 14px }
+  .loop-stage svg text { font-size: 27px }
+}
+@media (max-width: 360px) {
+  .readings span { display: grid }
+  .playback { display: grid; grid-template-columns: auto minmax(0,1fr) auto }
+  .playback input[type=range] { width: 100% }
+  #inspect { grid-column: 1 / -1 }
+  .loop-buttons button { font-size: 13px }
+}
 .class-work { align-items: start }
 .class-work strong, .family strong { color: var(--ink) }
 .working { padding-left: 22px; margin-block: 24px; border-left: 3px solid var(--accent) }
@@ -87,8 +122,6 @@
 
 @media (max-width: 960px) {
   .classroom, .class-work, .family { gap: 32px }
-  .predictions { gap: 6px }
-  .predictions label { gap: 6px; font-size: 14px }
   .family dl { display: block }
   .family dt { margin-top: 12px }
 }
@@ -109,20 +142,11 @@
   .classroom .actions { margin-top: 18px; gap: 6px 16px }
   .classroom .action { padding-inline: 14px }
   .classroom p:not(.tag,.lead), .class-work p:not(.tag,.equation), .family dd { font-size: 16px }
-  #lesson .flight-feedback p { font-size: 15px }
-  #lesson svg text { font-size: 20px }
   .exam-practice { padding: 24px 18px }
   .exam-practice h2 { font-size: 30px }
 }
-@media (max-width: 360px) {
-  .predictions input { width: 13px; height: 13px }
-  .predictions label { gap: 4px; font-size: 13px }
-}
-@supports not selector(:has(:checked)) {
-  #lesson fieldset, .flight-feedback { display: none }
-}
 @media print {
   .classroom em { color: inherit }
-  .predictions, #lesson legend, .flight-feedback, .classroom .actions { display: none }
+  .loop-controls, .classroom .actions { display: none }
   #lesson figure, .class-preview img { background: var(--navy); print-color-adjust: exact }
 }
