@@ -4,8 +4,17 @@
   const preview = document.getElementById('preview');
   const link = document.getElementById('continue');
   const requested = new URLSearchParams(location.search).get('programme');
-  if (requested) programme.value = requested;
-  if (programme.value === 'foundation') goal.value = 'School foundations';
+  if (requested && [...programme.options].some(option => option.value === requested)) {
+    programme.value = requested;
+  }
+
+  // Suggest a goal until the visitor makes their own choice.
+  function suggestGoal() {
+    goal.value = programme.value === 'foundation' ? 'School foundations' : 'To be decided';
+  }
+  suggestGoal();
+  programme.addEventListener('change', suggestGoal);
+  goal.addEventListener('change', () => programme.removeEventListener('change', suggestGoal), { once: true });
 
   form.addEventListener('input', () => {
     preview.hidden = true;
@@ -25,7 +34,8 @@
     document.getElementById('draft').textContent = draft;
     link.href = 'https://wa.me/919591233320?text=' + encodeURIComponent(draft);
     preview.hidden = false;
-    preview.querySelector('h2').focus();
+    preview.querySelector('h2').focus({ preventScroll: true });
+    preview.scrollIntoView({ block: 'start' });
   });
   form.hidden = false;
 })();

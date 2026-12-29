@@ -204,6 +204,7 @@
 
   const controls = document.querySelector('.loop-controls');
   const lab = byId('lab'), choices = byId('choices');
+  const back = byId('return-question');
   function experiment(h, guess, animate) {
     prepare(h);
     choices.hidden = true;
@@ -230,6 +231,11 @@
   document.querySelectorAll('[data-case]').forEach(button => {
     button.hidden = false;
     button.addEventListener('click', () => {
+      const question = button.closest('details');
+      if (back && question) {
+        back.href = '#' + question.id;
+        back.textContent = 'Back to ' + question.querySelector('summary span').textContent.split(' · ')[0] + ' ↓';
+      }
       if (button.dataset.case === 'bottom') {
         experiment(heights.original, null, false);
         draw(model.bottom);
@@ -248,6 +254,10 @@
   byId('inspect').addEventListener('click', () => { stop(); draw(model.key); describeFrame(); });
   byId('restart').addEventListener('click', () => {
     prepare(heights.original);
+    if (back) {
+      back.href = '#practice';
+      back.textContent = 'Exam questions ↓';
+    }
     byId('snapshot').textContent = '';
     lab.hidden = true;
     choices.hidden = false;

@@ -1,6 +1,6 @@
 (async function () {
     if (window.Portal && (Portal.LOCAL_MODE || Portal.OPEN_ACCESS)) {
-        window.location.replace('portal.html');
+        window.location.replace('portal.html#materials');
         return;
     }
 
@@ -21,7 +21,7 @@
     // Already logged in? Straight to the dashboard.
     (async function () {
         const session = await Portal.getSession();
-        if (session) window.location.href = 'portal.html';
+        if (session) window.location.href = 'portal.html#materials';
     })();
 
     const form = document.getElementById('login-form');
@@ -46,6 +46,6 @@
             return;
         }
 
-        window.location.href = 'portal.html';
+        window.location.href = 'portal.html#materials';
     });
 })();

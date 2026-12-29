@@ -17,11 +17,12 @@
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="portfolio.css">
-  <link rel="stylesheet" href="teaching.css?v=loop1">
-  <script defer src="loop.js"></script>
+  <link rel="stylesheet" href="teaching.css?v=paths1">
+  <script defer src="loop.js?v=paths1"></script>
+  <script defer src="lesson-nav.js"></script>
   <script defer src="site.js"></script>
   <script defer src="portal.js?v=10"></script>
-  <script defer src="resources.js?v=10"></script>
+  <script defer src="resources.js?v=paths1"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -32,30 +33,41 @@
       <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
       <nav id="navigation" aria-label="Main">
         <a href="index.html#research">Research</a>
-        <a href="index.html#teaching">Teaching</a>
+        <a href="index.html#teaching" aria-current="location">Teaching</a>
         <a href="index.html#profile">Profile</a>
-        <a href="portal.html" aria-current="location">Student resources</a>
+        <a href="books/index.html">Books</a>
+        <a href="#materials">Resources</a>
         <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
   <main id="main">
+    <nav class="teaching-nav dark" aria-label="Teaching">
+      <div class="wrap">
+        <a class="overview" href="index.html#teaching">Overview</a>
+        <a href="#lesson" aria-current="location"><span>Loop </span>Lesson</a>
+        <a href="#materials"><span>Grade 10 </span>Samples</a>
+        <a href="#progress"><span>For </span>Parents</a>
+        <a href="campaign.html">Classes<span> &amp; fees</span></a>
+        <a class="ask" href="registration.html">Enquire<span aria-hidden="true"> →</span></a>
+      </div>
+    </nav>
     <section class="dark" id="teaching" aria-labelledby="class-title">
       <div class="wrap classroom">
         <div class="class-intro">
           <p class="tag rule">Inside a class · Whitefield, Bengaluru</p>
           <h1 id="class-title">JEE, NEET &amp; <em>board exams</em></h1>
-          <p class="lead">“It starts higher than the loop. Surely it can get all the way round?”</p>
-          <p>In groups of 10–15, we sketch a prediction, test it and find the assumption that matters. Then I change one condition. Can you make the next prediction on your own?</p>
+          <p class="lead">“Isn’t it high enough?”</p>
+          <p>In class, we sketch a prediction first. Test yours, then follow the same idea from boards to JEE Advanced.</p>
           <div class="actions">
-            <a class="action gold" href="#materials">Grade 10 samples <span aria-hidden="true">↓</span></a>
-            <a class="link" href="#progress">For parents ↓</a>
+            <a class="action gold" href="#lesson">Predict first <span aria-hidden="true">↓</span></a>
+            <a class="link" href="#practice">Exam questions ↓</a>
           </div>
         </div>
         <section id="lesson" aria-labelledby="question">
-          <p class="tag">JEE physics · Energy &amp; circular motion</p>
+          <p class="tag">01 · Predict · Energy &amp; circular motion</p>
           <h2 id="question">Will it make the loop?</h2>
-          <p id="scenario">A tiny bead starts from rest at <strong id="launch-value">11 m</strong>. It slides without friction on the inside of a loop <strong>10 m</strong> tall. The track can push, but it can’t pull. What happens on the way up?</p>
+          <p id="scenario">A bead starts from rest at <strong id="launch-value">11 m</strong> and slides without friction inside a <strong>10 m</strong> tall loop. The track can push but can’t pull. What happens on the way up?</p>
           <figure class="loop-stage">
             <img src="assets/loop-track.svg" width="720" height="406" alt="A steep ramp leads to the bottom of a vertical circular loop of radius 5 metres. Both heights are measured from the bottom.">
           </figure>
@@ -96,13 +108,17 @@
               </div>
             </div>
           </div>
+          <div class="lesson-jumps">
+            <a class="link" href="#method">Worked solution ↓</a>
+            <a class="link" id="return-question" href="#practice">Exam questions ↓</a>
+          </div>
           <noscript><p>Predict what happens, then follow the calculation below. Enable JavaScript to run the animation.</p></noscript>
         </section>
       </div>
     </section>
     <section class="wrap section class-work" id="method" aria-labelledby="method-title">
       <div>
-        <p class="tag rule">At the board · Force and energy</p>
+        <p class="tag rule">02 · Explain · Force and energy</p>
         <h2 id="method-title">Can the track pull?</h2>
         <p class="lead">The bead has enough energy to reach a height of 10 m. But does it have enough speed to follow the curve?</p>
         <h3>1. Try the top first</h3>
@@ -149,28 +165,29 @@
         </div>
         <p><strong>Use this on the next problem.</strong> Assume contact, calculate the required push and check its sign. If the push would turn negative, find where it first reaches zero and reconsider the motion from there.</p>
       </div>
-      <div class="exam-practice tint">
-        <p class="tag rule">Your turn</p>
+      <div class="exam-practice tint" id="practice">
+        <p class="tag rule">03 · Practise</p>
         <h2>One loop, three exams</h2>
-        <p>In class we compare questions from different years. Try these original variations before opening each solution. Use the height controls to test your reasoning.</p>
-        <details>
+        <p>A bead slides from rest at 11 m into a frictionless loop of radius 5 m. It rides the inside of the track, which can only push. Try each question before opening its solution.</p>
+        <details id="boards">
           <summary><span>Board exams · Explain</span>When the track stops pushing, does the bead lose its speed? Draw the next part of its path.</summary>
           <p>The bead still has kinetic energy. At release its velocity points along the tangent, upwards and to the left. Gravity bends that path downwards. Draw a parabola starting along the tangent, with a downward arrow for the weight.</p>
           <p><strong>Check your sketch.</strong> The bead is already moving upwards at release. Its highest point comes later.</p>
+          <a class="link run-case" href="#lesson" data-case="original" hidden>Check the path after lift-off ↑</a>
         </details>
-        <details>
+        <details id="neet">
           <summary><span>NEET UG · Compare forces</span>From the original 11 m, is the push just inside the bottom of the loop 1, 4.4 or 5.4 times the bead’s weight?</summary>
           <p>At the bottom the inward direction is up. The push <i>N</i> has to overcome weight <i>mg</i> and provide the net inward force. So <i>N</i> − <i>mg</i> = <i>mv</i>² / <i>R</i>.</p>
           <p>Since <i>v</i>² = 2<i>g</i> × 11 m, the ratio <i>N</i> / <i>mg</i> is 1 + 22/5 = <strong>5.4</strong>. The tempting 4.4 is the net force divided by weight.</p>
           <a class="link run-case" href="#lesson" data-case="bottom" hidden>Check the force at the bottom ↑</a>
         </details>
-        <details>
+        <details id="jee-main">
           <summary><span>JEE Main · Find the limit</span>What is the lowest release height that keeps the bead on the loop all the way round?</summary>
           <p>The top is the hardest point. Speed is lowest there, and the whole weight points inwards. At the limit the track exerts zero force for just an instant, so <i>v</i>² = <i>gR</i>.</p>
           <p>The bead needs an extra drop of <i>v</i>² / (2<i>g</i>) = <i>R</i>/2 above the top. Start at 2<i>R</i> + <i>R</i>/2 = <strong>12.5 m</strong>. Here the push touches zero and becomes positive again. The bead stays on.</p>
           <a class="link run-case" href="#lesson" data-case="limit" hidden>Watch the limiting run ↑</a>
         </details>
-        <details>
+        <details id="jee-advanced">
           <summary><span>JEE Advanced · Aim through the centre</span>Can you choose a height so the bead leaves the loop and passes through its exact centre?</summary>
           <p><strong>First move.</strong> Work backwards from the target. Measure the release angle <i>θ</i> from the upward vertical radius. Write <i>c</i> = cos <i>θ</i> and <i>s</i> = sin <i>θ</i>. At separation <i>v</i>² = <i>gRc</i>.</p>
           <p>Relative to the centre, the bead starts at (<i>Rs</i>, <i>Rc</i>). Its velocity is tangent to the loop, with components (−<i>vc</i>, <i>vs</i>). To reach the vertical centreline it takes <i>t</i> = <i>Rs</i> / (<i>vc</i>).</p>
@@ -179,7 +196,30 @@
           <p>Energy now gives the launch height <i>R</i> + <i>Rc</i> + <i>v</i>²/(2<i>g</i>) = <i>R</i>(1 + √3/2) ≈ <strong>9.33 m</strong>. The animation uses the exact value.</p>
           <a class="link run-case" href="#lesson" data-case="centre" hidden>Watch the centre crossing ↑</a>
         </details>
-        <p class="scope">I teach physics, chemistry and mathematics for JEE and boards, and physics and chemistry for NEET UG.</p>
+        <div class="lesson-jumps"><a class="link" href="#lesson">↑ Experiment</a><a class="link" href="books/study.html#practice">Practice books →</a></div>
+      </div>
+    </section>
+    <section class="wrap section resources" id="materials" aria-labelledby="student-name">
+      <div class="sample-head">
+        <p class="tag rule">Free downloads</p>
+        <div id="portal-config-banner" role="status" hidden></div>
+        <button id="logout-btn" class="link" hidden>Log out</button>
+        <h2 id="student-name">Sample notes &amp; tests</h2>
+        <p>Revise a chapter, then try a timed test.</p>
+      </div>
+      <div class="downloads">
+        <p id="file-status" role="status">Loading materials…</p>
+        <div id="files"></div>
+        <noscript>Please enable JavaScript to see the course materials.</noscript>
+      </div>
+      <div class="sample-try">
+        <details class="maths-example">
+          <summary>Try a board question · A rectangular garden has a perimeter of 20 m and an area of 24 m². How long could one side be?</summary>
+          <p>Draw the rectangle and call one side <i>x</i> metres. Two adjacent sides add to half the perimeter, so the other side is 10 − <i>x</i> metres. The area gives <i>x</i>(10 − <i>x</i>) = 24.</p>
+          <p>Rearrange to get <i>x</i>² − 10<i>x</i> + 24 = 0. Factoring gives (<i>x</i> − 4)(<i>x</i> − 6) = 0. Both 4 and 6 work. Turn your sketch sideways and you’ll see why they describe the same garden.</p>
+          <p><strong>Now change one condition.</strong> If the area becomes 25 m², what happens to the two roots? Both become 5. The rectangle is a square, so turning it swaps two equal sides.</p>
+        </details>
+        <div class="actions"><a class="link" href="phil_detail.html#braking">Try a speed–time graph →</a><a class="link" href="campaign.html#foundation">Foundation classes →</a></div>
       </div>
     </section>
     <section class="tint" id="progress" aria-labelledby="progress-title">
@@ -189,8 +229,8 @@
           <h2 id="progress-title">What to look for after a test</h2>
           <p class="lead">Ask your child, “Can you show me a mistake you can now explain?” Then change a number or a condition and let them try again without the notes.</p>
           <div class="actions">
-            <a class="action" href="registration.html">Enquire about classes <span aria-hidden="true">→</span></a>
-            <a class="link" href="index.html#programmes">Compare programmes →</a>
+            <a class="action" href="books/art/retry.pdf" download>Mock test review sheet · PDF ↓</a>
+            <a class="link" href="campaign.html">Compare classes &amp; fees →</a>
           </div>
         </div>
         <div>
@@ -201,26 +241,10 @@
             <dt>Correction</dt><dd>“I drew the same number of dissolved ions in a larger volume. I still have all the salt, but there’s less in each spoonful.”</dd>
             <dt>A week later</dt><dd>“If I dilute 100 mL of salt solution to 300 mL with water, what changes?” The same salt now occupies three times the volume, so the concentration falls to one third.</dd>
           </dl>
+          <a class="link" href="registration.html">Ask about your child’s class →</a>
         </div>
       </div>
     </section>
-    <div class="wrap section resources" id="materials">
-      <p class="tag rule">Student resources</p>
-      <div id="portal-config-banner" role="status" hidden></div>
-      <button id="logout-btn" class="link" hidden>Log out</button>
-      <h2 id="student-name">Sample notes &amp; tests</h2>
-      <p>Start with the garden problem. Use the two chapters to check your reasoning, then try the algebra quiz. The full-syllabus test mixes topics under a time limit.</p>
-      <details class="maths-example">
-        <summary>Try a board question · A rectangular garden has a perimeter of 20 m and an area of 24 m². How long could one side be?</summary>
-        <p>Draw the rectangle and call one side <i>x</i> metres. Two adjacent sides add to half the perimeter, so the other side is 10 − <i>x</i> metres. The area gives <i>x</i>(10 − <i>x</i>) = 24.</p>
-        <p>Rearrange to get <i>x</i>² − 10<i>x</i> + 24 = 0. Factoring gives (<i>x</i> − 4)(<i>x</i> − 6) = 0. Both 4 and 6 work. Turn your sketch sideways and you’ll see why they describe the same garden.</p>
-        <p><strong>Now change one condition.</strong> If the area becomes 25 m², what happens to the two roots? Both become 5. The rectangle is a square, so turning it swaps two equal sides.</p>
-      </details>
-      <p id="file-status" role="status">Loading materials…</p>
-      <div id="files"></div>
-      <noscript>Please enable JavaScript to see the course materials.</noscript>
-      <div class="actions"><a class="link" href="lab_detail.html">Watch fluid simulations →</a><a class="link" href="index.html#books">Explore practice books →</a></div>
-    </div>
   </main>
   <footer class="dark">
     <div class="wrap">
@@ -236,8 +260,9 @@
         </div>
         <div>
           <h2>For students &amp; parents</h2>
+          <a href="index.html#teaching">Teaching overview →</a>
           <a href="registration.html">Coaching enquiries →</a>
-          <a href="portal.html">Student resources →</a>
+          <a href="#materials">Grade 10 samples →</a>
         </div>
       </div>
       <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>

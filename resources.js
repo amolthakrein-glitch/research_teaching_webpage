@@ -71,7 +71,7 @@
       if (location.protocol === 'file:') {
         // Local browsers generally block fetch from file URLs.
         const live = document.createElement('a');
-        live.href = 'https://amolthakrein-glitch.github.io/research_teaching_webpage/portal.html';
+        live.href = 'https://amolthakrein-glitch.github.io/research_teaching_webpage/portal.html#materials';
         live.textContent = 'Open the online library';
         status.replaceChildren(live);
         return;

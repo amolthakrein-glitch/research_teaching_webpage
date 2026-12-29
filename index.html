@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="portfolio.css">
-  <link rel="stylesheet" href="teaching.css?v=loop1">
+  <link rel="stylesheet" href="teaching.css?v=paths1">
   <script defer src="loop.js"></script>
   <script type="application/ld+json">
 {
@@ -60,10 +60,10 @@
       <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
       <nav id="navigation" aria-label="Main">
         <a href="index.html#research">Research</a>
-        <a href="index.html#teaching">Teaching</a>
+        <a href="#teaching">Teaching</a>
         <a href="index.html#profile">Profile</a>
         <a href="books/index.html">Books</a>
-        <a href="portal.html">Resources</a>
+        <a href="portal.html#materials">Resources</a>
         <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -78,7 +78,7 @@
             <p class="lead">I study how fluids move and separate, from molecules to oil fields. In Bengaluru, I teach students to reason through physics, chemistry and mathematics.</p>
             <div class="actions">
               <a class="action" href="#research">Explore research <span aria-hidden="true">↓</span></a>
-              <a class="action line" href="#teaching">JEE &amp; NEET coaching <span aria-hidden="true">↓</span></a>
+              <a class="action line" href="#teaching">JEE, NEET &amp; boards <span aria-hidden="true">↓</span></a>
             </div>
           </div>
           <figure class="airfoil">
@@ -158,15 +158,25 @@
       </div>
     </section>
     <section class="dark" id="teaching">
+      <nav class="teaching-nav dark" aria-label="Teaching">
+        <div class="wrap">
+          <a class="overview" href="#teaching" aria-current="location">Overview</a>
+          <a href="portal.html#lesson"><span>Loop </span>Lesson</a>
+          <a href="portal.html#materials"><span>Grade 10 </span>Samples</a>
+          <a href="portal.html#progress"><span>For </span>Parents</a>
+          <a href="campaign.html">Classes<span> &amp; fees</span></a>
+          <a class="ask" href="registration.html">Enquire<span aria-hidden="true"> →</span></a>
+        </div>
+      </nav>
       <div class="wrap section" id="section-teaching">
         <p class="tag rule">03 &nbsp; Teaching · Whitefield, Bengaluru</p>
         <div class="classroom">
           <div>
             <h2>JEE, NEET &amp; <em>board exams</em></h2>
-            <p class="lead">In groups of 10–15, everyone tries the problem before I show a solution. We compare sketches, work out why a method works and change one detail. Can you still solve it on your own?</p>
+            <p class="lead">A bead starts higher than the loop. Will it stay on the track? In groups of 10–15, we sketch a prediction, test it together and change one condition. Then you try the next problem on your own.</p>
             <div class="actions">
               <a class="action gold" href="portal.html#lesson">Try the loop challenge <span aria-hidden="true">→</span></a>
-              <a class="link" href="portal.html#progress">What parents can look for →</a>
+              <a class="link" href="#programmes">Find your class ↓</a>
             </div>
           </div>
           <a class="class-preview" href="portal.html#lesson">
@@ -176,27 +186,26 @@
             <span>Will it make the loop? <b aria-hidden="true">→</b></span>
           </a>
         </div>
-      <div class="programmes" id="programmes">
+      <div class="programmes" id="programmes" role="group" aria-label="Programmes by year">
         <article>
           <div><p class="tag">Classes 9–10</p><h3>Foundation</h3></div>
-          <p>Turn a word problem into a diagram or equation. Practise writing each step for school exams, then try an unfamiliar version.</p>
+          <p>Turn word problems into diagrams and equations. <a class="study-link" href="phil_detail.html#braking">Try a braking-distance experiment →</a></p>
           <a class="action line" href="registration.html?programme=foundation" aria-label="Enquire about Foundation">Enquire →</a>
         </article>
         <article>
           <div><p class="tag">Classes 11–12</p><h3>Two-year programme</h3></div>
-          <p>Prepare for boards alongside JEE or NEET. Compare questions from different years, build up to timed papers and get individual feedback after each test.</p>
+          <p>Physics, chemistry and maths for boards and JEE. Physics and chemistry for NEET. <a class="study-link" href="portal.html#practice">Try the exam questions →</a></p>
           <a class="action gold" href="registration.html?programme=two-year" aria-label="Enquire about the two-year programme">Enquire →</a>
         </article>
         <article>
           <div><p class="tag">Repeat candidates</p><h3>One-year programme</h3></div>
-          <p>Use a diagnostic test to set priorities. Revisit weak chapters, then work on timing and accuracy with weekly mock exams.</p>
+          <p>Use a diagnostic test to target weak chapters. Follow up with weekly mocks. <a class="study-link" href="portal.html#progress">See how we review mistakes →</a></p>
           <a class="action line" href="registration.html?programme=one-year" aria-label="Enquire about the one-year programme">Enquire →</a>
         </article>
       </div>
         <div class="actions">
-          <a class="link" href="phil_detail.html">Try a physics lesson →</a>
-          <a class="link" href="campaign.html">Admissions &amp; fees →</a>
-          <a class="link" href="portal.html#materials">Grade 10 samples →</a>
+          <a class="link" href="campaign.html">Compare classes &amp; fees →</a>
+          <a class="link" href="books/study.html#practice">JEE &amp; NEET practice books →</a>
           <div id="admissions-chat"></div>
         </div>
       </div>
@@ -236,8 +245,9 @@
         </div>
         <div>
           <h2>For students &amp; parents</h2>
+          <a href="index.html#teaching">Teaching overview →</a>
           <a href="registration.html">Coaching enquiries →</a>
-          <a href="portal.html">Student resources →</a>
+          <a href="portal.html#materials">Grade 10 samples →</a>
         </div>
       </div>
       <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>

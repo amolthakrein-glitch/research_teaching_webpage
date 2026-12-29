@@ -4,20 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Coaching enquiries | Dr. Amol Thakre</title>
-  <meta name="description" content="Choose a programme and preview your message. You decide when to send it in WhatsApp. A place is confirmed only after we agree on the details.">
+  <meta name="description" content="Preview a WhatsApp message to ask about fees and timings. You decide when to send it. A place is confirmed only after we agree on the details.">
   <meta name="author" content="Amol Kumar Thakre">
   <meta name="theme-color" content="#071925">
   <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/registration.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Coaching enquiries | Dr. Amol Thakre">
-  <meta property="og:description" content="Choose a programme and preview your message. You decide when to send it in WhatsApp. A place is confirmed only after we agree on the details.">
+  <meta property="og:description" content="Preview a WhatsApp message to ask about fees and timings. You decide when to send it. A place is confirmed only after we agree on the details.">
   <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/registration.html">
   <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="teaching.css?v=paths1">
   <script defer src="site.js"></script>
-  <script defer src="enquiry.js"></script>
+  <script defer src="enquiry.js?v=paths1"></script>
   <script defer src="chatbot.js?v=contact2"></script>
 </head>
 <body id="top">
@@ -31,23 +32,35 @@
         <a href="index.html#research">Research</a>
         <a href="index.html#teaching" aria-current="location">Teaching</a>
         <a href="index.html#profile">Profile</a>
-        <a href="portal.html">Student resources</a>
+        <a href="books/index.html">Books</a>
+        <a href="portal.html#materials">Resources</a>
         <a class="cv" href="assets/docs/CV_Amol_Thakre.pdf" type="application/pdf">Academic CV <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
   <main id="main">
+    <nav class="teaching-nav dark" aria-label="Teaching">
+      <div class="wrap">
+        <a class="overview" href="index.html#teaching">Overview</a>
+        <a href="portal.html#lesson"><span>Loop </span>Lesson</a>
+        <a href="portal.html#materials"><span>Grade 10 </span>Samples</a>
+        <a href="portal.html#progress"><span>For </span>Parents</a>
+        <a href="campaign.html">Classes<span> &amp; fees</span></a>
+        <a class="ask" href="#enquiry" aria-current="location">Enquire<span aria-hidden="true"> →</span></a>
+      </div>
+    </nav>
     <div class="page-head dark">
       <div class="wrap">
-        <a class="tag" href="index.html#teaching">← Teaching</a>
+        <p class="tag rule">Whitefield, Bengaluru</p>
         <h1>Coaching enquiries</h1>
-        <p class="lead">Choose a programme and preview your message. You decide when to send it in WhatsApp. A place is confirmed only after we agree on the details.</p>
+        <p class="lead">Preview a WhatsApp message to ask about fees and timings. You decide when to send it. A place is confirmed only after we agree on the details.</p>
       </div>
     </div>
-    <div class="wrap section contact">
+    <div class="wrap section contact" id="enquiry">
       <div>
         <form id="registrationForm" hidden>
           <h2>Plan your classes</h2>
+          <div class="lesson-jumps"><a class="link" href="campaign.html">Compare classes &amp; fees →</a><a class="link" href="#direct">Call or email ↓</a></div>
           <label>Programme
             <select name="programme" required>
               <option value="">Select a programme</option>
@@ -81,10 +94,13 @@
           <h2 tabindex="-1">Your message</h2>
           <p id="draft"></p>
           <p>Opening WhatsApp shares the draft with WhatsApp. Tap Send there to contact me.</p>
-          <a class="action" id="continue" target="_blank" rel="noopener noreferrer">Continue to WhatsApp ↗</a>
+          <div class="actions">
+            <a class="action" id="continue" target="_blank" rel="noopener noreferrer">Continue to WhatsApp ↗</a>
+            <a class="link" href="#registrationForm">Edit details ↑</a>
+          </div>
         </div>
       </div>
-      <aside class="tint">
+      <aside class="tint" id="direct">
         <p class="tag rule">Direct contact</p>
         <h2>Dr. Amol Thakre</h2>
         <p>Mahaveer Promenade<br>Whitefield, Bengaluru</p>
@@ -93,13 +109,12 @@
         <a class="link" href="https://wa.me/919591233320">WhatsApp ↗</a>
         <div id="admissions-chat"></div>
         <div class="directory">
-          <a href="campaign.html">Admissions &amp; fees</a>
           <a href="whatsapp_flyer_2026.html">Course flyer</a>
           <a href="assets/docs/Clickable_Flyer_JEE_NEET.pdf">Printable flyer · PDF</a>
         </div>
       </aside>
     </div>
-    <div class="tint"><div class="wrap next"><a class="link" href="index.html#teaching">Compare programmes →</a></div></div>
+    <div class="tint"><div class="wrap next"><a class="link" href="portal.html#progress">See how we review a test →</a></div></div>
   </main>
   <footer class="dark">
     <div class="wrap">
@@ -115,8 +130,9 @@
         </div>
         <div>
           <h2>For students &amp; parents</h2>
-          <a href="registration.html">Coaching enquiries →</a>
-          <a href="portal.html">Student resources →</a>
+          <a href="index.html#teaching">Teaching overview →</a>
+          <a href="#enquiry">Coaching enquiries →</a>
+          <a href="portal.html#materials">Grade 10 samples →</a>
         </div>
       </div>
       <div class="foot-base"><span>© 2026 Amol Kumar Thakre</span><a href="#top">Back to top ↑</a></div>
