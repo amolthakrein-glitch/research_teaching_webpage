@@ -3,20 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Student resources | Dr. Amol Thakre</title>
-  <meta name="description" content="Download Grade 10 maths notes and practice tests or watch the simulations used to explain how fluids move.">
+  <title>JEE, NEET &amp; board exams · Student resources | Dr. Amol Thakre</title>
+  <meta name="description" content="Try a physics question with Dr. Amol Thakre, see how small-group classes in Whitefield prepare students for JEE, NEET and board exams, and download Grade 10 maths resources.">
   <meta name="author" content="Amol Kumar Thakre">
   <meta name="theme-color" content="#071925">
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://amolthakrein-glitch.github.io/research_teaching_webpage/portal.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Student resources | Dr. Amol Thakre">
-  <meta property="og:description" content="Download Grade 10 maths notes and practice tests or watch the simulations used to explain how fluids move.">
+  <meta property="og:title" content="JEE, NEET &amp; board exams · Inside a class with Dr. Amol Thakre">
+  <meta property="og:description" content="Try a physics question with Dr. Amol Thakre, see how small-group classes in Whitefield prepare students for JEE, NEET and board exams, and download Grade 10 maths resources.">
   <meta property="og:url" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/portal.html">
   <meta property="og:image" content="https://amolthakrein-glitch.github.io/research_teaching_webpage/assets/profile/amol_profile_enhanced.jpg">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="teaching.css">
   <script defer src="site.js"></script>
   <script defer src="portal.js?v=10"></script>
   <script defer src="resources.js?v=10"></script>
@@ -38,17 +39,143 @@
     </div>
   </header>
   <main id="main">
-    <div class="page-head dark">
-      <div class="wrap">
-        <a class="tag" href="index.html#teaching">← Teaching</a>
-        <h1>Student resources</h1>
-        <p class="lead">Download Grade 10 maths notes and practice tests or watch the simulations used to explain how fluids move.</p>
+    <section class="dark" id="teaching" aria-labelledby="class-title">
+      <div class="wrap classroom">
+        <div class="class-intro">
+          <p class="tag rule">Inside a class · Whitefield, Bengaluru</p>
+          <h1 id="class-title">JEE, NEET &amp; <em>board exams</em></h1>
+          <p class="lead">When a student asks, “Which formula do I use?” I ask, “Can you draw what you think will happen?”</p>
+          <p>In groups of 10–15, we compare those sketches on the board and test our predictions together. Then I change one condition and each student tries the next problem independently.</p>
+          <div class="actions">
+            <a class="action gold" href="#materials">Grade 10 downloads <span aria-hidden="true">↓</span></a>
+            <a class="link" href="#progress">For parents ↓</a>
+          </div>
+        </div>
+        <form id="lesson" autocomplete="off" aria-labelledby="question">
+          <p class="tag">Try it · Physics</p>
+          <h2 id="question">Which ball lands first?</h2>
+          <p id="scenario">I drop A just as I throw B horizontally from the same height. Assume level ground, no air resistance and <i>g</i> = 10 m/s².</p>
+          <figure>
+            <img src="assets/ball-flight.svg" width="560" height="280" alt="Both balls start 20 metres above the ground. A drops vertically. B starts at 15 metres per second to the right.">
+            <svg viewBox="0 0 560 280" aria-hidden="true">
+              <g class="snapshots">
+                <path d="M117 101H367M117 236H502" stroke="#b7d2de" stroke-width="1.5" stroke-dasharray="5 5"/>
+                <circle cx="117" cy="101" r="6" fill="#ffda89"/>
+                <circle cx="367" cy="101" r="6" fill="#59e2f3"/>
+                <g text-anchor="middle" font-size="19" fill="#fff">
+                  <rect x="212" y="87" width="41" height="27" rx="5" fill="#0c3243"/>
+                  <text x="232" y="107">1 s</text>
+                  <rect x="289" y="222" width="41" height="27" rx="5" fill="#0c3243"/>
+                  <text x="309" y="242">2 s</text>
+                </g>
+              </g>
+              <g class="fall" text-anchor="middle" font-weight="700" font-size="18" fill="#071925">
+                <circle cx="117" cy="56" r="14" fill="#ffda89"/>
+                <text x="117" y="62">A</text>
+                <g class="across">
+                  <circle cx="232" cy="56" r="14" fill="#59e2f3"/>
+                  <text x="232" y="62">B</text>
+                </g>
+              </g>
+            </svg>
+          </figure>
+          <fieldset aria-describedby="question scenario">
+            <legend>Make your prediction</legend>
+            <div class="predictions">
+              <label><input type="radio" name="first" id="drop" value="A">A first</label>
+              <label><input type="radio" name="first" id="throw" value="B">B first</label>
+              <label><input type="radio" name="first" id="together" value="both">Together</label>
+            </div>
+          </fieldset>
+          <div class="flight-feedback">
+            <p role="status" aria-atomic="true">
+              <span class="prompt">Choose an answer to see the flight.</span>
+              <span class="drop">A takes the shorter path, but both land together. Sideways motion adds no extra falling time.</span>
+              <span class="throw">B starts faster, but all that speed is sideways. Both land together.</span>
+              <span class="together">Exactly. After 1 second both have fallen 5 m. After 2 seconds both reach the ground.</span>
+            </p>
+            <button type="reset" class="link">Reset</button>
+          </div>
+        </form>
       </div>
-    </div>
-    <div class="wrap section resources">
+    </section>
+    <section class="wrap section class-work" id="method" aria-labelledby="method-title">
+      <div>
+        <p class="tag rule">At the board</p>
+        <h2 id="method-title">Where would you start?</h2>
+        <p class="lead">Imagine a wall beyond the landing spot. If parallel rays of light shine horizontally from left to right, will you see one shadow or two?</p>
+        <p>The shadows overlap. Both balls start with zero downward speed. Gravity adds 10 m/s of downward speed every second to each ball.</p>
+        <div class="working">
+          <p>After <i>t</i> seconds, the downward speed is 10<i>t</i> m/s. It rises steadily from zero, so its average is half that. Multiply by the time to get the drop.</p>
+          <p class="equation">½ × 10<i>t</i> × <i>t</i> = 5<i>t</i>² metres</p>
+          <p>In 1 second each ball falls 5 m. In 2 seconds each falls 5 × 2² = 20 m. How far does B move sideways in those same 2 seconds?</p>
+          <p class="equation">15 m/s × 2 s = 30 m</p>
+        </div>
+        <p><strong>What to remember.</strong> The fall sets the clock. Separate the two directions, find the time from the vertical motion and use that same time for the horizontal journey.</p>
+      </div>
+      <div class="exam-practice tint">
+        <p class="tag rule">Your turn</p>
+        <h2>One idea, three exams</h2>
+        <p>In class we compare questions from different years. Try these original variations on paper, then open each one to check your thinking.</p>
+        <details>
+          <summary><span>Board exams · Explain</span>B follows a longer path. Why do both balls land together?</summary>
+          <p>Draw the two paths. Mark both starting heights as 20 m and draw B’s initial velocity arrow horizontally. Both balls have zero initial vertical velocity and the same acceleration due to gravity. So the time to fall 20 m is the same for both.</p>
+          <p><strong>Check your explanation.</strong> “Gravity is the same” leaves out a crucial detail. A ball thrown downwards would land sooner under that same gravity.</p>
+        </details>
+        <details>
+          <summary><span>NEET UG · Eliminate options</span>B now leaves at 30 m/s horizontally. What doubles — flight time, horizontal distance, both or neither?</summary>
+          <p><strong>Only the distance.</strong> The vertical motion has not changed, so the flight still takes 2 s. B travels 30 m/s × 2 s = 60 m horizontally.</p>
+          <p><strong>Save time.</strong> Cross out every option that changes the flight time before doing any arithmetic.</p>
+        </details>
+        <details>
+          <summary><span>JEE Main · Work backwards</span>From 80&nbsp;m up, what horizontal speed lands B on the same mark 30&nbsp;m away?</summary>
+          <p>Four times the height gives twice the time because the distance fallen grows as time squared. The flight now takes 4 s, so the speed must be 30 m ÷ 4 s = <strong>7.5 m/s</strong>.</p>
+        </details>
+        <details>
+          <summary><span>JEE Advanced · Add a constraint</span>On that flight from 80&nbsp;m, B passes through the centre of a ring halfway across. How high is the centre?</summary>
+          <p>Constant horizontal speed means halfway across takes half the time, 2 s. In that time the ball drops 5 × 2² = 20 m. Place the centre <strong>60 m above the ground</strong>. Half the time means only a quarter of the drop.</p>
+        </details>
+        <p class="scope">I teach physics, chemistry and mathematics for JEE and boards, and physics and chemistry for NEET UG.</p>
+      </div>
+    </section>
+    <section class="tint" id="progress" aria-labelledby="progress-title">
+      <div class="wrap section family">
+        <div>
+          <p class="tag rule">For parents</p>
+          <h2 id="progress-title">What to look for after a test</h2>
+          <p class="lead">Ask your child, “Can you show me a mistake you can now explain?” Then change a number or a condition and let them try again without the notes.</p>
+          <div class="actions">
+            <a class="action" href="registration.html">Enquire about classes <span aria-hidden="true">→</span></a>
+            <a class="link" href="index.html#programmes">Compare programmes →</a>
+          </div>
+        </div>
+        <div>
+          <h3>From a wrong answer to a new attempt</h3>
+          <p>After a test, I help each student find the first step where their reasoning went off course. Here’s what a correction in a chemistry notebook might look like.</p>
+          <dl>
+            <dt>First try</dt><dd>“I added water, so I thought I had less salt.”</dd>
+            <dt>Correction</dt><dd>“I drew the same number of dissolved ions in a larger volume. I still have all the salt, but there’s less in each spoonful.”</dd>
+            <dt>A week later</dt><dd>“If I dilute 100 mL of salt solution to 300 mL with water, what changes?” The same salt now occupies three times the volume, so the concentration falls to one third.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <div class="wrap section resources" id="materials">
+      <p class="tag rule">Student resources · Grade 10</p>
       <div id="portal-config-banner" role="status" hidden></div>
       <button id="logout-btn" class="link" hidden>Log out</button>
       <h2 id="student-name">Course materials</h2>
+      <p>Try a problem before reading the worked steps. Use a topic test to check your method, then try a full paper under timed conditions.</p>
+      <details class="maths-example">
+        <summary>Try a board question · A rectangular garden has a perimeter of 20 m and an area of 24 m². How long could one side be?</summary>
+        <p>Draw the rectangle and call one side <i>x</i> metres. Two adjacent sides add to half the perimeter, so the other side is 10 − <i>x</i> metres. The area gives <i>x</i>(10 − <i>x</i>) = 24.</p>
+        <p>Rearrange to get <i>x</i>² − 10<i>x</i> + 24 = 0. Factoring gives (<i>x</i> − 4)(<i>x</i> − 6) = 0. Both 4 and 6 work. Turn your sketch sideways and you’ll see why they describe the same garden.</p>
+        <p><strong>Now change one condition.</strong> If the area becomes 25 m², what happens to the two roots? Both become 5. The rectangle is a square, so turning it swaps two equal sides.</p>
+        <div class="actions">
+          <a class="link" href="materials/class10-math/04_Quadratic_Equations.pdf">Quadratic equations · Notes PDF →</a>
+          <a class="link" href="materials/class10-math/Quiz1_Polynomials_Quadratic_Equations_Test.pdf">Try the 30-mark quiz · PDF →</a>
+        </div>
+      </details>
       <p id="file-status" role="status">Loading materials…</p>
       <div id="files"></div>
       <noscript>Please enable JavaScript to see the course materials.</noscript>
