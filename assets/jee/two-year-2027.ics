@@ -1,0 +1,3088 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dr Amol Thakre//JEE plans//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:JEE Two-year 2027
+BEGIN:VEVENT
+UID:jee-XI-20270401@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:JEE · START
+DESCRIPTION:Begin with a short mixed diagnostic. Mark both guesses and
+  blanks.\nSTART / 18 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270405@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-01 Units and Measurements
+DESCRIPTION:P11-01 Units and Measurements / Infer dimensions from a fitted
+  slope\nWeek 1 / Make a private prediction. Draw a model and test the
+  opening claim before the worked example.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270406@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-01 Some Basic Concepts of Chemistry
+DESCRIPTION:C11-01 Some Basic Concepts of Chemistry / Infer a hydrate
+  formula from mass loss
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270407@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Units and Measurements
+DESCRIPTION:D2 P11-01 Units and Measurements / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270408@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Some Basic Concepts of Chemistry
+DESCRIPTION:D2 C11-01 Some Basic Concepts of Chemistry / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270412@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-01 Sets
+DESCRIPTION:M11-01 Sets / Count exact overlap\nWeek 2 / Find the first
+  wrong line. Let a partner change the question to make it valid.\nD7
+  P11-01 Units and Measurements / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270413@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Some Basic Concepts of Chemistry
+DESCRIPTION:D7 C11-01 Some Basic Concepts of Chemistry / Solve without
+  hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270414@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Sets
+DESCRIPTION:D2 M11-01 Sets / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270419@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-02 Motion in a Straight Line
+DESCRIPTION:P11-02 Motion in a Straight Line / Distinguish total distance
+  from displacement\nWeek 3 / Hide a worked step and complete it. Explain
+  the model\, the full derivation and the fastest safe route.\nD7 M11-01
+  Sets / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270420@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-02 Structure of Atom
+DESCRIPTION:C11-02 Structure of Atom / Locate radial versus angular nodes
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270421@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Motion in a Straight Line
+DESCRIPTION:D2 P11-02 Motion in a Straight Line / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270422@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Structure of Atom
+DESCRIPTION:D2 C11-02 Structure of Atom / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270426@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-02 Relations and Functions
+DESCRIPTION:M11-02 Relations and Functions / Find the domain of a
+  composite\nWeek 4 / Compare two exam years. Underline the detail that
+  changes the first decision.\nD7 P11-02 Motion in a Straight Line / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270427@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Structure of Atom
+DESCRIPTION:D7 C11-02 Structure of Atom / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270428@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Relations and Functions
+DESCRIPTION:D2 M11-02 Relations and Functions / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270601@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Relations and Functions + 2
+DESCRIPTION:Week 5 / Rebuild one April example per subject from memory.
+  Clear delayed recalls first. Reteach the weakest first move.\nD7 M11-02
+  Relations and Functions / Solve without hints\nD30 P11-01 Units and
+  Measurements / Try a new timed question\nD30 C11-01 Some Basic Concepts
+  of Chemistry / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270602@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Sets + 2
+DESCRIPTION:D30 M11-01 Sets / Try a new timed question\nD30 P11-02 Motion
+  in a Straight Line / Try a new timed question\nD30 C11-02 Structure of
+  Atom / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270607@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-03 Motion in a Plane
+DESCRIPTION:P11-03 Motion in a Plane / Combine horizontal and vertical
+  velocity at a target\nWeek 6 / Change one assumption and ask another team
+  to break the shortcut.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270608@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-03 Classification and Periodicity
+DESCRIPTION:C11-03 Classification and Periodicity / Use period trends to
+  predict oxide behaviour
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270609@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Motion in a Plane
+DESCRIPTION:D2 P11-03 Motion in a Plane / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270610@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Classification and Periodicity
+DESCRIPTION:D2 C11-03 Classification and Periodicity / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270614@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-03 Trigonometric Functions
+DESCRIPTION:M11-03 Trigonometric Functions / Recover a quadrant-aware
+  trigonometric value\nWeek 7 / Write a test question with a tempting
+  distractor and defend the correct answer.\nD7 P11-03 Motion in a Plane /
+  Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270615@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Relations and Functions + 1
+DESCRIPTION:D30 M11-02 Relations and Functions / Try a new timed
+  question\nD7 C11-03 Classification and Periodicity / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270616@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Trigonometric Functions
+DESCRIPTION:D2 M11-03 Trigonometric Functions / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270621@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-04 Chemical Bonding and Molecular Structure
+DESCRIPTION:C11-04 Chemical Bonding and Molecular Structure / Relate bond
+  vectors to molecular dipole\nWeek 8 / Write a three-mark explanation.
+  Take A01 after the last lesson and flag guesses.\nD7 M11-03 Trigonometric
+  Functions / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270623@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Chemical Bonding and Molecular Structure
+DESCRIPTION:D2 C11-04 Chemical Bonding and Molecular Structure / Redraw
+  from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270626@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A01
+DESCRIPTION:A01 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270628@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-04 Laws of Motion
+DESCRIPTION:P11-04 Laws of Motion / Check the static-friction threshold of
+  stacked blocks\nWeek 9 / Make a private prediction. Draw a model and test
+  the opening claim before the worked example.\nD7 C11-04 Chemical Bonding
+  and Molecular Structure / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270629@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-07 Redox Reactions
+DESCRIPTION:C11-07 Redox Reactions / Find the electron count of thiosulfate
+  oxidation
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270630@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Laws of Motion
+DESCRIPTION:D2 P11-04 Laws of Motion / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270701@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Redox Reactions
+DESCRIPTION:D2 C11-07 Redox Reactions / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270705@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-05 Linear Inequalities
+DESCRIPTION:M11-05 Linear Inequalities / Optimize over a polygon\nWeek 10 /
+  Find the first wrong line. Let a partner change the question to make it
+  valid.\nD7 P11-04 Laws of Motion / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270706@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-05 Work\, Energy and Power
+DESCRIPTION:P11-05 Work\, Energy and Power / Use work-energy through a
+  rough region\nD7 C11-07 Redox Reactions / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270707@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H01
+DESCRIPTION:D2 M11-05 Linear Inequalities / Redraw from memory\nD30 P11-03
+  Motion in a Plane / Try a new timed question\nOptional H01 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270708@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Classification and Periodicity + 1
+DESCRIPTION:D30 C11-03 Classification and Periodicity / Try a new timed
+  question\nD2 P11-05 Work\, Energy and Power / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270712@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-19 Logarithms and Exponential Models
+DESCRIPTION:M11-19 Logarithms and Exponential Models / Solve an inequality
+  with a decreasing logarithm\nWeek 11 / Hide a worked step and complete
+  it. Explain the model\, the full derivation and the fastest safe
+  route.\nD7 M11-05 Linear Inequalities / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270713@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Work\, Energy and Power
+DESCRIPTION:D7 P11-05 Work\, Energy and Power / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270714@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Trigonometric Functions + 1
+DESCRIPTION:D30 M11-03 Trigonometric Functions / Try a new timed
+  question\nD2 M11-19 Logarithms and Exponential Models / Redraw from
+  memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270719@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-05 Chemical Thermodynamics
+DESCRIPTION:C11-05 Chemical Thermodynamics / Convert constant-volume heat
+  to enthalpy\nWeek 12 / Compare two exam years. Underline the detail that
+  changes the first decision.\nD7 M11-19 Logarithms and Exponential Models
+  / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270720@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-06 System of Particles and Rotation
+DESCRIPTION:P11-06 System of Particles and Rotation / Conserve angular
+  momentum while tracking an energy loss
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270721@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Chemical Bonding and Molecular Structure + 1
+DESCRIPTION:D30 C11-04 Chemical Bonding and Molecular Structure / Try a new
+  timed question\nD2 C11-05 Chemical Thermodynamics / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270722@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review System of Particles and Rotation
+DESCRIPTION:D2 P11-06 System of Particles and Rotation / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270724@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B01
+DESCRIPTION:B01 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270726@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-04 Complex Numbers and Quadratic Equations
+DESCRIPTION:M11-04 Complex Numbers and Quadratic Equations / Reduce powers
+  of a quadratic root\nWeek 13 / Change one assumption and ask another team
+  to break the shortcut.\nD7 C11-05 Chemical Thermodynamics / Solve without
+  hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270727@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-10 States of Matter
+DESCRIPTION:C11-10 States of Matter / Combine gas mixing and partial
+  pressures\nD7 P11-06 System of Particles and Rotation / Solve without
+  hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270728@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Complex Numbers and Quadratic Equations + 1
+DESCRIPTION:D2 M11-04 Complex Numbers and Quadratic Equations / Redraw from
+  memory\nD30 P11-04 Laws of Motion / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270729@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Redox Reactions + 1
+DESCRIPTION:D30 C11-07 Redox Reactions / Try a new timed question\nD2
+  C11-10 States of Matter / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270802@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-18 Complex Geometry
+DESCRIPTION:M11-18 Complex Geometry / Intersect a perpendicular bisector
+  and a modulus locus\nWeek 14 / Write a three-mark explanation. Take A02
+  after the last lesson and flag guesses.\nD7 M11-04 Complex Numbers and
+  Quadratic Equations / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270803@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review States of Matter
+DESCRIPTION:D7 C11-10 States of Matter / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270804@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Linear Inequalities + 1
+DESCRIPTION:D30 M11-05 Linear Inequalities / Try a new timed question\nD2
+  M11-18 Complex Geometry / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270805@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Work\, Energy and Power
+DESCRIPTION:D30 P11-05 Work\, Energy and Power / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270807@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A02
+DESCRIPTION:A02 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270809@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-07 Gravitation
+DESCRIPTION:P11-07 Gravitation / Use inverse-square gravity above a
+  planet\nWeek 15 / Make a private prediction. Draw a model and test the
+  opening claim before the worked example.\nD7 M11-18 Complex Geometry /
+  Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270810@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-06 Equilibrium
+DESCRIPTION:C11-06 Equilibrium / Calculate a buffer after limited
+  neutralization
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270811@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Logarithms and Exponential Models + 1
+DESCRIPTION:D30 M11-19 Logarithms and Exponential Models / Try a new timed
+  question\nD2 P11-07 Gravitation / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270812@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Equilibrium
+DESCRIPTION:D2 C11-06 Equilibrium / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270816@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-08 Sequences and Series
+DESCRIPTION:M11-08 Sequences and Series / Recover an arithmetic progression
+  from partial sums\nWeek 16 / Find the first wrong line. Let a partner
+  change the question to make it valid.\nD7 P11-07 Gravitation / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270817@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Equilibrium
+DESCRIPTION:D7 C11-06 Equilibrium / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270818@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H02
+DESCRIPTION:D30 C11-05 Chemical Thermodynamics / Try a new timed
+  question\nD2 M11-08 Sequences and Series / Redraw from memory\nOptional
+  H02 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270819@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review System of Particles and Rotation
+DESCRIPTION:D30 P11-06 System of Particles and Rotation / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270823@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-08 Mechanical Properties of Solids
+DESCRIPTION:P11-08 Mechanical Properties of Solids / Convert a force and
+  area into axial strain\nWeek 17 / Hide a worked step and complete it.
+  Explain the model\, the full derivation and the fastest safe route.\nD7
+  M11-08 Sequences and Series / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270824@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-11 Hydrogen and Its Compounds
+DESCRIPTION:C11-11 Hydrogen and Its Compounds / Classify a hydride by
+  bonding and reaction
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270825@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Complex Numbers and Quadratic Equations + 1
+DESCRIPTION:D30 M11-04 Complex Numbers and Quadratic Equations / Try a new
+  timed question\nD2 P11-08 Mechanical Properties of Solids / Redraw from
+  memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270826@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review States of Matter + 1
+DESCRIPTION:D30 C11-10 States of Matter / Try a new timed question\nD2
+  C11-11 Hydrogen and Its Compounds / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270830@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-06 Permutations and Combinations
+DESCRIPTION:M11-06 Permutations and Combinations / Split a count by its
+  last digit\nWeek 18 / Compare two exam years. Underline the detail that
+  changes the first decision.\nD7 P11-08 Mechanical Properties of Solids /
+  Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270831@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Hydrogen and Its Compounds
+DESCRIPTION:D7 C11-11 Hydrogen and Its Compounds / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270901@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Permutations and Combinations + 1
+DESCRIPTION:D2 M11-06 Permutations and Combinations / Redraw from
+  memory\nD30 M11-18 Complex Geometry / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270904@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B02
+DESCRIPTION:B02 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270906@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-09 Mechanical Properties of Fluids
+DESCRIPTION:P11-09 Mechanical Properties of Fluids / Add hydrostatic
+  pressure changes through two layers\nWeek 19 / Change one assumption and
+  ask another team to break the shortcut.\nD7 M11-06 Permutations and
+  Combinations / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270907@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-12 s-Block Elements
+DESCRIPTION:C11-12 s-Block Elements / Predict which alkaline-earth sulfate
+  precipitates most readily
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270908@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Gravitation + 1
+DESCRIPTION:D30 P11-07 Gravitation / Try a new timed question\nD2 P11-09
+  Mechanical Properties of Fluids / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270909@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Equilibrium + 1
+DESCRIPTION:D30 C11-06 Equilibrium / Try a new timed question\nD2 C11-12
+  s-Block Elements / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270913@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-07 Binomial Theorem
+DESCRIPTION:M11-07 Binomial Theorem / Extract a coefficient using
+  cancellation\nWeek 20 / Write a test question with a tempting distractor
+  and defend the correct answer.\nD7 P11-09 Mechanical Properties of Fluids
+  / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270914@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review s-Block Elements
+DESCRIPTION:D7 C11-12 s-Block Elements / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270915@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Binomial Theorem + 1
+DESCRIPTION:D2 M11-07 Binomial Theorem / Redraw from memory\nD30 M11-08
+  Sequences and Series / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270920@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Binomial Theorem
+DESCRIPTION:Week 21 / Use school papers and practical files. Repair a
+  missed condition on one earlier problem per subject. Keep new work
+  out.\nD7 M11-07 Binomial Theorem / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270922@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Mechanical Properties of Solids
+DESCRIPTION:D30 P11-08 Mechanical Properties of Solids / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270923@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Hydrogen and Its Compounds
+DESCRIPTION:D30 C11-11 Hydrogen and Its Compounds / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270927@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-13 p-Block Elements of Groups 13 and 14
+DESCRIPTION:C11-13 p-Block Elements of Groups 13 and 14 / Infer
+  connectivity from valence-electron shortage\nWeek 22 / Write a three-mark
+  explanation. Take A03 after the last lesson and flag guesses.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20270929@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review p-Block Elements of Groups 13 and 14 + 1
+DESCRIPTION:D2 C11-13 p-Block Elements of Groups 13 and 14 / Redraw from
+  memory\nD30 M11-06 Permutations and Combinations / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271001@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A03
+DESCRIPTION:A03 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271004@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-10 Thermal Properties of Matter
+DESCRIPTION:P11-10 Thermal Properties of Matter / Predict expansion of a
+  hole in a solid plate\nWeek 23 / Make a private prediction. Draw a model
+  and test the opening claim before the worked example.\nD7 C11-13 p-Block
+  Elements of Groups 13 and 14 / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271005@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-08 Organic Chemistry: Principles and Techniques
+DESCRIPTION:C11-08 Organic Chemistry: Principles and Techniques / Locate
+  the strongest inductive stabilization
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271006@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Mechanical Properties of Fluids + 1
+DESCRIPTION:D30 P11-09 Mechanical Properties of Fluids / Try a new timed
+  question\nD2 P11-10 Thermal Properties of Matter / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271007@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Organic Chemistry: Principles and Techniques + 1
+DESCRIPTION:D2 C11-08 Organic Chemistry: Principles and Techniques / Redraw
+  from memory\nD30 C11-12 s-Block Elements / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271018@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-09 Straight Lines
+DESCRIPTION:M11-09 Straight Lines / Reflect a point using perpendicular
+  projection\nWeek 24 / Find the first wrong line. Let a partner change the
+  question to make it valid.\nD7 P11-10 Thermal Properties of Matter /
+  Solve without hints\nD7 C11-08 Organic Chemistry: Principles and
+  Techniques / Solve without hints\nD30 M11-07 Binomial Theorem / Try a new
+  timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271019@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-11 Thermodynamics
+DESCRIPTION:P11-11 Thermodynamics / Apply the first law consistently across
+  a change
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271020@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H03
+DESCRIPTION:D2 M11-09 Straight Lines / Redraw from memory\nOptional H03 /
+  80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271021@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Thermodynamics
+DESCRIPTION:D2 P11-11 Thermodynamics / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271025@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-15 Circles
+DESCRIPTION:M11-15 Circles / Use the radical axis to measure a common
+  chord\nWeek 25 / Hide a worked step and complete it. Explain the model\,
+  the full derivation and the fastest safe route.\nD7 M11-09 Straight Lines
+  / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271026@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Thermodynamics
+DESCRIPTION:D7 P11-11 Thermodynamics / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271027@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review p-Block Elements of Groups 13 and 14 + 1
+DESCRIPTION:D30 C11-13 p-Block Elements of Groups 13 and 14 / Try a new
+  timed question\nD2 M11-15 Circles / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271101@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B03
+DESCRIPTION:Week 26 / Repeat one graph or data task. Use the spare class
+  for a missed chapter or an oral explanation.\nD7 M11-15 Circles / Solve
+  without hints\nB03 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271103@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Thermal Properties of Matter
+DESCRIPTION:D30 P11-10 Thermal Properties of Matter / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271104@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Organic Chemistry: Principles and Techniques
+DESCRIPTION:D30 C11-08 Organic Chemistry: Principles and Techniques / Try a
+  new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271108@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-14 Organic Isomerism and Stereochemistry
+DESCRIPTION:C11-14 Organic Isomerism and Stereochemistry / Recognize an
+  achiral stereoisomer with stereocentres\nWeek 27 / Compare two exam
+  years. Underline the detail that changes the first decision.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271109@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-12 Kinetic Theory
+DESCRIPTION:P11-12 Kinetic Theory / Compare molecular speeds at a common
+  temperature
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271110@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Organic Isomerism and Stereochemistry
+DESCRIPTION:D2 C11-14 Organic Isomerism and Stereochemistry / Redraw from
+  memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271111@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Kinetic Theory
+DESCRIPTION:D2 P11-12 Kinetic Theory / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271115@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-10 Conic Sections
+DESCRIPTION:M11-10 Conic Sections / Transfer focal data between
+  conics\nWeek 28 / Change one assumption and ask another team to break the
+  shortcut.\nD7 C11-14 Organic Isomerism and Stereochemistry / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271116@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-09 Hydrocarbons
+DESCRIPTION:C11-09 Hydrocarbons / Predict anti-Markovnikov hydration with
+  reagent context\nD7 P11-12 Kinetic Theory / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271117@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Straight Lines + 1
+DESCRIPTION:D30 M11-09 Straight Lines / Try a new timed question\nD2 M11-10
+  Conic Sections / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271118@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Hydrocarbons + 1
+DESCRIPTION:D2 C11-09 Hydrocarbons / Redraw from memory\nD30 P11-11
+  Thermodynamics / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271122@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-16 Parabola Tangents and Normals
+DESCRIPTION:M11-16 Parabola Tangents and Normals / Recover a tangent
+  intercept from its point\nWeek 29 / Write a three-mark explanation. Take
+  A04 after the last lesson and flag guesses.\nD7 M11-10 Conic Sections /
+  Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271123@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Hydrocarbons
+DESCRIPTION:D7 C11-09 Hydrocarbons / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271124@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Circles + 1
+DESCRIPTION:D30 M11-15 Circles / Try a new timed question\nD2 M11-16
+  Parabola Tangents and Normals / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271127@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A04
+DESCRIPTION:A04 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271129@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-13 Oscillations
+DESCRIPTION:P11-13 Oscillations / Infer amplitude from motion at a known
+  displacement\nWeek 30 / Make a private prediction. Draw a model and test
+  the opening claim before the worked example.\nD7 M11-16 Parabola Tangents
+  and Normals / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271130@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-15 Purification and Characterisation of Organic
+  Compounds
+DESCRIPTION:C11-15 Purification and Characterisation of Organic Compounds /
+  Select distillation conditions for a heat-sensitive liquid
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271201@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Oscillations
+DESCRIPTION:D2 P11-13 Oscillations / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271202@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Purification and Characterisation of Organic
+  Compounds
+DESCRIPTION:D2 C11-15 Purification and Characterisation of Organic
+  Compounds / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271206@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-17 Ellipse and Hyperbola Tangents and Normals
+DESCRIPTION:M11-17 Ellipse and Hyperbola Tangents and Normals / Read the
+  axis intercept of an ellipse tangent\nWeek 31 / Find the first wrong
+  line. Let a partner change the question to make it valid.\nD7 P11-13
+  Oscillations / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271207@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Purification and Characterisation of Organic
+  Compounds
+DESCRIPTION:D7 C11-15 Purification and Characterisation of Organic
+  Compounds / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271208@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H04
+DESCRIPTION:D30 C11-14 Organic Isomerism and Stereochemistry / Try a new
+  timed question\nD2 M11-17 Ellipse and Hyperbola Tangents and Normals /
+  Redraw from memory\nOptional H04 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271209@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Kinetic Theory
+DESCRIPTION:D30 P11-12 Kinetic Theory / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271213@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-14 Waves
+DESCRIPTION:P11-14 Waves / Choose harmonics with different end
+  conditions\nWeek 32 / Hide a worked step and complete it. Explain the
+  model\, the full derivation and the fastest safe route.\nD7 M11-17
+  Ellipse and Hyperbola Tangents and Normals / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271214@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-11 Introduction to Three-Dimensional Geometry
+DESCRIPTION:M11-11 Introduction to Three-Dimensional Geometry / Turn equal
+  distances into a linear equation
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271215@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Conic Sections + 1
+DESCRIPTION:D30 M11-10 Conic Sections / Try a new timed question\nD2 P11-14
+  Waves / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271216@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Hydrocarbons + 1
+DESCRIPTION:D30 C11-09 Hydrocarbons / Try a new timed question\nD2 M11-11
+  Introduction to Three-Dimensional Geometry / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271220@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C11-16 Environmental Chemistry
+DESCRIPTION:C11-16 Environmental Chemistry / Identify a secondary pollutant
+  in photochemical smog\nWeek 33 / Compare two exam years. Underline the
+  detail that changes the first decision.\nD7 P11-14 Waves / Solve without
+  hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271221@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Introduction to Three-Dimensional Geometry
+DESCRIPTION:D7 M11-11 Introduction to Three-Dimensional Geometry / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20271222@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Environmental Chemistry + 1
+DESCRIPTION:D2 C11-16 Environmental Chemistry / Redraw from memory\nD30
+  M11-16 Parabola Tangents and Normals / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280103@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B04 · M11-12 Limits and Derivatives
+DESCRIPTION:M11-12 Limits and Derivatives / Find a second-order limit by
+  rationalizing\nWeek 34 / Change one assumption and ask another team to
+  break the shortcut.\nD7 C11-16 Environmental Chemistry / Solve without
+  hints\nD30 P11-13 Oscillations / Try a new timed question\nD30 C11-15
+  Purification and Characterisation of Organic Compounds / Try a new timed
+  question\nB04 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280104@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P11-15 Mechanical and Thermal Experiments
+DESCRIPTION:P11-15 Mechanical and Thermal Experiments / Extract the period
+  despite an additive timer delay
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280105@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Limits and Derivatives + 1
+DESCRIPTION:D2 M11-12 Limits and Derivatives / Redraw from memory\nD30
+  M11-17 Ellipse and Hyperbola Tangents and Normals / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280106@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Mechanical and Thermal Experiments
+DESCRIPTION:D2 P11-15 Mechanical and Thermal Experiments / Redraw from
+  memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280110@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-13 Statistics
+DESCRIPTION:M11-13 Statistics / Combine population variances\nWeek 35 /
+  Write a test question with a tempting distractor and defend the correct
+  answer.\nD7 M11-12 Limits and Derivatives / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280111@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Mechanical and Thermal Experiments
+DESCRIPTION:D7 P11-15 Mechanical and Thermal Experiments / Solve without
+  hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280112@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+TRANSP:TRANSPARENT
+SUMMARY:JEE · TP11
+DESCRIPTION:D2 M11-13 Statistics / Redraw from memory\nD30 P11-14 Waves /
+  Try a new timed question\nTP11 / 35 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280113@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Introduction to Three-Dimensional Geometry
+DESCRIPTION:D30 M11-11 Introduction to Three-Dimensional Geometry / Try a
+  new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280117@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280117
+DTEND;VALUE=DATE:20280118
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M11-14 Probability
+DESCRIPTION:M11-14 Probability / Restrict the sample space using a dice
+  observation\nWeek 36 / Write a three-mark explanation. Take A05 after the
+  last lesson and flag guesses.\nD7 M11-13 Statistics / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280119@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+TRANSP:TRANSPARENT
+SUMMARY:JEE · TC11
+DESCRIPTION:D30 C11-16 Environmental Chemistry / Try a new timed
+  question\nD2 M11-14 Probability / Redraw from memory\nTC11 / 35 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280122@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A05
+DESCRIPTION:A05 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280124@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280124
+DTEND;VALUE=DATE:20280125
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Probability
+DESCRIPTION:Week 37 / Reconstruct a practical graph and identify the
+  largest uncertainty. Correct one unseen transfer item.\nD7 M11-14
+  Probability / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280127@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+TRANSP:TRANSPARENT
+SUMMARY:JEE · TM11
+DESCRIPTION:TM11 / 35 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280131@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 38
+DESCRIPTION:Week 38 / Try a mixed set. Reteach the most common wrong turn
+  without looking at the key.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280202@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H05
+DESCRIPTION:D30 M11-12 Limits and Derivatives / Try a new timed
+  question\nOptional H05 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280203@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280203
+DTEND;VALUE=DATE:20280204
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Mechanical and Thermal Experiments
+DESCRIPTION:D30 P11-15 Mechanical and Thermal Experiments / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280207@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280207
+DTEND;VALUE=DATE:20280208
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 39
+DESCRIPTION:Week 39 / Write a 45-minute school-style paper using five
+  module questions and one longer derivation per subject.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280209@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Statistics
+DESCRIPTION:D30 M11-13 Statistics / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280214@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 40
+DESCRIPTION:Week 40 / Check readiness for XII. Fix the lowest-scoring
+  prerequisite with a fresh variant.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280216@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280216
+DTEND;VALUE=DATE:20280217
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Probability
+DESCRIPTION:D30 M11-14 Probability / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280219@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280219
+DTEND;VALUE=DATE:20280220
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B05
+DESCRIPTION:B05 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-XI-20280221@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280221
+DTEND;VALUE=DATE:20280222
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 41
+DESCRIPTION:Week 41 / Protect school finals. Share a one-page handover with
+  one secure and one fragile skill per subject.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280315@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-01 Electric Charges and Fields
+DESCRIPTION:Try the six readiness questions before starting Class
+  12.\nP12-01 Electric Charges and Fields / Locate a field cancellation
+  from two positive charges\nWeek 1 / Make a private prediction. Draw a
+  model and test the opening claim before the worked example.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280316@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280316
+DTEND;VALUE=DATE:20280317
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-01 Solutions
+DESCRIPTION:C12-01 Solutions / Infer dissociation from freezing-point
+  depression
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280317@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280317
+DTEND;VALUE=DATE:20280318
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electric Charges and Fields
+DESCRIPTION:D2 P12-01 Electric Charges and Fields / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280318@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280318
+DTEND;VALUE=DATE:20280319
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Solutions
+DESCRIPTION:D2 C12-01 Solutions / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280320@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-01 Relations and Functions
+DESCRIPTION:M12-01 Relations and Functions / Count pairs in an equivalence
+  relation\nWeek 2 / Find the first wrong line. Let a partner change the
+  question to make it valid.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280321@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280321
+DTEND;VALUE=DATE:20280322
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-02 Potential and Capacitance
+DESCRIPTION:P12-02 Potential and Capacitance / Track the energy of an
+  isolated capacitor
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280322@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280322
+DTEND;VALUE=DATE:20280323
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Relations and Functions + 1
+DESCRIPTION:D2 M12-01 Relations and Functions / Redraw from memory\nD7
+  P12-01 Electric Charges and Fields / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280323@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280323
+DTEND;VALUE=DATE:20280324
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Solutions + 1
+DESCRIPTION:D7 C12-01 Solutions / Solve without hints\nD2 P12-02 Potential
+  and Capacitance / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280327@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-02 Electrochemistry
+DESCRIPTION:C12-02 Electrochemistry / Identify the spontaneous
+  concentration-cell cathode\nWeek 3 / Hide a worked step and complete it.
+  Explain the model\, the full derivation and the fastest safe route.\nD7
+  M12-01 Relations and Functions / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280328@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Potential and Capacitance
+DESCRIPTION:D7 P12-02 Potential and Capacitance / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280329@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280329
+DTEND;VALUE=DATE:20280330
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electrochemistry
+DESCRIPTION:D2 C12-02 Electrochemistry / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280403@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280404
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-02 Inverse Trigonometric Functions
+DESCRIPTION:M12-02 Inverse Trigonometric Functions / Evaluate two folded
+  inverse angles\nWeek 4 / Compare two exam years. Underline the detail
+  that changes the first decision.\nD7 C12-02 Electrochemistry / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280404@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-03 Current Electricity
+DESCRIPTION:P12-03 Current Electricity / Use wire geometry to predict
+  electrical heating
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280405@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280405
+DTEND;VALUE=DATE:20280406
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Inverse Trigonometric Functions
+DESCRIPTION:D2 M12-02 Inverse Trigonometric Functions / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280406@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280406
+DTEND;VALUE=DATE:20280407
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Current Electricity
+DESCRIPTION:D2 P12-03 Current Electricity / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280410@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280410
+DTEND;VALUE=DATE:20280411
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-03 Chemical Kinetics
+DESCRIPTION:C12-03 Chemical Kinetics / Identify concentration orders from
+  initial rates\nWeek 5 / Change one assumption and ask another team to
+  break the shortcut.\nD7 M12-02 Inverse Trigonometric Functions / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280411@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280411
+DTEND;VALUE=DATE:20280412
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-03 Matrices
+DESCRIPTION:M12-03 Matrices / Exploit a nilpotent matrix in a power\nD7
+  P12-03 Current Electricity / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280412@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280412
+DTEND;VALUE=DATE:20280413
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Chemical Kinetics
+DESCRIPTION:D2 C12-03 Chemical Kinetics / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280413@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Matrices
+DESCRIPTION:D2 M12-03 Matrices / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280414@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electric Charges and Fields
+DESCRIPTION:D30 P12-01 Electric Charges and Fields / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280415@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Solutions
+DESCRIPTION:D30 C12-01 Solutions / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280417@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-04 d- and f-Block Elements
+DESCRIPTION:C12-04 d- and f-Block Elements / Predict magnetism from a
+  transition-metal ion configuration\nWeek 6 / Write a three-mark
+  explanation. Take A06 after the last lesson and flag guesses.\nD7 C12-03
+  Chemical Kinetics / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280418@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280418
+DTEND;VALUE=DATE:20280419
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Matrices
+DESCRIPTION:D7 M12-03 Matrices / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280419@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280419
+DTEND;VALUE=DATE:20280420
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review d- and f-Block Elements + 1
+DESCRIPTION:D2 C12-04 d- and f-Block Elements / Redraw from memory\nD30
+  M12-01 Relations and Functions / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280420@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280420
+DTEND;VALUE=DATE:20280421
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Potential and Capacitance
+DESCRIPTION:D30 P12-02 Potential and Capacitance / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280422@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280423
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A06
+DESCRIPTION:A06 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280424@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280424
+DTEND;VALUE=DATE:20280425
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-04 Moving Charges and Magnetism
+DESCRIPTION:P12-04 Moving Charges and Magnetism / Predict direction of
+  magnetic bending\nWeek 7 / Make a private prediction. Draw a model and
+  test the opening claim before the worked example.\nD7 C12-04 d- and
+  f-Block Elements / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280425@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280425
+DTEND;VALUE=DATE:20280426
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-05 Coordination Compounds
+DESCRIPTION:C12-05 Coordination Compounds / Recognize linkage isomerism
+  from donor atom identity
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280426@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280426
+DTEND;VALUE=DATE:20280427
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electrochemistry + 1
+DESCRIPTION:D30 C12-02 Electrochemistry / Try a new timed question\nD2
+  P12-04 Moving Charges and Magnetism / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280427@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280427
+DTEND;VALUE=DATE:20280428
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Coordination Compounds
+DESCRIPTION:D2 C12-05 Coordination Compounds / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280605@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Moving Charges and Magnetism + 2
+DESCRIPTION:Week 8 / Rebuild one April example per subject from memory.
+  Clear delayed recalls first. Reteach the weakest first move.\nD7 P12-04
+  Moving Charges and Magnetism / Solve without hints\nD7 C12-05
+  Coordination Compounds / Solve without hints\nD30 M12-02 Inverse
+  Trigonometric Functions / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280606@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280606
+DTEND;VALUE=DATE:20280607
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Current Electricity + 2
+DESCRIPTION:D30 P12-03 Current Electricity / Try a new timed question\nD30
+  C12-03 Chemical Kinetics / Try a new timed question\nD30 M12-03 Matrices
+  / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280607@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280608
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H06
+DESCRIPTION:D30 C12-04 d- and f-Block Elements / Try a new timed
+  question\nOptional H06 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280612@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280612
+DTEND;VALUE=DATE:20280613
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-04 Determinants
+DESCRIPTION:M12-04 Determinants / Simplify a determinant by a row
+  replacement\nWeek 9 / Find the first wrong line. Let a partner change the
+  question to make it valid.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280613@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280613
+DTEND;VALUE=DATE:20280614
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-05 Magnetism and Matter
+DESCRIPTION:P12-05 Magnetism and Matter / Compare torque and energy for a
+  magnetic dipole
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280614@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280614
+DTEND;VALUE=DATE:20280615
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Determinants
+DESCRIPTION:D2 M12-04 Determinants / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280615@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Magnetism and Matter
+DESCRIPTION:D2 P12-05 Magnetism and Matter / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280619@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280619
+DTEND;VALUE=DATE:20280620
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B06 · M12-10 Vector Algebra
+DESCRIPTION:M12-10 Vector Algebra / Project a vector onto a direction\nWeek
+  10 / Hide a worked step and complete it. Explain the model\, the full
+  derivation and the fastest safe route.\nD30 P12-04 Moving Charges and
+  Magnetism / Try a new timed question\nD30 C12-05 Coordination Compounds /
+  Try a new timed question\nD7 M12-04 Determinants / Solve without
+  hints\nB06 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280620@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280620
+DTEND;VALUE=DATE:20280621
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Magnetism and Matter
+DESCRIPTION:D7 P12-05 Magnetism and Matter / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280621@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Vector Algebra
+DESCRIPTION:D2 M12-10 Vector Algebra / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280626@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280626
+DTEND;VALUE=DATE:20280627
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-06 Haloalkanes and Haloarenes
+DESCRIPTION:C12-06 Haloalkanes and Haloarenes / Rank substitution from
+  carbon accessibility\nWeek 11 / Compare two exam years. Underline the
+  detail that changes the first decision.\nD7 M12-10 Vector Algebra / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280627@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280627
+DTEND;VALUE=DATE:20280628
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-06 Electromagnetic Induction
+DESCRIPTION:P12-06 Electromagnetic Induction / Recognise compensation in a
+  changing magnetic flux
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280628@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280628
+DTEND;VALUE=DATE:20280629
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Haloalkanes and Haloarenes
+DESCRIPTION:D2 C12-06 Haloalkanes and Haloarenes / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280629@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280629
+DTEND;VALUE=DATE:20280630
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electromagnetic Induction
+DESCRIPTION:D2 P12-06 Electromagnetic Induction / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280703@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280703
+DTEND;VALUE=DATE:20280704
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-05 Continuity and Differentiability
+DESCRIPTION:M12-05 Continuity and Differentiability / Match value and slope
+  at a join\nWeek 12 / Change one assumption and ask another team to break
+  the shortcut.\nD7 C12-06 Haloalkanes and Haloarenes / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280704@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280704
+DTEND;VALUE=DATE:20280705
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-07 Alcohols\, Phenols and Ethers
+DESCRIPTION:C12-07 Alcohols\, Phenols and Ethers / Choose the better
+  Williamson ether synthesis\nD7 P12-06 Electromagnetic Induction / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280705@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280705
+DTEND;VALUE=DATE:20280706
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Continuity and Differentiability
+DESCRIPTION:D2 M12-05 Continuity and Differentiability / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280706@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Alcohols\, Phenols and Ethers
+DESCRIPTION:D2 C12-07 Alcohols\, Phenols and Ethers / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280710@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280710
+DTEND;VALUE=DATE:20280711
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-06 Applications of Derivatives
+DESCRIPTION:M12-06 Applications of Derivatives / Optimize a rectangle under
+  a curve\nWeek 13 / Write a three-mark explanation. Take A07 after the
+  last lesson and flag guesses.\nD7 M12-05 Continuity and Differentiability
+  / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280711@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280711
+DTEND;VALUE=DATE:20280712
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Alcohols\, Phenols and Ethers
+DESCRIPTION:D7 C12-07 Alcohols\, Phenols and Ethers / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280712@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280712
+DTEND;VALUE=DATE:20280713
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Determinants + 1
+DESCRIPTION:D30 M12-04 Determinants / Try a new timed question\nD2 M12-06
+  Applications of Derivatives / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280713@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280713
+DTEND;VALUE=DATE:20280714
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Magnetism and Matter
+DESCRIPTION:D30 P12-05 Magnetism and Matter / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280715@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280715
+DTEND;VALUE=DATE:20280716
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A07
+DESCRIPTION:A07 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280717@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280717
+DTEND;VALUE=DATE:20280718
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-07 Alternating Current
+DESCRIPTION:P12-07 Alternating Current / Predict AC current from a
+  capacitance change\nWeek 14 / Make a private prediction. Draw a model and
+  test the opening claim before the worked example.\nD7 M12-06 Applications
+  of Derivatives / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280718@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280718
+DTEND;VALUE=DATE:20280719
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-08 Aldehydes\, Ketones and Carboxylic Acids
+DESCRIPTION:C12-08 Aldehydes\, Ketones and Carboxylic Acids / Recognize
+  crossed Cannizzaro selectivity
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280719@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280719
+DTEND;VALUE=DATE:20280720
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Vector Algebra + 1
+DESCRIPTION:D30 M12-10 Vector Algebra / Try a new timed question\nD2 P12-07
+  Alternating Current / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280720@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280720
+DTEND;VALUE=DATE:20280721
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Aldehydes\, Ketones and Carboxylic Acids
+DESCRIPTION:D2 C12-08 Aldehydes\, Ketones and Carboxylic Acids / Redraw
+  from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280724@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280724
+DTEND;VALUE=DATE:20280725
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-14 Mean Value Theorems
+DESCRIPTION:M12-14 Mean Value Theorems / Find a point guaranteed by the
+  mean value theorem\nWeek 15 / Find the first wrong line. Let a partner
+  change the question to make it valid.\nD7 P12-07 Alternating Current /
+  Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280725@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280725
+DTEND;VALUE=DATE:20280726
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-15 DC Transients and Coupled Circuits
+DESCRIPTION:P12-15 DC Transients and Coupled Circuits / Identify which
+  capacitor quantity survives switching\nD7 C12-08 Aldehydes\, Ketones and
+  Carboxylic Acids / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280726@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280726
+DTEND;VALUE=DATE:20280727
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H07
+DESCRIPTION:D30 C12-06 Haloalkanes and Haloarenes / Try a new timed
+  question\nD2 M12-14 Mean Value Theorems / Redraw from memory\nOptional
+  H07 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280727@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280727
+DTEND;VALUE=DATE:20280728
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electromagnetic Induction + 1
+DESCRIPTION:D30 P12-06 Electromagnetic Induction / Try a new timed
+  question\nD2 P12-15 DC Transients and Coupled Circuits / Redraw from
+  memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280731@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280801
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-07 Integrals
+DESCRIPTION:M12-07 Integrals / Recognize a logarithmic derivative\nWeek 16
+  / Hide a worked step and complete it. Explain the model\, the full
+  derivation and the fastest safe route.\nD7 M12-14 Mean Value Theorems /
+  Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280801@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review DC Transients and Coupled Circuits
+DESCRIPTION:D7 P12-15 DC Transients and Coupled Circuits / Solve without
+  hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280802@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Continuity and Differentiability + 1
+DESCRIPTION:D30 M12-05 Continuity and Differentiability / Try a new timed
+  question\nD2 M12-07 Integrals / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280803@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Alcohols\, Phenols and Ethers
+DESCRIPTION:D30 C12-07 Alcohols\, Phenols and Ethers / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280807@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-09 Amines
+DESCRIPTION:C12-09 Amines / Connect protection with ring substitution\nWeek
+  17 / Compare two exam years. Underline the detail that changes the first
+  decision.\nD7 M12-07 Integrals / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280808@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280808
+DTEND;VALUE=DATE:20280809
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-08 Electromagnetic Waves
+DESCRIPTION:P12-08 Electromagnetic Waves / Find displacement current
+  through a single loop
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280809@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Amines + 1
+DESCRIPTION:D2 C12-09 Amines / Redraw from memory\nD30 M12-06 Applications
+  of Derivatives / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280810@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280810
+DTEND;VALUE=DATE:20280811
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electromagnetic Waves
+DESCRIPTION:D2 P12-08 Electromagnetic Waves / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280812@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280812
+DTEND;VALUE=DATE:20280813
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B07
+DESCRIPTION:B07 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280814@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280814
+DTEND;VALUE=DATE:20280815
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-15 Definite Integrals
+DESCRIPTION:M12-15 Definite Integrals / Use reflection to remove an extra
+  factor\nWeek 18 / Change one assumption and ask another team to break the
+  shortcut.\nD7 C12-09 Amines / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280816@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280816
+DTEND;VALUE=DATE:20280817
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-10 Biomolecules
+DESCRIPTION:C12-10 Biomolecules / Distinguish polysaccharides by glycosidic
+  linkage\nD7 P12-08 Electromagnetic Waves / Solve without hints\nD2 M12-15
+  Definite Integrals / Redraw from memory\nD30 P12-07 Alternating Current /
+  Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280817@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280817
+DTEND;VALUE=DATE:20280818
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Aldehydes\, Ketones and Carboxylic Acids
+DESCRIPTION:D30 C12-08 Aldehydes\, Ketones and Carboxylic Acids / Try a new
+  timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280818@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280818
+DTEND;VALUE=DATE:20280819
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Biomolecules
+DESCRIPTION:D2 C12-10 Biomolecules / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280821@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280821
+DTEND;VALUE=DATE:20280822
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-09 Ray Optics and Optical Instruments
+DESCRIPTION:P12-09 Ray Optics and Optical Instruments / Add apparent depths
+  for flat liquid layers\nWeek 19 / Write a three-mark explanation. Take
+  A08 after the last lesson and flag guesses.\nD7 M12-15 Definite Integrals
+  / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280823@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280823
+DTEND;VALUE=DATE:20280824
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Biomolecules + 2
+DESCRIPTION:D7 C12-10 Biomolecules / Solve without hints\nD30 M12-14 Mean
+  Value Theorems / Try a new timed question\nD2 P12-09 Ray Optics and
+  Optical Instruments / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280824@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280824
+DTEND;VALUE=DATE:20280825
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review DC Transients and Coupled Circuits
+DESCRIPTION:D30 P12-15 DC Transients and Coupled Circuits / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280826@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280826
+DTEND;VALUE=DATE:20280827
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A08
+DESCRIPTION:A08 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280828@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280828
+DTEND;VALUE=DATE:20280829
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-10 Wave Optics
+DESCRIPTION:P12-10 Wave Optics / Find the residual intensity at destructive
+  interference\nWeek 20 / Make a private prediction. Draw a model and test
+  the opening claim before the worked example.\nD7 P12-09 Ray Optics and
+  Optical Instruments / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280829@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280829
+DTEND;VALUE=DATE:20280830
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-11 p-Block Elements of Groups 15 and 16
+DESCRIPTION:C12-11 p-Block Elements of Groups 15 and 16 / Count replaceable
+  O--H hydrogens in phosphorus oxyacids
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280830@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280830
+DTEND;VALUE=DATE:20280831
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Integrals + 1
+DESCRIPTION:D30 M12-07 Integrals / Try a new timed question\nD2 P12-10 Wave
+  Optics / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280831@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280831
+DTEND;VALUE=DATE:20280901
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review p-Block Elements of Groups 15 and 16
+DESCRIPTION:D2 C12-11 p-Block Elements of Groups 15 and 16 / Redraw from
+  memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280904@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280904
+DTEND;VALUE=DATE:20280905
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-08 Applications of Integrals
+DESCRIPTION:M12-08 Applications of Integrals / Calculate the area between
+  two graphs\nWeek 21 / Find the first wrong line. Let a partner change the
+  question to make it valid.\nD7 P12-10 Wave Optics / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280905@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280905
+DTEND;VALUE=DATE:20280906
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-11 Dual Nature of Radiation and Matter
+DESCRIPTION:P12-11 Dual Nature of Radiation and Matter / Separate
+  photocurrent from stopping voltage\nD7 C12-11 p-Block Elements of Groups
+  15 and 16 / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280906@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280906
+DTEND;VALUE=DATE:20280907
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H08
+DESCRIPTION:D30 C12-09 Amines / Try a new timed question\nD2 M12-08
+  Applications of Integrals / Redraw from memory\nOptional H08 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280907@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280907
+DTEND;VALUE=DATE:20280908
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electromagnetic Waves + 1
+DESCRIPTION:D30 P12-08 Electromagnetic Waves / Try a new timed question\nD2
+  P12-11 Dual Nature of Radiation and Matter / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280911@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280911
+DTEND;VALUE=DATE:20280912
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-12 p-Block Elements of Groups 17 and 18
+DESCRIPTION:C12-12 p-Block Elements of Groups 17 and 18 / Predict an
+  interhalogen shape using electron domains\nWeek 22 / Hide a worked step
+  and complete it. Explain the model\, the full derivation and the fastest
+  safe route.\nD7 M12-08 Applications of Integrals / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280912@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280912
+DTEND;VALUE=DATE:20280913
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Dual Nature of Radiation and Matter
+DESCRIPTION:D7 P12-11 Dual Nature of Radiation and Matter / Solve without
+  hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280913@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280913
+DTEND;VALUE=DATE:20280914
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review p-Block Elements of Groups 17 and 18 + 1
+DESCRIPTION:D2 C12-12 p-Block Elements of Groups 17 and 18 / Redraw from
+  memory\nD30 M12-15 Definite Integrals / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280915@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280915
+DTEND;VALUE=DATE:20280916
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Biomolecules
+DESCRIPTION:D30 C12-10 Biomolecules / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280918@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review p-Block Elements of Groups 17 and 18
+DESCRIPTION:Week 23 / Use school papers and practical files. Repair a
+  missed condition on one earlier problem per subject. Keep new work
+  out.\nD7 C12-12 p-Block Elements of Groups 17 and 18 / Solve without
+  hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280920@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280920
+DTEND;VALUE=DATE:20280921
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Ray Optics and Optical Instruments
+DESCRIPTION:D30 P12-09 Ray Optics and Optical Instruments / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280923@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280923
+DTEND;VALUE=DATE:20280924
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B08
+DESCRIPTION:B08 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280925@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280925
+DTEND;VALUE=DATE:20280926
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-09 Differential Equations
+DESCRIPTION:M12-09 Differential Equations / Solve a separable initial-value
+  problem\nWeek 24 / Compare two exam years. Underline the detail that
+  changes the first decision.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280926@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280926
+DTEND;VALUE=DATE:20280927
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-12 Atoms
+DESCRIPTION:P12-12 Atoms / Find an emitted line using a transition energy
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280927@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Differential Equations + 1
+DESCRIPTION:D2 M12-09 Differential Equations / Redraw from memory\nD30
+  P12-10 Wave Optics / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20280928@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280928
+DTEND;VALUE=DATE:20280929
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review p-Block Elements of Groups 15 and 16 + 1
+DESCRIPTION:D30 C12-11 p-Block Elements of Groups 15 and 16 / Try a new
+  timed question\nD2 P12-12 Atoms / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281003@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-13 Solid State
+DESCRIPTION:C12-13 Solid State / Translate a BCC edge length into atomic
+  radius\nWeek 25 / Change one assumption and ask another team to break the
+  shortcut.\nD7 M12-09 Differential Equations / Solve without hints\nD7
+  P12-12 Atoms / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281004@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281004
+DTEND;VALUE=DATE:20281005
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-11 Three-Dimensional Geometry
+DESCRIPTION:M12-11 Three-Dimensional Geometry / Measure the separation of
+  perpendicular skew lines\nD30 M12-08 Applications of Integrals / Try a
+  new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281005@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281005
+DTEND;VALUE=DATE:20281006
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Solid State + 1
+DESCRIPTION:D2 C12-13 Solid State / Redraw from memory\nD30 P12-11 Dual
+  Nature of Radiation and Matter / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281006@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281006
+DTEND;VALUE=DATE:20281007
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Three-Dimensional Geometry
+DESCRIPTION:D2 M12-11 Three-Dimensional Geometry / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281016@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281016
+DTEND;VALUE=DATE:20281017
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-14 Surface Chemistry
+DESCRIPTION:C12-14 Surface Chemistry / Match colloidal charge to a
+  coagulant ion\nWeek 26 / Write a three-mark explanation. Take A09 after
+  the last lesson and flag guesses.\nD7 C12-13 Solid State / Solve without
+  hints\nD30 C12-12 p-Block Elements of Groups 17 and 18 / Try a new timed
+  question\nD7 M12-11 Three-Dimensional Geometry / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281018@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Surface Chemistry
+DESCRIPTION:D2 C12-14 Surface Chemistry / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281021@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281022
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A09
+DESCRIPTION:A09 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281023@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-13 Nuclei
+DESCRIPTION:P12-13 Nuclei / Find reaction energy from total binding
+  energies\nWeek 27 / Make a private prediction. Draw a model and test the
+  opening claim before the worked example.\nD7 C12-14 Surface Chemistry /
+  Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281024@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281024
+DTEND;VALUE=DATE:20281025
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-15 Isolation of Metals
+DESCRIPTION:C12-15 Isolation of Metals / Explain why sulfide minerals float
+  in ore concentration
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281025@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281025
+DTEND;VALUE=DATE:20281026
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Differential Equations + 1
+DESCRIPTION:D30 M12-09 Differential Equations / Try a new timed
+  question\nD2 P12-13 Nuclei / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281026@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Isolation of Metals + 1
+DESCRIPTION:D2 C12-15 Isolation of Metals / Redraw from memory\nD30 P12-12
+  Atoms / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281030@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281030
+DTEND;VALUE=DATE:20281031
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-12 Planes and Triple Products
+DESCRIPTION:M12-12 Planes and Triple Products / Build a plane from its
+  intercepts\nWeek 28 / Find the first wrong line. Let a partner change the
+  question to make it valid.\nD7 P12-13 Nuclei / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281031@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-14 Semiconductors
+DESCRIPTION:P12-14 Semiconductors / Find a diode-limited series current\nD7
+  C12-15 Isolation of Metals / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281101@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H09
+DESCRIPTION:D2 M12-12 Planes and Triple Products / Redraw from
+  memory\nOptional H09 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281102@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Solid State + 1
+DESCRIPTION:D30 C12-13 Solid State / Try a new timed question\nD2 P12-14
+  Semiconductors / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281103@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281103
+DTEND;VALUE=DATE:20281104
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Three-Dimensional Geometry
+DESCRIPTION:D30 M12-11 Three-Dimensional Geometry / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281106@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281106
+DTEND;VALUE=DATE:20281107
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-16 Qualitative Salt Analysis
+DESCRIPTION:C12-16 Qualitative Salt Analysis / Choose a reagent that
+  discriminates silver and lead chlorides\nWeek 29 / Hide a worked step and
+  complete it. Explain the model\, the full derivation and the fastest safe
+  route.\nD7 M12-12 Planes and Triple Products / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281107@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-13 Probability
+DESCRIPTION:M12-13 Probability / Infer a source from an observed colour\nD7
+  P12-14 Semiconductors / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281108@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281108
+DTEND;VALUE=DATE:20281109
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Qualitative Salt Analysis
+DESCRIPTION:D2 C12-16 Qualitative Salt Analysis / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281109@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281109
+DTEND;VALUE=DATE:20281110
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Probability
+DESCRIPTION:D2 M12-13 Probability / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281113@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281113
+DTEND;VALUE=DATE:20281114
+TRANSP:TRANSPARENT
+SUMMARY:JEE · P12-16 Electricity and Optics Experiments
+DESCRIPTION:P12-16 Electricity and Optics Experiments / Correct voltmeter
+  loading in a divider\nWeek 30 / Compare two exam years. Underline the
+  detail that changes the first decision.\nD7 C12-16 Qualitative Salt
+  Analysis / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281114@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281114
+DTEND;VALUE=DATE:20281115
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-17 Practical Chemistry and Measurements
+DESCRIPTION:C12-17 Practical Chemistry and Measurements / Select a reliable
+  alkali titration indicator\nD7 M12-13 Probability / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281115@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281115
+DTEND;VALUE=DATE:20281116
+TRANSP:TRANSPARENT
+SUMMARY:JEE · TP12
+DESCRIPTION:D30 C12-14 Surface Chemistry / Try a new timed question\nD2
+  P12-16 Electricity and Optics Experiments / Redraw from memory\nTP12 / 35
+  min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281116@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Practical Chemistry and Measurements
+DESCRIPTION:D2 C12-17 Practical Chemistry and Measurements / Redraw from
+  memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281118@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281118
+DTEND;VALUE=DATE:20281119
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B09
+DESCRIPTION:B09 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281120@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281120
+DTEND;VALUE=DATE:20281121
+TRANSP:TRANSPARENT
+SUMMARY:JEE · M12-16 Discrete Random Variables
+DESCRIPTION:M12-16 Discrete Random Variables / Use indicators to compute an
+  expectation\nWeek 31 / Write a three-mark explanation. Take A10 after the
+  last lesson and flag guesses.\nD7 P12-16 Electricity and Optics
+  Experiments / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281121@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281121
+DTEND;VALUE=DATE:20281122
+TRANSP:TRANSPARENT
+SUMMARY:JEE · C12-18 Polymers and Chemistry in Everyday Life
+DESCRIPTION:C12-18 Polymers and Chemistry in Everyday Life / Identify
+  crosslinking from a heating test\nD7 C12-17 Practical Chemistry and
+  Measurements / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281122@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281122
+DTEND;VALUE=DATE:20281123
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Discrete Random Variables + 1
+DESCRIPTION:D2 M12-16 Discrete Random Variables / Redraw from memory\nD30
+  P12-13 Nuclei / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281123@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281123
+DTEND;VALUE=DATE:20281124
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Isolation of Metals + 1
+DESCRIPTION:D30 C12-15 Isolation of Metals / Try a new timed question\nD2
+  C12-18 Polymers and Chemistry in Everyday Life / Redraw from memory
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281124@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281124
+DTEND;VALUE=DATE:20281125
+TRANSP:TRANSPARENT
+SUMMARY:JEE · TC12
+DESCRIPTION:TC12 / 35 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281125@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281125
+DTEND;VALUE=DATE:20281126
+TRANSP:TRANSPARENT
+SUMMARY:JEE · A10
+DESCRIPTION:A10 / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281127@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281127
+DTEND;VALUE=DATE:20281128
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Discrete Random Variables
+DESCRIPTION:Week 32 / Use the reserve for unfinished work or practicals.
+  Rehearse three signed diagrams and one written answer. Keep the Main mock
+  sealed.\nD7 M12-16 Discrete Random Variables / Solve without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281128@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281128
+DTEND;VALUE=DATE:20281129
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Polymers and Chemistry in Everyday Life
+DESCRIPTION:D7 C12-18 Polymers and Chemistry in Everyday Life / Solve
+  without hints
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281129@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281129
+DTEND;VALUE=DATE:20281130
+TRANSP:TRANSPARENT
+SUMMARY:JEE · TM12
+DESCRIPTION:D30 M12-12 Planes and Triple Products / Try a new timed
+  question\nTM12 / 35 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281130@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281130
+DTEND;VALUE=DATE:20281201
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Semiconductors
+DESCRIPTION:D30 P12-14 Semiconductors / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281204@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281204
+DTEND;VALUE=DATE:20281205
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 33
+DESCRIPTION:Week 33 / Sit the Main mock once\, in one 180-minute block.
+  Replace ordinary lessons. Mark guesses and defer corrections until the
+  next open day.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281206@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281206
+DTEND;VALUE=DATE:20281207
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Qualitative Salt Analysis
+DESCRIPTION:D30 C12-16 Qualitative Salt Analysis / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281207@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281207
+DTEND;VALUE=DATE:20281208
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Probability
+DESCRIPTION:D30 M12-13 Probability / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281209@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281209
+DTEND;VALUE=DATE:20281210
+TRANSP:TRANSPARENT
+SUMMARY:JEE · FINAL
+DESCRIPTION:FINAL / 180 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281211@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281211
+DTEND;VALUE=DATE:20281212
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional H10
+DESCRIPTION:Week 34 / Review the mock by cause. Use the spare block to
+  finish practical files and a short written response in each
+  subject.\nOptional H10 / 80 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281213@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281213
+DTEND;VALUE=DATE:20281214
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Electricity and Optics Experiments
+DESCRIPTION:D30 P12-16 Electricity and Optics Experiments / Try a new timed
+  question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281214@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281214
+DTEND;VALUE=DATE:20281215
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Practical Chemistry and Measurements
+DESCRIPTION:D30 C12-17 Practical Chemistry and Measurements / Try a new
+  timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281218@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281218
+DTEND;VALUE=DATE:20281219
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 35
+DESCRIPTION:Week 35 / Retest two mistakes from the Main mock with fresh
+  data. Finish B10 before the holiday.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281220@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281220
+DTEND;VALUE=DATE:20281221
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Discrete Random Variables
+DESCRIPTION:D30 M12-16 Discrete Random Variables / Try a new timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281221@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281221
+DTEND;VALUE=DATE:20281222
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Review Polymers and Chemistry in Everyday Life
+DESCRIPTION:D30 C12-18 Polymers and Chemistry in Everyday Life / Try a new
+  timed question
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20281223@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281223
+DTEND;VALUE=DATE:20281224
+TRANSP:TRANSPARENT
+SUMMARY:JEE · B10
+DESCRIPTION:B10 / 45 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290102@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290102
+DTEND;VALUE=DATE:20290103
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 36
+DESCRIPTION:Week 36 / Review the mock losses by cause. Use a fresh timed
+  section if available. Put practical files first.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290106@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290106
+DTEND;VALUE=DATE:20290107
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional FAST
+DESCRIPTION:Optional FAST / 15 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290108@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290108
+DTEND;VALUE=DATE:20290109
+TRANSP:TRANSPARENT
+SUMMARY:JEE · X1
+DESCRIPTION:Week 37 / Try both short Advanced drills on paper before
+  opening either key. Record the first missed condition.\nX1 / 42 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290110@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290110
+DTEND;VALUE=DATE:20290111
+TRANSP:TRANSPARENT
+SUMMARY:JEE · X2
+DESCRIPTION:X2 / 42 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290113@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290113
+DTEND;VALUE=DATE:20290114
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional BITS
+DESCRIPTION:Optional BITS / 30 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290115@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290115
+DTEND;VALUE=DATE:20290116
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 38
+DESCRIPTION:Week 38 / Practise board answers under time. Give units\, a
+  labelled figure and one justified transition in each subject.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290120@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290120
+DTEND;VALUE=DATE:20290121
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional VIT
+DESCRIPTION:Optional VIT / 10 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290122@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290122
+DTEND;VALUE=DATE:20290123
+TRANSP:TRANSPARENT
+SUMMARY:JEE · X3
+DESCRIPTION:Week 39 / Take both longer synthesis drills before marking.
+  Move this pair together if it clashes with an exam.\nX3 / 65 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290124@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290124
+DTEND;VALUE=DATE:20290125
+TRANSP:TRANSPARENT
+SUMMARY:JEE · X4
+DESCRIPTION:X4 / 65 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290127@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290127
+DTEND;VALUE=DATE:20290128
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional MET
+DESCRIPTION:Optional MET / 24 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290129@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290129
+DTEND;VALUE=DATE:20290130
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 40
+DESCRIPTION:Week 40 / Return to school papers. Choose one optional entrance
+  format only if relevant.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290203@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290203
+DTEND;VALUE=DATE:20290204
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Optional WB
+DESCRIPTION:Optional WB / 11 min
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290205@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290205
+DTEND;VALUE=DATE:20290206
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 41
+DESCRIPTION:Week 41 / Hold a practical viva. Redraw an apparatus and defend
+  the most likely systematic error.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290212@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 42
+DESCRIPTION:Week 42 / Reserve for pre-boards or boards. Use short recall
+  only if useful.
+END:VEVENT
+BEGIN:VEVENT
+UID:jee-Next-20290219@course.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290219
+DTEND;VALUE=DATE:20290220
+TRANSP:TRANSPARENT
+SUMMARY:JEE · Week 43
+DESCRIPTION:Week 43 / Protect school exams. Keep the error ledger and
+  archive one corrected answer per subject.
+END:VEVENT
+END:VCALENDAR

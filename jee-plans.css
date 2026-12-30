@@ -1,0 +1,94 @@
+/* The comparison and chapter dates work without JavaScript. */
+.routes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+}
+.routes article { display: flex; flex-direction: column; align-items: start; border-top: 3px solid var(--accent); padding-top: 1.3rem }
+.routes h2 { margin-top: .65rem; font-size: clamp(2rem, 3.3vw, 3.3rem) }
+.routes p, .notes p, .example p { line-height: 1.55 }
+.routes .hours { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 .5em; color: var(--accent); margin: 1.15rem 0 .45rem; font-size: .93rem; font-weight: 600 }
+.duration::before { content: "·"; margin-right: .5em }
+@media (max-width: 375px) {
+  .duration { flex-basis: 100% }
+  .duration::before { content: none }
+}
+.hours strong { font: 500 clamp(2rem, 2.7vw, 2.8rem)/1.2 var(--serif); letter-spacing: -.045em }
+.files { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.35rem; margin: 1.4rem 0; width: 100% }
+.files .action { padding-inline: 1rem }
+.routes dl { margin: 0 0 1rem; width: 100%; font-size: 1rem; line-height: 1.45 }
+.routes dl div { display: grid; grid-template-columns: 7.3rem 1fr; border-top: 1px solid var(--edge); padding-block: .65rem }
+.routes dl div:last-child { border-bottom: 1px solid var(--edge) }
+.routes dt { color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums }
+.routes dd { margin: 0 }
+.routes .study-link { margin-top: auto; padding-top: 1rem }
+.notes, .example { padding-block: clamp(2.5rem, 4.5vw, 5rem) }
+.notes h2, .example h2, #map-title { font-size: clamp(2rem, 3.65vw, 3.4rem) }
+.notes h2, .example h2 { max-width: 19ch }
+.notes strong { color: var(--ink) }
+#modules .lead { max-width: 72ch }
+.map { margin-top: 1.8rem }
+.map details { padding: 0 }
+.map summary {
+  list-style: none; display: grid; gap: 1rem;
+  grid-template-columns: 2.2rem minmax(0,1fr) repeat(2, minmax(7.3rem, 16%)) 1rem;
+  align-items: center; padding: 1rem .3rem; line-height: 1.4;
+}
+.map summary::-webkit-details-marker { display: none }
+.map summary::after { content: "+"; font-size: 1.5rem; font-weight: 400; color: var(--accent) }
+.map details[open] summary::after { content: "−" }
+.map details[open] summary, summary:hover { color: var(--accent) }
+.map .num { color: var(--accent); font: 500 1.55rem var(--serif) }
+.close-date { font-size: 1rem; font-variant-numeric: tabular-nums; font-weight: 500 }
+.map small { display: block; font-size: .81rem; color: var(--muted); font-weight: 500 }
+.map table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 1rem; line-height: 1.4 }
+.map caption { text-align: left; font-weight: 600; color: var(--accent); padding-bottom: .6rem }
+.map th, .map td { padding: .7rem 1rem; text-align: left; border-bottom: 1px solid var(--edge) }
+.map th { overflow-wrap: anywhere }
+.map th:first-child { width: 55% }
+.map thead, .map .test { background: var(--mist) }
+.map tbody th { font-weight: 500 }
+.map .test th, .map .test td { font-weight: 600 }
+#modules .lesson-jumps { border: 0 }
+.example svg { width: min(100%, 29rem); display: block; margin: 1.2rem auto 0 }
+.example figcaption { color: var(--muted); font-size: .95rem; line-height: 1.45 }
+.example details { margin-bottom: 1rem }
+.questions details:first-child { border-top: 1px solid var(--edge) }
+.questions summary { line-height: 1.5 }
+@media (min-width: 821px) and (max-width: 1110px) {
+  .files .action { width: 100% }
+  .files { justify-content: space-between }
+}
+@media (max-width: 820px) {
+  .routes { grid-template-columns: minmax(0,1fr); gap: 2.5rem }
+  .notes, .example { align-items: start }
+  .map summary { gap: .55rem }
+}
+@media (max-width: 680px) {
+  .map summary { grid-template-columns: 1.7rem 1fr 1fr 1rem; gap: .5rem }
+  .map summary > span:nth-child(2) { grid-column: 2 / 4 }
+  .map summary::after { grid-area: 1 / 4 }
+  .map .close-date { grid-row: 2; font-size: .9rem }
+  .map .close-date:nth-child(3) { grid-column: 2 }
+  .map .close-date:last-child { grid-column: 3 }
+  .map th, .map td { padding: .6rem .3rem }
+  .map th:first-child { width: 46% }
+  .map table { font-size: .9rem }
+  .routes dt { font-size: .92rem }
+  .routes dl div { grid-template-columns: 6.4rem 1fr }
+  .routes p:not(.tag), .notes p:not(.tag), .example p:not(.tag) { font-size: 1rem }
+}
+@media (max-width: 510px) {
+  .files { justify-content: space-between; gap: .3rem .5rem }
+  .files .action { width: 100% }
+  .files .link { font-size: .875rem }
+  .page-head .actions { gap: .25rem 1rem }
+  .page-head .action { padding-inline: .9rem }
+  .routes .hours { font-size: .875rem; gap: .32rem }
+}
+@media print {
+  .routes, .notes, .example, #modules { display: block }
+  .files, .actions, .study-link, .lesson-jumps { display: none }
+  .map summary, .map details, .example figure { break-inside: avoid }
+  .routes article { margin-block: 1rem }
+}
